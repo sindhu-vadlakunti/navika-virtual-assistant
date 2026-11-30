@@ -1,0 +1,129 @@
+{
+    "subsystem": "EMCU",
+    "full_name": "Environment Monitoring and Control Unit",
+    "description": "The Environment Monitoring and Control Unit (EMCU) with Sensors provides sensor-based measurement and monitoring of environmental parameters where the Radar equipment is located and provides automatic disconnection of equipment under specific hazardous conditions (e.g., high temperature or humidity). It consists of environmental sensors distributed across subsystems and a central Monitoring and Control Unit integrating a PLC as the processing element.",
+    "specifications": {
+        "part_number": "104100002648",
+        "processor": "Programmable Logic Controller (PLC)",
+        "dimensions": {
+            "width_mm": 400,
+            "depth_mm": 339,
+            "height_mm": 660
+        },
+        "weight_kg": 25,
+        "weight_tolerance_kg": 5,
+        "monitored_parameters": [
+            "Temperature",
+            "Humidity",
+            "Smoke detection"
+        ],
+        "control_functions": [
+            "Automatic equipment disconnect",
+            "Alarm generation",
+            "Environmental data logging"
+        ],
+        "sensors": "Distributed temperature and humidity sensors"
+    },
+    "faults": [
+        {
+            "fault_name": "Cleaning / Checking of EMCU Rack",
+            "tools_required": [
+                "Turning Interlock Key",
+                "EMCU Key",
+                "Digital Multimeter (FLUKE 179)",
+                "Soft Low Linting Cloth (KIMBERLY CLARK)",
+                "Cleaning Brush (SAFRAN)",
+                "Dry Vaccum Cleaner (EUREKA FORBES)"
+            ],
+            "safety_warnings": [
+                "Stop Antenna",
+                "Check that there is no voltage (Terminals 2 and 4)"
+            ],
+            "remedy": "Step 1: Go to the Operator Room and find the Console. \nStep 2: Stop the Antenna Transmission and Rotation. \nStep 3: Go to the Equipment Room and find the TCU. \nStep 4: Remove and keep the Turning Interlock Key from the TCU. \nStep 5: Open the EMCU cabinet (consisting of 2 locks) with the opening key. \nStep 6: Deactivate the circuit breakers CB1 and CB2 of the unit. \nStep 7: Check, with a multimeter, that there is no voltage on the outputs of CB1 and CB2 (terminals 2 and 4). \nStep 8: Clean the external structural parts of the ECMU with a soft cloth. \nStep 9: Dry the surface of the electronic equipment. \nStep 10: Remove foreign elements with a clean brush. \nStep 11: Remove foreign elements from the base of the rack with a vacuum cleaner. \nStep 12: Switch on the circuit breakers CB1 and CB2. \nStep 13: Close the EMCU cabinet."
+        },
+        {
+            "fault_name": "Input Supply Not Available (Input LEDs OFF)",
+            "tools_required": [
+                "Digital Multimeter (FLUKE 179)"
+            ],
+            "safety_warnings": [],
+            "remedy": "Potential Reason: Input Supply not available or MCB tripped. \nAction 1: Check supply availability at MCCB input. \nAction 2: Check status of MCB. Switch ON if OFF. \nAction 3: If MCCB tripped, reset. If trips again, disconnect load and check for shorting."
+        },
+        {
+            "fault_name": "Output Supply Not Available (Output LEDs OFF)",
+            "tools_required": [
+                "Digital Multimeter (FLUKE 179)"
+            ],
+            "safety_warnings": [],
+            "remedy": "Potential Reason: Output MCB tripped or Power Supply defective. \nAction 1: Check supply availability at Output. \nAction 2: Replace Power Supply if defective."
+        },
+        {
+            "fault_name": "Communication with Sensors Failure (Rack supply not tripping)",
+            "tools_required": [
+                "Digital Multimeter (FLUKE 179)"
+            ],
+            "safety_warnings": [],
+            "remedy": "Potential Reason: Defective Sensor, Comm cable failure, or PLC defective. \nAction 1: Replace defective sensor. \nAction 2: Check continuity of comm cable. \nAction 3: Check earth leakage relay. \nAction 4: Replace PLC if needed."
+        }
+    ],
+    "maintenance_tasks": {
+        "daily": [],
+        "weekly": [],
+        "monthly": [],
+        "quarterly": [],
+        "half_yearly": [
+            {
+                "task_id": "HALFYEARLY-016",
+                "task_name": "Cleaning and Checking Rack",
+                "description": "External and internal cleaning of EMCU",
+                "tools_required": [
+                    "Soft cloth",
+                    "Compressed air"
+                ],
+                "duration_minutes": 20
+            }
+        ],
+        "annual": []
+    },
+    "test_procedures": [
+        {
+            "test_id": "EMCU-001",
+            "test_name": "Sensor Accuracy Test",
+            "purpose": "Verify temperature and humidity readings",
+            "procedure": [
+                "Deploy reference calibrated thermometer/hygrometer near EMCU sensors",
+                "Compare readings on EMCU panel with reference values"
+            ],
+            "acceptance": "Temperature within ±1°C, Humidity within ±5%"
+        },
+        {
+            "test_id": "EMCU-002",
+            "test_name": "Automatic Disconnect Test",
+            "purpose": "Verify safety logic for equipment protection",
+            "procedure": [
+                "Simulate high temperature condition (> 45°C) at sensor input",
+                "Verify EDR contactors trip as commanded by EMCU PLC"
+            ],
+            "acceptance": "System disconnects within 5 seconds of trip threshold"
+        }
+    ],
+    "startup_procedure": {
+        "sequence": 6,
+        "estimated_time_minutes": 1,
+        "steps": [
+            {
+                "step": 1,
+                "action": "Turn ON CB1 of EMCU",
+                "verification": "CB1 in ON position"
+            },
+            {
+                "step": 2,
+                "action": "Turn ON CB2 of EMCU",
+                "verification": "CB2 in ON position, EMCU PLC powered"
+            }
+        ],
+        "safety_warnings": [
+            "EMCU monitors humidity/temperature - ensure sensors are connected"
+        ]
+    }
+}

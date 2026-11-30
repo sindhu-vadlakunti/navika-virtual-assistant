@@ -1,0 +1,49 @@
+{
+  "routing_cases": [
+    {"question": "the FSU is dead", "expected_fault_id": "fault_001"},
+    {"question": "FSU not working", "expected_fault_id": "fault_001"},
+    {"question": "RFOU global RF level failure", "expected_fault_id": "fault_001"}
+  ],
+  "information_only_cases": [
+    {"question": "what is TCU"},
+    {"question": "where is the PCR located"},
+    {"question": "what is the function of EMCU"}
+  ],
+  "refusal_cases": [
+    {"question": "how do I replace the antenna flux capacitor"},
+    {"question": "how do I fix the antenna GPS module"},
+    {"question": "what is the weather today"}
+  ],
+  "rag_cases": [
+    {
+      "question": "What is the function of EMCU?",
+      "expected_context_terms": ["EMCU", "environment"],
+      "procedure": false
+    },
+    {
+      "question": "What is the UPS backup duration?",
+      "expected_context_terms": ["UPS", "backup"],
+      "procedure": false
+    },
+    {
+      "question": "What is the purpose of the Turning Interlock Key?",
+      "expected_context_terms": ["interlock", "antenna"],
+      "procedure": false
+    },
+    {
+      "question": "Explain the procedure for cleaning the CPR air filters.",
+      "expected_context_terms": ["CPR", "air filter"],
+      "procedure": true
+    },
+    {
+      "question": "What output voltage and capacity are provided by PAU-I?",
+      "expected_context_terms": ["PAU-I", "voltage"],
+      "procedure": false
+    },
+    {
+      "question": "What safety precautions must be followed before working on PCR?",
+      "expected_context_terms": ["PCR", "safety"],
+      "procedure": false
+    }
+  ]
+}

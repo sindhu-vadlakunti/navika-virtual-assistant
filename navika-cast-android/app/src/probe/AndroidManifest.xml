@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:label="NAVIKA Cast Probe"
+        tools:replace="android:label">
+
+        <!--
+            Exported so `adb shell am start -n ...` can launch it. It only shows the
+            system MediaProjection consent dialog; nothing is captured without consent.
+            Not noHistory: the consent dialog covers this activity and noHistory could
+            finish it before onActivityResult arrives.
+        -->
+        <activity
+            android:name=".probe.ProbeActivity"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:taskAffinity="com.navika.cast.probe.consent"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+
+        <service
+            android:name=".probe.ProbeService"
+            android:exported="false"
+            android:foregroundServiceType="mediaProjection" />
+
+    </application>
+
+</manifest>

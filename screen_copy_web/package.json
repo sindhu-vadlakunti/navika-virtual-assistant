@@ -1,0 +1,20 @@
+{
+  "name": "quest-usb-screen-cast",
+  "private": true,
+  "scripts": {
+    "build": "esbuild cast-dependencies.source.js --bundle --format=esm --target=es2022 --outfile=cast-dependencies.js",
+    "serve": "http-server . -c-1"
+  },
+  "dependencies": {
+    "@yume-chan/adb": "2.6.0",
+    "@yume-chan/adb-credential-web": "2.0.1",
+    "@yume-chan/adb-daemon-webusb": "2.3.2",
+    "@yume-chan/adb-scrcpy": "2.3.2",
+    "@yume-chan/scrcpy": "2.3.0",
+    "@yume-chan/scrcpy-decoder-webcodecs": "2.5.3"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.1",
+    "http-server": "14.1.1"
+  }
+}

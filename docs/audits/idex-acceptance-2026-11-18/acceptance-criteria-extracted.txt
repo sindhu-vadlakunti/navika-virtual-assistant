@@ -1,0 +1,457 @@
+=== PDF PAGE 1 ===
+                                                                                                                                                   1
+
+                                                                                                 Trial Directives - DISC VI iDEX Challenge
+                                                                              AI/ML and AR Based Virtual Assistant for Radar Maintenance
+
+
+  Module            Ser           Test Case Title                  TC Description                         Test Data                             Test Steps                         Expected Result                        Result                                  Remarks
+   Name
+
+                                                                  Verify delivered                                                    1. Inspect the workstation,
+                                                                  system inventory and          Approved bill of materials,           headset, accessories and                Workstation, headset,
+                             Delivered system                     configuration.                nominated radar identity              supplied software.                      software and accessories
+                     1       inventory and                        Ref: PRU 13;                  and software/configuration            2. Record serial numbers,               match the approved supply
+                             configuration                        Infrastructure and            manifest.                             versions and interfaces.                list and are configured for the
+                                                                  Resources                                                           3. Reconcile with the                   nominated radar.
+                                                                                                                                      approved delivery list.
+
+                                                                                                                                      1. Start the workstation and            The virtual assistant, AR, AI,
+                                                                  Verify application            Workstation, headset and              headset applications.                   communication and storage
+                     2       Application start-up and             start-up and service          mandatory application                 2. Open the status view.                services start successfully,
+                             service health                       health.                       services in the delivered             3. Check the assistant, AR, AI,         and the maintenance interface
+                                                                  Ref: PFU 67-70, 76            configuration.                        storage and communication               opens without error.
+                                                                                                                                      services.
+
+                                                                                                                                      1. Test valid and invalid               Authorised users can access
+   System                                                         Verify authorised             Approved operator and                 sign-in.                                the assigned functions;
+ Readiness           3       Authorised access and                access and session            administrator accounts,               2. Attempt a restricted action          invalid access is rejected and
+ and Source                  session control                      control.                      invalid credentials and a             as an operator.                         logout terminates the active
+     Data                                                         Ref: PFU 74                   terminated session.                   3. Log out and retry the old            session.
+                                                                                                                                      session.
+
+                                                                                                                                      1. Compare the supplied
+                                                                  Verify radar manuals          Approved operation,                   manuals with the source                 The operation, maintenance
+                             Radar manuals and                    and source baseline.          technical, maintenance and            register.                               and troubleshooting manuals
+                     4       source baseline                      Ref: PRU 1-2; PFU             troubleshooting manuals               2. Open representative                  are complete, readable and
+                                                                  1-6                           with revision list.                   sections and diagrams.                  applicable to the nominated
+                                                                                                                                      3. Check radar applicability            radar.
+                                                                                                                                      and revision identity.
+
+                                                                                                                                      1. Select assets across the
+                                                                  Verify visual assets          Approved internal/external            agreed component list.                  Photographs, schematics and
+                             Visual assets and                    and component                 photographs, component                2. Compare identity,                    3D illustrations correspond to
+                     5       component register                   register.                     details, drawings and 3D              dimensions and labels with              the correct internal and
+                                                                  Ref: PRU 3, 7; PFU            assets.                               approved references.                    external radar components.
+                                                                  7-10, 23-27                                                         3. Record missing or
+                                                                                                                                      unverified assets.
+
+                                                                                                                                      1. Capture the specified
+   Virtual                                                        Verify speech-to-text                                               spoken queries.                         Spoken queries are converted
+Assistant and                                                     recognition.                  Approved voice samples                2. Compare the displayed text           into text with correct
+   Manual            6       Speech-to-text recognition           Ref: PRU 9; PFU 29,           covering radar terminology            with the reference transcript.          recognition of the radar
+  Retrieval                                                       46                            and representative users.             3. Record recognition results           terminology and agreed user
+                                                                                                                                      against the agreed trial                speech samples.
+                                                                                                                                      samples.
+
+=== PDF PAGE 2 ===
+                                                                                                                                                    2
+
+
+ Module            Ser            Test Case Title                   TC Description                         Test Data                              Test Steps                          Expected Result                       Result                                    Remarks
+  Name
+
+                                                                                                 Approved response texts               1. Request spoken playback.              The spoken response conveys
+                                                                  Verify text-to-speech          containing component                  2. Compare the audio with the            the displayed instruction
+                     7      Text-to-speech output                 output.                        names, instructions,                  displayed response.                      correctly, including
+                                                                  Ref: PFU 47                    quantities and units.                 3. Check pronunciation and               component names, quantities
+                                                                                                                                       user comprehension.                      and units.
+
+                                                                  Verify custom                                                        1. Issue each specified                  The specified custom
+                            Custom commands and                   commands and                   Approved command list and             command.                                 commands and radar
+                     8      domain vocabulary                     domain vocabulary.             radar vocabulary.                     2. Repeat using the agreed               vocabulary invoke the
+                                                                  Ref: PFU 30, 50                                                      domain terms.                            intended application
+                                                                                                                                       3. Verify the action performed.          functions.
+
+                                                                                                                                       1. Select a component and
+                                                                  Verify context                                                       submit the initial query.                Responses retain the selected
+                            Context understanding                 understanding and              Approved dialogue                     2. Ask the associated                    radar, component and
+                     9      and follow-up queries                 follow-up queries.             sequences for the selected            follow-up questions.                     maintenance-task context
+                                                                  Ref: PFU 48                    radar and maintenance task.           3. Compare responses with the            throughout the query
+                                                                                                                                       selected task and reference              sequence.
+                                                                                                                                       guidance.
+
+                                                                  Verify manual                  Approved question set and             1. Submit each question.                 The retrieved information
+                            Manual retrieval and                  retrieval and source           approved answer/source                2. Open the retrieved source.            and displayed response
+                    10      source identification                 identification.                references spanning the               3. Check technical content and           correspond to the relevant
+                                                                  Ref: PFU 49                    nominated manuals.                    document/section identity.               section of the approved radar
+                                                                                                                                                                                manual.
+
+                                                                                                                                       1. Select the radar and                  Users can submit queries by
+                                                                  Verify text interaction        Approved maintenance                  component.                               text and receive the
+                    11      Text interaction and input            and input fallback.            queries and corresponding             2. Submit each query through             corresponding maintenance
+                            fallback                              Ref: Project                   reference responses.                  text input.                              guidance within the selected
+                                                                  Appraisal                                                            3. Compare the response with             task.
+                                                                                                                                       the reference guidance.
+
+                                                                                                                                       1. Launch the application on             The AR application runs on
+                                                                  Verify AR headset              Approved headset model,               the delivered headset.                   the supplied headset and
+                    12      AR headset application                application and                deployed application and              2. Load the radar scene and              displays the radar model,
+                            and rendering                         rendering.                     nominated radar scene.                assistant canvas.                        annotations and assistant
+AR Display                                                        Ref: PFU 52                                                          3. Operate through the agreed            canvas correctly.
+    and                                                                                                                                session.
+Interaction                                                                                                                            1. Scan the scene.                       The system identifies the
+                                                                  Verify spatial                 Surveyed radar scene with             2. Compare identified spatial            selected radar scene and
+                    13      Spatial identification and            identification and             agreed reference points,              references with the physical             associates the relevant
+                            scene mapping                         scene mapping.                 lighting and observation              scene.                                   component with its physical
+                                                                  Ref: PFU 53, 61                positions.                            3. Repeat at agreed positions.           location.
+
+=== PDF PAGE 3 ===
+                                                                                                                                                   3
+
+
+Module            Ser            Test Case Title                  TC Description                         Test Data                              Test Steps                          Expected Result                        Result                                   Remarks
+ Name
+
+                                                                 Verify stable
+                                                                 user-relative
+                                                                 placement of Digital                                                1. Spawn the Digital
+                                                                 Twin models, panels                                                 Twin/procedure content.
+                                                                 and annotations                                                     2. Observe it while changing             MR content remains stable
+                                                                 during the supported          Delivered headset,                    head position and viewing                and usable within the
+                                                                 visual-guidance               representative subsystem              angle.                                   supported viewing envelope
+                   14      MR content placement                  workflow. This                model, procedure panel and            3. Use the supported                     and can be predictably
+                           and viewing stability                 architecture-aligned          normal viewing                        recenter/reposition flow.                recentered. Persistent
+                                                                 criterion replaces            movements/recenter action.            4. Confirm UI/model remains              registration to a physical
+                                                                 persistent                                                          comfortably viewable and                 radar is not claimed under
+                                                                 physical-machine                                                    does not unexpectedly                    this revised scope.
+                                                                 anchoring only if                                                   disappear.
+                                                                 formally approved.
+                                                                 Ref: PFU 54
+
+
+                                                                                                                                     1. From the main menu open
+                                                                 Verify the user-facing                                              Subsystem Explorer.
+                                                                 MR navigation flow                                                  2. View the 3D-ASR                       The user can navigate the
+                                                                 from the main menu                                                  introduction and subsystem               supported MR modes and the
+                           MR menu, Subsystem                    into Subsystem                Approved MR menu flow,                list.                                    active
+                   15      Explorer and AI Assistant             Explorer or AI                subsystem catalogue, AI               3. Return and open AI                    component/maintenance step
+                           workflow                              Assistant and back            Server connection and                 Assistant.                               remains consistent when
+                                                                 through the active            maintenance storyboard..              4. Start/receive a guide step.           returning to the guidance
+                                                                 guidance state.                                                     5. Open/close the assistant              view.
+                                                                 Ref: PFU 55-56                                                      panel and return to the active
+                                                                                                                                     step.
+
+
+                                                                                                                                     1. Use hand tracking to select
+                                                                 Verify controller-free                                              main-menu buttons.
+                                                                 hand-tracked                  Representative users, main            2. Use close poke interaction            Supported hand interactions
+                                                                 interaction with              menu, QR/subsystem views,             on a canvas control.                     select and operate the
+                   16      Free-hand UI interaction              supported MR                  Digital Twin parts panel and          3. Use far-ray interaction on a          intended UI controls reliably
+                           and selection                         canvases using poke           procedure controls.                   supported control.                       without requiring a physical
+                                                                 and far-ray selection.                                              4. Operate Digital Twin and              controller.
+                                                                 Ref: PFU 57                                                         procedure buttons from
+                                                                                                                                     practical working positions.
+
+
+=== PDF PAGE 4 ===
+                                                                                                                                                       4
+
+
+  Module            Ser            Test Case Title                   TC Description                          Test Data                               Test Steps                          Expected Result                        Result                                    Remarks
+   Name
+
+                                                                    Verify that the current
+                                                                    maintenance step                                                     1. Open each selected
+                                                                    identifies the intended                                              guidance step.
+                                                                    component using the            Approved maintenance                  2. Compare                                The correct component and
+                                                                    implemented visual             steps with known                      highlighted/labelled                      required action are visually
+                              Visual attention guidance             cue set: outline               component mappings and                components with the reference             identifiable through the
+                     17       and component cues                    colour, X-Ray                  representative                        mapping.                                  configured
+                                                                    transparency, labels,          occluded/internal parts.              3. Confirm X-Ray reveal                   highlight/X-Ray/label/callout
+                                                                    callout line/target and                                              where applicable.                         cues for each active step.
+                                                                    attention pulse.                                                     4. Advance to the next step
+                                                                    Ref: Project                                                         and verify cues update.
+                                                                    Appraisal
+
+
+                                                                                                                                         1. Select View Digital Twin
+                                                                    Verify subsystem                                                     after subsystem identification.           The selected subsystem
+                                                                    Digital Twin                   Approved subsystem 3D                 2. Confirm the correct 3D                 Digital Twin opens and each
+                                                                    presentation, parts-list       models, part database and             subsystem model.                          configured part can be
+                              Digital Twin component                selection, component           configured                            3. Select representative parts            identified through the
+                     18       exploration and part                  identification,                interaction/animation                 from the parts panel.                     implemented parts list, visual
+                              identification                        highlighting and               mappings.                             4. Verify                                 highlighting, labels and
+                                                                    configured animation.                                                label/highlight/X-Ray                     authored animations.
+                                                                    Ref: PFU 10, 59, 66                                                  response and configured
+                                                                                                                                         animation/narration.
+
+
+                                                                    Verify end-to-end                                                    1. Ask the maintenance
+                                                                    synchronisation of                                                   question in the Web chatbot.
+                                                                    AI-generated/approve                                                 2. Send/start the visual guide            For every active guide step,
+                                                                    d guidance with the            Approved multi-step                   on MR.                                    the server and MR
+                              AI Assistant to MR                    MR instruction,                maintenance query                     3. Verify current instruction,            application present the same
+                     19       visual-guidance                       component mapping,             generated in the Web                  subsystem and mapped part.                subsystem/component,
+                              synchronisation                       3D highlight,                  application and sent to the           4. Advance through multiple               instruction and step state
+                                                                    animation and                  connected Quest.                      steps.                                    without skipping or
+                                                                    narration.                                                           5. Confirm text, audio, labels,           cross-mapping.
+                                                                    Ref: PFU 58, 75-76                                                   highlights and animations
+                                                                                                                                         represent the same active step.
+
+                                                                                                                                         1. Submit known fault
+                                                                                                                                         descriptions and compare
+                                                                    Verify production                                                    routed diagnosis/probable                 Known text faults resolve to
+                                                                    text-based fault                                                     cause.                                    the correct approved
+                                                                    routing and, where             Approved known-fault text             2. Exercise normal/unknown                diagnosis. Camera-based
+  AI-Based                    Fault identification and              specifically exercised,        queries plus approved POC             text cases.                               results are accepted only
+ Component           20       classification (text + visual         separately identify the        visual-validation cases;              3. If camera validation is                within the explicitly
+  and Fault                   validation scope)                     maturity of                    radar-trained visual dataset          invoked, run the approved                 approved POC scope until a
+Identification                                                      camera-based visual            where available.                      POC case and record that                  radar-trained dataset/model is
+                                                                    fault classification.                                                scope separately.                         available.
+                                                                    Ref: PFU 32, 64                                                      4. Do not score POC
+                                                                                                                                         substitute-object validation as
+                                                                                                                                         radar-trained CV.
+
+
+=== PDF PAGE 5 ===
+                                                                                                                                                      5
+
+
+  Module            Ser            Test Case Title                   TC Description                         Test Data                               Test Steps                          Expected Result                        Result                                   Remarks
+   Name
+
+                                                                   Verify AI output to            Validated component/fault              1. Generate a model output.              The AI result is transmitted
+                             AI output to assistant and            assistant and AR               cases with approved                    2. Trace it into assistant               to the virtual assistant and
+                     21      AR integration                        integration.                   response and overlay                   guidance and the AR view.                associated AR component
+                                                                   Ref: PFU 33, 65-66,            mappings.                              3. Check case identity,                  with the correct component
+                                                                   77                                                                    component and model version.             and fault identity.
+
+                                                                                                                                         1. Start the nominated task.             Maintenance guidance
+                                                                   Verify sequential              Approved maintenance                   2. Compare every step, branch            follows the approved
+                     22      Sequential maintenance                maintenance and tool           storyboard, manual                     and tool recommendation with             sequence and identifies the
+                             and tool guidance                     guidance.                      procedure and associated               the source.                              tools and test equipment
+                                                                   Ref: PRU 4-6, 8                tools/test-equipment list.             3. Verify required safety                required for each step.
+                                                                                                                                         checks are presented.
+
+                                                                   Verify manual-based                                                   1. Load the schedule and its             Maintenance schedules and
+                                                                   maintenance                    Approved maintenance                   source revision.                         due tasks correspond to the
+                     23      Manual-based                          schedule.                      intervals, reference                   2. Evaluate each reference               applicable radar-manual
+                             maintenance schedule                  Ref: Project                   dates/counters and                     example.                                 instructions and entered
+                                                                   Appraisal                      due/not-due examples.                  3. Record completion and                 maintenance records.
+                                                                                                                                         inspect the next due state.
+   Guided
+Maintenance                                                                                                                              1. Read or import the                    Displayed voltage and
+and Records                                                        Verify voltage and             Approved measurement                   authorised measurement feed.             current information
+                             Voltage and current                   current information.           interface, calibrated                  2. Compare values, units,                corresponds to the selected
+                     24      information                           Ref: Project                   reference and agreed                   point identity and time with             component and approved
+                                                                   Appraisal                      parameter points; no                   the reference.                           reference or input, with
+                                                                                                  unapproved live probing.               3. Interrupt the feed to check           correct units.
+                                                                                                                                         stale-data indication.
+
+                                                                                                                                         1. Execute the task and
+                                                                   Verify automatic               Task with known defect                 capture the permitted                    Defects, user interactions,
+                             Automatic defect and                  defect and interaction         events, user actions and               interaction.                             maintenance actions and
+                     25      interaction records                   records.                       permitted audiovisual                  2. Reopen the defect and                 recordings are stored against
+                                                                   Ref: PFU 69, 78                recording.                             maintenance log.                         the correct radar, component
+                                                                                                                                         3. Replay the associated                 and maintenance session.
+                                                                                                                                         recording.
+
+                                                                   Verify headset and                                                    1. Establish the link.                   The headset and workstation
+                                                                   workstation                    Approved communication                 2. Exchange task state, inputs           exchange user inputs, AI
+                     26      Headset and workstation               communication.                 link and simultaneous                  and rendered guidance.                   results, annotations and
+                             communication                         Ref: PRU 13; PFU               assistant, image and AR                3. Monitor continuity, delay             maintenance status correctly
+                                                                   39-41, 71, 76                  traffic.                               and errors.                              during the integrated
+                                                                                                                                                                                  workflow.
+ Integration,                                                      Verify retrieval of
+Archives and                                                       archived maintenance                                                  1. Create/archive
+Cybersecurit                                                       cases and recordings                                                  representative cases.                    The local NAVIKA archive
+       y                                                           from the integrated            Known local cases with                 2. Retrieve by date/status/case          returns the correct
+                             Local archive and                     local NAVIKA server            dates, radar/component                 identity.                                maintenance case, metadata
+                     27      maintenance-case                      rather than requiring          identity, status, metadata             3. Open associated                       and associated evidence
+                             retrieval                             a separate archive             and recordings.                        recording/evidence.                      without requiring an external
+                                                                   tier.                                                                 4. Compare retrieved content             archive server.
+                                                                   Ref: PRU 11; PFU                                                      with the original case.
+                                                                   34-36, 72
+
+=== PDF PAGE 6 ===
+                                                                                                                                                    6
+
+
+Module            Ser            Test Case Title                   TC Description                         Test Data                               Test Steps                          Expected Result                        Result                                    Remarks
+ Name
+
+                                                                                                                                       1. Confirm the system is
+                                                                 Verify the agreed                                                     operating in the approved
+                                                                 offline update                                                        offline configuration.                   Authorised local updates are
+                                                                 mechanism for an                                                      2. Apply an authorised local             applied without
+                                                                 isolated deployment.           Approved versioned local               knowledge/update package                 internet/private-cloud
+                           Authorised offline/local              This replaces                  update package/media,                  using the approved path.                 dependency, with traceable
+                   28      update and                            private-cloud                  current knowledge-base                 3. Verify version/content                version/content identity and
+                           synchronisation                       synchronisation only           version and pending local              identity.                                no loss of local records.
+                                                                 after contractual              records.                               4. Confirm local records                 Application update/rollback
+                                                                 scope approval.                                                       remain intact.                           is scored separately under
+                                                                 Ref: PRU 12; PFU                                                      5. Record whether                        TC-35.
+                                                                 37-38, 73                                                             application-binary
+                                                                                                                                       update/rollback is separately
+                                                                                                                                       available.
+
+                                                                                                                                       1. Apply an approved
+                                                                 Verify controlled                                                     knowledge/fault-content
+                                                                 knowledge-base                 Approved knowledge                     update.                                  Knowledge content can be
+                                                                 update and separately          package, application version           2. Verify content/version.               updated under access control.
+                           Controlled knowledge                  verify                         package and retained                   3. Attempt controlled                    Application version
+                   29      update and application                application-version            working                                application-version update               install/rollback must also
+                           version management                    update/rollback.               configuration/backup.                  using the approved package.              succeed before the complete
+                                                                 Ref: PRU 12; PFU                                                      4. Verify recorded version and           test case is accepted.
+                                                                 37-38                                                                 rollback to the prior working
+                                                                                                                                       configuration.
+
+
+                                                                 Verify                                                                1. Check configured                      Communication and access
+                                                                 communication and              Approved security                      protection on actual interfaces.         controls conform to the
+                   30      Communication and data                data access                    architecture, role matrix and          2. Attempt access without the            approved security
+                           access protection                     protection.                    authorised test                        required permission.                     architecture and prevent
+                                                                 Ref: PFU 35, 40, 74            accounts/endpoints.                    3. Review exposed services               unauthorised access to
+                                                                                                                                       and test logs.                           system data.
+
+                                                                                                                                       1. Interrupt the link and                A communication or
+                                                                 Verify connection              Active saved case,                     observe the task.                        application interruption is
+                   31      Connection loss, restart              loss, restart and              controlled local-link                  2. Restore connectivity and              indicated, and restoration
+                           and recovery                          recovery.                      interruption and application           restart the application.                 recovers the saved
+                                                                 Ref: PFU 70-71, 78             restart.                               3. Reopen the case and inspect           maintenance case and
+                                                                                                                                       state/history.                           associated records.
+
+                                                                                                                                       1. Generate each agreed event.           Application errors, access
+                           Audit, error and backup               Verify audit, error and        Known login, task, update,             2. Review logs and backup                events, updates, archives and
+                   32      monitoring                            backup monitoring.             archive, backup and                    status.                                  backup operations are
+                                                                 Ref: PFU 69, 74, 78            controlled-error events.               3. Trace event identity, time            recorded with the relevant
+                                                                                                                                       and outcome.                             time, identity and outcome.
+
+=== PDF PAGE 7 ===
+                                                                                                                                                     7
+
+
+ Module             Ser            Test Case Title                  TC Description                          Test Data                              Test Steps                          Expected Result                       Result                                    Remarks
+   Name
+
+                                                                                                                                        1. Deliver the agreed five-day
+                                                                   Verify onsite training        Five nominated Navy/BEL                onsite course.                           Onsite training is completed
+                                                                   delivery.                     personnel, five-day                    2. Cover headset/application,            for 5 Navy/BEL personnel
+                     33      Onsite training delivery              Ref: PRU 15; PFU              programme and attendance               architecture, workstation/OS             over 5 days, covering
+                                                                   79-85                         records.                               and troubleshooting.                     operation and troubleshooting
+                                                                                                                                        3. Record attendance and                 of the supplied system.
+                                                                                                                                        training material issued.
+
+                                                                                                                                        1. Inspect one printed English           One printed English
+                                                                   Verify printed and            Operator, training and                 operator/training manual set.            operator/training manual set
+                             Printed and PDF                       PDF documentation             technical documentation                2. Open the PDF set and                  and one PDF set are supplied,
+                     34      documentation handover                handover.                     matching the delivered                 technical documents.                     together with technical
+                                                                   Ref: PRU 16-17; PFU           version.                               3. Check operation, recovery,            documentation matching the
+  Training,                                                        86-90                                                                interfaces and limitations               delivered system.
+Documentati                                                                                                                             against delivery.
+   on and
+   Product                                                                                                                              1. Review the offered period
+   Support                                                         Verify warranty               Warranty certificate, scope,           and coverage.                            A 12-month warranty is
+                     35      Warranty arrangements                 arrangements.                 commencement event and                 2. Check the contractual start           provided for the supplied
+                                                                   Ref: PRU 18                   support contact.                       event and reporting route.               system in accordance with
+                                                                                                                                        3. Record exclusions and                 the agreed warranty terms.
+                                                                                                                                        agreed service terms.
+
+                                                                                                                                        1. Review the 5-year AMC
+                                                                                                                                        arrangement.                             A 5-year AMC and
+                                                                   Verify aMC and                Five-year AMC/support                  2. Check support,                        lifecycle-support
+                     36      AMC and lifecycle                     lifecycle support.            plan, responsibilities, spares         maintenance, dependencies                arrangement is provided in
+                             support                               Ref: PRU 21                   and software support                   and obsolescence provisions.             accordance with the agreed
+                                                                                                 provisions.                            3. Record contractual                    scope and terms.
+                                                                                                                                        coverage, timing and service
+                                                                                                                                        terms.
+
+                                                                                                                                        1. Review the trial procedure            Inspection and trial
+                                                                   Verify QAP, ATP and           Mutually agreed ATP, trial             and acceptance criteria.                 procedures are mutually
+                             QAP, ATP and trial                    trial readiness.              configuration, reference               2. Check the required                    agreed, and the required
+                     37      readiness                             Ref: PRU 14, 19;              data and inspection                    hardware, software and                   configuration, test data and
+                                                                   PFU 42-44                     checklist.                             reference data.                          acceptance criteria are
+                                                                                                                                        3. Confirm readiness for the             available before execution.
+                                                                                                                                        specified trials.
+ Inspection
+     and                                                                                                                                1. Complete identification,              The complete
+Acceptance                                                                                                                              query, AR guidance and                   radar-maintenance workflow
+                                                                                                                                        authorised maintenance steps.            operates successfully through
+                                                                   Verify final integrated       Approved radar scenario,               2. Log/retrieve the case and             component identification,
+                     38      Final integrated user trial           user trial.                   delivered configuration and            exercise the approved archive            virtual assistance, AR
+                                                                   Ref: PFU 67, 75-78            nominated user/witnesses.              path.                                    guidance, maintenance
+                                                                                                                                        3. Record every defect and               recording and retrieval; trial
+                                                                                                                                        evidence reference.                      results and acceptance
+                                                                                                                                                                                 records are completed.
+
+=== PDF PAGE 8 ===
+                                                                                                                                                      8
+
+
+ Module            Ser             Test Case Title                   TC Description                         Test Data                               Test Steps                          Expected Result                         Result                                    Remarks
+  Name
+
+                                                                   Verify protected                                                      1. Sign in as superadmin.
+                                                                   superadmin functions,                                                 2. Change an allowed runtime              Only authorised superadmin
+                                                                   privileged                     Superadmin identity, normal            setting and perform a                     actions succeed and each
+                    39       Superadmin control and                configuration/fault            admin/user accounts and                privileged fault/settings                 privileged action is recorded
+                             append-only audit trail               administration and             representative privileged              action.                                   with traceable
+                                                                   append-only audit              actions.                               3. Attempt the same action as             identity/time/outcome.
+                                                                   logging.                                                              an unauthorized user.
+                                                                                                                                         4. Review the action log.
+
+                                                                   Verify authorised live                                                1. Change an allowed runtime              Approved runtime/site
+                                                                   configuration of                                                      setting as superadmin.                    settings persist and affect the
+                                                                   operational settings,          Approved setting values,               2. Update an                              application without
+                    40       Runtime settings and site             feature flags,                 feature flag, announcement             announcement/feature flag.                modifying source code or
+                             branding control                      announcements and              text and logo asset.                   3. Upload/reset branding.                 exposing the function to
+                                                                   branding without a                                                    4. Reopen the Web app and                 unauthorised users.
+                                                                   code deployment.                                                      verify applied state.
+
+
+                                                                                                                                         1. Open the spare-parts
+                                                                   Verify spare-parts                                                    reference view.                           The application presents the
+                                                                   reference data and             Approved spare-parts                   2. Search/select representative           correct spare-parts catalogue
+                             Spare-parts catalogue and             analytics derived              catalogue and representative           parts.                                    and produces traceable usage
+                    41       usage analytics                       from spare usage               fault/procedure set.                   3. Open spares analytics.                 analytics from the
+                                                                   across fault                                                          4. Compare usage patterns                 maintenance/fault data.
+                                                                   procedures.                                                           with procedures that reference
+                                                                                                                                         the selected spares.
+Additional
+  Product                                                                                                                                1. Download/open the import
+Capabilities                                                                                                                             template.
+                                                                   Verify controlled                                                     2. Populate representative
+                                                                   migration of                   Approved import template               historical records.                       Valid historical records are
+                                                                   historical                     with valid rows plus                   3. Submit through the bulk                imported with correct field
+                    42       Logbook bulk import                   paper/spreadsheet              deliberately                           import function.                          mapping and validation
+                                                                   logbook data using             invalid/duplicate examples.            4. Review validation feedback             feedback; invalid records are
+                                                                   the provided                                                          and imported records.                     rejected or clearly reported.
+                                                                   bulk-import template.                                                 5. Confirm invalid rows do not
+                                                                                                                                         silently corrupt the logbook.
+
+                                                                   Verify browser-based                                                  1. Connect the Quest through
+                                                                   viewing/recording of                                                  the approved local/USB path.              The browser displays the
+                                                                   the Quest display for          Connected Quest headset,               2. Open Screen Cast.                      current Quest view with
+                    43       Quest screen cast for                 supervision, training          browser Screen Cast page               3. Start display mirroring.               acceptable continuity and
+                             supervision and training              and demonstration              and permitted recording                4. Perform a short MR                     keeps screen casting separate
+                                                                   without altering the           configuration.                         interaction.                              from the visual-guidance data
+                                                                   MR guidance data                                                      5. If permitted, record and               contract.
+                                                                   path.                                                                 replay the cast.
+
+=== PDF PAGE 9 ===
+                                                                                                                                                        9
+
+
+     Module            Ser            Test Case Title                   TC Description                         Test Data                              Test Steps                          Expected Result                        Result                                   Remarks
+      Name
+
+
+                                                                                                                                           1. Run the fault-catalog
+                                                                      Verify automated               Current fault_data.json and           routing test suite.                      The curated fault catalogue
+                                Fault-catalog data-quality            quality checks across          the project                           2. Review every failing                  passes the agreed
+                        44      gate                                  the curated fault              routing/data-quality test             fault/safety-routing case.               routing/data-quality threshold
+                                                                      catalogue before               suite.                                3. Correct data/routing issues.          with no unresolved critical
+                                                                      release/trial.                                                       4. Re-run until the approved             safety-routing errors.
+                                                                                                                                           threshold is met.
+

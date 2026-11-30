@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Required to call startForeground() (API 28+). -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <!-- Required for a foreground service of type mediaProjection when targeting API 34. -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION" />
+
+    <!-- No launcher entry: the app is started by the NAVIKA PC tools over ADB. -->
+    <application
+        android:allowBackup="false"
+        android:label="NAVIKA Cast" />
+
+</manifest>

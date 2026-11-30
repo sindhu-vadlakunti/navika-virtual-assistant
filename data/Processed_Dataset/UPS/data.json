@@ -1,0 +1,279 @@
+{
+    "subsystem": "UPS",
+    "full_name": "Uninterruptible Power Supply",
+    "description": "The UPS ensures continuous power supply to critical radar subsystems (CPR, PCR, EC) with 10-minute battery backup. It converts ship's 3-phase 380/415/440 VAC input to regulated 1-phase 230 VAC, 50 Hz output. Preventive maintenance includes checking for corrosion, cleaning air filters, and maintaining the 196VDC battery bank.",
+    "specifications": {
+        "part_number": "104100002647",
+        "input": "2-Phase, 380/415 VAC, 50 Hz",
+        "output": "1-Phase, 230 VAC, 50 Hz, 7 kVA",
+        "backup_time_minutes": 10,
+        "battery_bank": {
+            "configuration": "16 series batteries, 12V 26AH each (196 VDC total)",
+            "battery_part_number": "457500000208",
+            "box_packing_dimensions": {
+                "width_mm": 640,
+                "depth_mm": 560,
+                "height_mm": 400
+            }
+        },
+        "dimensions": {
+            "width_mm": 600,
+            "depth_mm": 900,
+            "height_mm": 1437,
+            "tolerance_mm": 10
+        },
+        "weight_kg": 419,
+        "weight_tolerance_kg": 10
+    },
+    "faults": [
+        {
+            "fault_name": "Replacement of Batteries / Voltage Low",
+            "tools_required": [
+                "Digital Multimeter (FLUKE 179)",
+                "Standard Tool Set (FACOM CM.EL33)"
+            ],
+            "safety_warnings": [
+                "Switch off the UPS rack (All MCBs)",
+                "Use insulated tools"
+            ],
+            "remedy": "Step 1: Check the overall voltage of the batteries. It should be 196VDC at the battery bank output MCB. \nStep 2: If the requisite voltage doesn't meet after charging or batteries are not holding the charge for the required duration, proceed with the replacement of batteries. \nStep 3: Switch off the UPS rack by switching off all the MCBs available on the Power Distribution unit of the UPS. \nStep 4: Disconnect the power plug (J1 & J2) from the top plate of the UPS rack. \nStep 5: Unscrew the Battery Bank Tray and pull the tray towards the front. \nStep 6: Unscrew the Wire connected to the MCB of the Battery Bank. \nStep 7: Unscrew the wire connector to the battery (connected with the exhaust fan fitted on the tray) and unscrew the battery tray. \nStep 8: Bring out the Battery Tray from the drawer and unscrew the Battery Clamp and Battery Terminal. \nStep 9: Place the new battery onto the Battery Tray and screw all the terminals with wire prepared with Lugs (Ring Type – 4sq.mm). \nStep 10: Place the Battery Tray fitted with a Clamp onto the drawer and mount all the nuts."
+        },
+        {
+            "fault_name": "Detailed Visual Inspection (Corrosion)",
+            "tools_required": [
+                "WD-40",
+                "Standard Tool Set (FACOM CM.EL33)"
+            ],
+            "safety_warnings": [
+                "Switch off the system before applying WD-40"
+            ],
+            "remedy": "Step 1: Visually inspect UPS from outside for any corrosion, damage or accumulation of dust. \nStep 2: Open the UPS and perform the visual inspection from the inside for any dust, debris or corrosion. \nStep 3: Inspect interconnection cables for any damages or loose connections. \nStep 4: In case of any rusted connection, switch off the system and apply WD-40 for the removal of rust."
+        },
+        {
+            "fault_name": "Cleaning of Air Filters",
+            "tools_required": [
+                "Compressor (UNICA Fenix MC Serie 100)"
+            ],
+            "safety_warnings": [],
+            "remedy": "Step 1: Open the front and Rear doors of UPS and inspect the filters. \nStep 2: Use the blower to clean the dust from intake and outlet filters. \nStep 3: Check that blown dust does not accumulate on connections or any internal components of UPS."
+        },
+        {
+            "fault_name": "Basic Visual Inspection and Cleaning",
+            "tools_required": [
+                "Soft Low Linting Cloth (KIMBERLY CLARK)"
+            ],
+            "safety_warnings": [],
+            "remedy": "Step 1: Check the UPS rack for any dust/debris/loose items. \nStep 2: Clean the connector panel exterior with a soft cloth. \nStep 3: Check and ensure no loose clothes or other items are kept on top of it."
+        },
+        {
+            "fault_name": "No Power Available to Equipment (2Ph Input LEDs ON)",
+            "tools_required": [
+                "Digital Multimeter (FLUKE 179)"
+            ],
+            "safety_warnings": [],
+            "remedy": "Potential Reason: Ship supply not available or MCB in PDP tripped. \nAction 1: Check/restore ship power supply in PDP. \nAction 2: Switch ON the MCB on the PDP. If tripping persists, investigate short-circuit."
+        },
+        {
+            "fault_name": "ACH Power Not Available (ACH LED OFF)",
+            "tools_required": [
+                "Digital Multimeter (FLUKE 179)"
+            ],
+            "safety_warnings": [],
+            "remedy": "Potential Reason: 1 Phase Ship ACH supply not available or MCB in PDP tripped. \nAction 1: Check if ACH ship power supply is available in PDP. \nAction 2: Switch ON MCB in PDP."
+        },
+        {
+            "fault_name": "UPS Output Not Available (UPS O/p LED OFF)",
+            "tools_required": [],
+            "safety_warnings": [],
+            "remedy": "Potential Reason: IT MCB / UPS I/P MCB / UPS O/P PCB tripped. \nAction 1: Check reasons for MCB tripping. \nAction 2: Bypass UPS to continue operation (without backup)."
+        },
+        {
+            "fault_name": "Non-regulated Output (Charge Fault)",
+            "tools_required": [],
+            "safety_warnings": [],
+            "remedy": "Potential Reason: Battery Deep Discharged or Power Board Fault. \nAction 1: Close utility and battery switch, click ON/OFF to light up LCD. Maintain for 10-30 mins to charge. \nAction 2: Approach OEM for Power Board replacement."
+        },
+        {
+            "fault_name": "UPS Battery Backup < 10 Minutes",
+            "tools_required": [],
+            "safety_warnings": [],
+            "remedy": "Potential Reason: Battery Discharged or Faulty. \nAction 1: Charge battery bank for 8 hours. \nAction 2: If charge not holding, approach OEM for battery bank replacement."
+        }
+    ],
+    "maintenance_tasks": {
+        "daily": [],
+        "weekly": [],
+        "monthly": [
+            {
+                "task_id": "MONTHLY-005",
+                "task_name": "Basic Visual Inspection and Cleaning",
+                "description": "External inspection for damage/corrosion and cleaning",
+                "tools_required": [
+                    "Soft cloth"
+                ],
+                "duration_minutes": 15
+            }
+        ],
+        "quarterly": [],
+        "half_yearly": [
+            {
+                "task_id": "HALFYEARLY-018",
+                "task_name": "Detailed Visual Inspection for Corrosion and Damage",
+                "description": "Thorough inspection for any signs of deterioration",
+                "tools_required": [
+                    "Visual inspection",
+                    "Flashlight"
+                ],
+                "duration_minutes": 30
+            },
+            {
+                "task_id": "HALFYEARLY-019",
+                "task_name": "Cleaning of Air Filters",
+                "description": "Clean or replace UPS air filters",
+                "tools_required": [
+                    "Replacement air filters",
+                    "Vacuum cleaner"
+                ],
+                "duration_minutes": 20
+            }
+        ],
+        "annual": []
+    },
+    "test_procedures": [
+        {
+            "test_id": "UPS-001",
+            "test_name": "No-Load Power ON Test",
+            "purpose": "Verify UPS starts without load",
+            "procedure": [
+                "Connect input supply (415 VAC 2-Ph)",
+                "Switch ON IT Mains MCB",
+                "Switch ON UPS I/P MCB",
+                "Switch ON both Battery Bank MCBs",
+                "Press UPS ON button",
+                "Turn CO switch from OFF to UPS position",
+                "Verify green LED indication",
+                "Check LCD panel displays correctly"
+            ],
+            "acceptance": "UPS powers ON, displays show normal operation"
+        },
+        {
+            "test_id": "UPS-002",
+            "test_name": "Full-Load Test",
+            "purpose": "Verify UPS operates at rated load",
+            "test_load": "7 kVA",
+            "procedure": [
+                "Power ON UPS as per No-Load test",
+                "Connect 7 kVA load bank",
+                "Measure input voltage, current, frequency",
+                "Measure output voltage, current, frequency",
+                "Calculate efficiency"
+            ],
+            "acceptance": {
+                "output_voltage": "230 VAC ± 5%",
+                "output_frequency": "50 Hz ± 1%",
+                "efficiency": "> 90%",
+                "THD": "< 5%"
+            }
+        },
+        {
+            "test_id": "UPS-003",
+            "test_name": "Battery Backup Test",
+            "purpose": "Verify 10-minute backup at rated load",
+            "procedure": [
+                "Load UPS to rated capacity (7 kVA)",
+                "Disconnect input mains supply",
+                "UPS should switch to battery mode",
+                "Monitor output voltage and frequency",
+                "Time until low battery alarm",
+                "Time until UPS shutdown"
+            ],
+            "acceptance": {
+                "backup_time": "> 10 minutes at full load",
+                "output_voltage_regulation": "230 VAC ± 10%",
+                "transfer_time": "< 10 ms"
+            }
+        },
+        {
+            "test_id": "UPS-004",
+            "test_name": "Cold Start Test",
+            "purpose": "Verify UPS starts without mains",
+            "procedure": [
+                "Disconnect input mains",
+                "Ensure batteries are charged",
+                "Press ON button",
+                "Verify UPS starts on battery",
+                "Connect load and verify output"
+            ],
+            "acceptance": "UPS starts and delivers rated output"
+        },
+        {
+            "test_id": "UPS-005",
+            "test_name": "Manual Bypass Test",
+            "purpose": "Verify bypass operation for maintenance",
+            "procedure": [
+                "With UPS running and load connected",
+                "Switch to bypass mode",
+                "Verify load transfers to bypass",
+                "Check output voltage from bypass source",
+                "Switch back to normal mode"
+            ],
+            "acceptance": "Seamless transfer, output maintained"
+        },
+        {
+            "test_id": "UPS-006",
+            "test_name": "Noise Level Test",
+            "purpose": "Verify acoustic noise compliance",
+            "measurement_distance": "1 meter",
+            "acceptance": "< 60 dB at 1 meter"
+        }
+    ],
+    "startup_procedure": {
+        "sequence": 4,
+        "estimated_time_minutes": 3,
+        "steps": [
+            {
+                "step": 1,
+                "action": "Verify the input power connection",
+                "verification": "Check ship supply 3-phase connection"
+            },
+            {
+                "step": 2,
+                "action": "Switch ON IT Mains MCB",
+                "verification": "MCB in ON position"
+            },
+            {
+                "step": 3,
+                "action": "Switch ON UPS I/P",
+                "verification": "Input power indicator ON"
+            },
+            {
+                "step": 4,
+                "action": "Switch ON CB's of both battery banks (Bank 1, Bank 2)",
+                "verification": "Both battery bank CBs in ON position"
+            },
+            {
+                "step": 5,
+                "action": "Wait for 15 seconds - the UPS will turn ON and OUTPUT LED in UPS panel will glow",
+                "verification": "OUTPUT LED glowing, UPS online"
+            },
+            {
+                "step": 6,
+                "action": "Turn the changeover knob in Switch panel from OFF to UPS position",
+                "verification": "Changeover switch in UPS position"
+            },
+            {
+                "step": 7,
+                "action": "Switch ON the IT/UPS O/P",
+                "verification": "Output power available"
+            },
+            {
+                "step": 8,
+                "action": "Switch ON the UPS PWR (CB 4) in UPS rack",
+                "verification": "UPS PWR CB in ON position"
+            }
+        ],
+        "safety_warnings": [
+            "Wait full 15 seconds for UPS self-test before proceeding"
+        ]
+    }
+}

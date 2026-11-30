@@ -1,0 +1,470 @@
+{
+  "scope": "Actual running NAVIKA HTTP answers; no maintenance queries or settings changes.",
+  "rows": [
+    {
+      "question": "What is the function of the Digital Receiver Card (DRC) in PCR?",
+      "seconds": 13.03,
+      "response": {
+        "answer": "I couldn't find enough supported information to answer this question. Please clarify the component or check the approved manual.",
+        "related_videos": [],
+        "related_resources": {
+          "order": [],
+          "sections": {},
+          "intents": [
+            "reference"
+          ],
+          "primary": "reference"
+        },
+        "language": "en",
+        "animation_trigger": null,
+        "logbook_ser": null,
+        "is_fixed_fault": false,
+        "fault_id": null,
+        "validation_available": false,
+        "validation_workflow_id": null,
+        "clarification_required": false,
+        "clarification_options": [],
+        "clarification_fault_name": null,
+        "clarification_question": null,
+        "visual_guide_available": false,
+        "visual_guide_id": null,
+        "visual_guide_title": null,
+        "visual_guide_step_count": 0,
+        "animation_details": {
+          "mode": "none",
+          "animation_required": false,
+          "animation_trigger": null,
+          "guide_id": null,
+          "total_steps": 0,
+          "steps": [],
+          "reason": "No approved mixed-reality animation is mapped to this response."
+        },
+        "work_answer": {
+          "version": 1,
+          "answer_type": "insufficient_info",
+          "title": "What is the function of the Digital Receiver Card (DRC) in PCR?",
+          "summary": "I couldn't find enough supported information to answer this question. Please clarify the component or check the approved manual.",
+          "steps": [],
+          "safety_notices": [],
+          "tools": [],
+          "verification_checks": [],
+          "escalation_rule": "",
+          "sources": [
+            {
+              "name": "3D ASR CHARTS",
+              "subsystem": "",
+              "section": "Digitization and processing"
+            },
+            {
+              "name": "User Handbook ASR#6",
+              "subsystem": "",
+              "section": ""
+            },
+            {
+              "name": "Technical Manual Part II ASR#6",
+              "subsystem": "",
+              "section": ""
+            }
+          ],
+          "work_record": {
+            "eligible": false,
+            "auto_created": false,
+            "logbook_ser": null,
+            "record_type": "maintenance",
+            "requires_technician_confirmation": false
+          },
+          "visual_guide": {
+            "eligible": false,
+            "mode": "not_mapped",
+            "reason": "An ordered procedure is needed before it can be sent to Quest."
+          }
+        },
+        "conversation_id": "73674a8ce0764b648699fecb1921f00b"
+      }
+    },
+    {
+      "question": "What is its function?",
+      "seconds": 4.56,
+      "response": {
+        "answer": "I couldn't find enough supported information to answer this question. Please clarify the component or check the approved manual.",
+        "related_videos": [],
+        "related_resources": {
+          "order": [],
+          "sections": {},
+          "intents": [
+            "reference"
+          ],
+          "primary": "reference"
+        },
+        "language": "en",
+        "animation_trigger": null,
+        "logbook_ser": null,
+        "is_fixed_fault": false,
+        "fault_id": null,
+        "validation_available": false,
+        "validation_workflow_id": null,
+        "clarification_required": false,
+        "clarification_options": [],
+        "clarification_fault_name": null,
+        "clarification_question": null,
+        "visual_guide_available": false,
+        "visual_guide_id": null,
+        "visual_guide_title": null,
+        "visual_guide_step_count": 0,
+        "animation_details": {
+          "mode": "none",
+          "animation_required": false,
+          "animation_trigger": null,
+          "guide_id": null,
+          "total_steps": 0,
+          "steps": [],
+          "reason": "No approved mixed-reality animation is mapped to this response."
+        },
+        "work_answer": {
+          "version": 1,
+          "answer_type": "insufficient_info",
+          "title": "What is its function?",
+          "summary": "I couldn't find enough supported information to answer this question. Please clarify the component or check the approved manual.",
+          "steps": [],
+          "safety_notices": [],
+          "tools": [],
+          "verification_checks": [],
+          "escalation_rule": "",
+          "sources": [
+            {
+              "name": "3D ASR CHARTS",
+              "subsystem": "",
+              "section": "Digitization and processing"
+            },
+            {
+              "name": "User Handbook ASR#6",
+              "subsystem": "",
+              "section": ""
+            },
+            {
+              "name": "Technical Manual Part II ASR#6",
+              "subsystem": "",
+              "section": ""
+            }
+          ],
+          "work_record": {
+            "eligible": false,
+            "auto_created": false,
+            "logbook_ser": null,
+            "record_type": "maintenance",
+            "requires_technician_confirmation": false
+          },
+          "visual_guide": {
+            "eligible": false,
+            "mode": "not_mapped",
+            "reason": "An ordered procedure is needed before it can be sent to Quest."
+          }
+        },
+        "conversation_id": "73674a8ce0764b648699fecb1921f00b"
+      }
+    },
+    {
+      "question": "What is the output power supply of PAU-II?",
+      "seconds": 7.62,
+      "response": {
+        "answer": "The output power supply of PAU-II is 440 VAC, 3-Phase, 50 Hz, 20 kVA.",
+        "related_videos": [],
+        "related_resources": {
+          "order": [],
+          "sections": {},
+          "intents": [
+            "reference"
+          ],
+          "primary": "reference"
+        },
+        "language": "en",
+        "animation_trigger": null,
+        "logbook_ser": null,
+        "is_fixed_fault": false,
+        "fault_id": null,
+        "validation_available": false,
+        "validation_workflow_id": null,
+        "clarification_required": false,
+        "clarification_options": [],
+        "clarification_fault_name": null,
+        "clarification_question": null,
+        "visual_guide_available": false,
+        "visual_guide_id": null,
+        "visual_guide_title": null,
+        "visual_guide_step_count": 0,
+        "animation_details": {
+          "mode": "none",
+          "animation_required": false,
+          "animation_trigger": null,
+          "guide_id": null,
+          "total_steps": 0,
+          "steps": [],
+          "reason": "No approved mixed-reality animation is mapped to this response."
+        },
+        "work_answer": {
+          "version": 1,
+          "answer_type": "reference",
+          "title": "What is the output power supply of PAU-II?",
+          "summary": "The output power supply of PAU-II is 440 VAC, 3-Phase, 50 Hz, 20 kVA.",
+          "steps": [],
+          "safety_notices": [],
+          "tools": [],
+          "verification_checks": [],
+          "escalation_rule": "",
+          "sources": [
+            {
+              "name": "system specifications",
+              "subsystem": "",
+              "section": ""
+            },
+            {
+              "name": "data",
+              "subsystem": "PAU",
+              "section": ""
+            }
+          ],
+          "work_record": {
+            "eligible": false,
+            "auto_created": false,
+            "logbook_ser": null,
+            "record_type": "maintenance",
+            "requires_technician_confirmation": false
+          },
+          "visual_guide": {
+            "eligible": false,
+            "mode": "not_mapped",
+            "reason": "An ordered procedure is needed before it can be sent to Quest."
+          }
+        },
+        "conversation_id": "73674a8ce0764b648699fecb1921f00b"
+      }
+    },
+    {
+      "question": "What is the weight of AAG?",
+      "seconds": 0.99,
+      "response": {
+        "answer": "The reference records disagree (AAG weight kg: 3800 kg versus 4535 kg). Confirm the applicable approved manual and configuration before selecting a value.",
+        "related_videos": [],
+        "related_resources": {
+          "order": [],
+          "sections": {},
+          "intents": [
+            "reference"
+          ],
+          "primary": "reference"
+        },
+        "language": "en",
+        "animation_trigger": null,
+        "logbook_ser": null,
+        "is_fixed_fault": false,
+        "fault_id": null,
+        "validation_available": false,
+        "validation_workflow_id": null,
+        "clarification_required": false,
+        "clarification_options": [],
+        "clarification_fault_name": null,
+        "clarification_question": null,
+        "visual_guide_available": false,
+        "visual_guide_id": null,
+        "visual_guide_title": null,
+        "visual_guide_step_count": 0,
+        "animation_details": {
+          "mode": "none",
+          "animation_required": false,
+          "animation_trigger": null,
+          "guide_id": null,
+          "total_steps": 0,
+          "steps": [],
+          "reason": "No approved mixed-reality animation is mapped to this response."
+        },
+        "work_answer": {
+          "version": 1,
+          "answer_type": "reference",
+          "title": "What is the weight of AAG?",
+          "summary": "The reference records disagree (AAG weight kg: 3800 kg versus 4535 kg). Confirm the applicable approved manual and configuration before selecting a value.",
+          "steps": [],
+          "safety_notices": [],
+          "tools": [],
+          "verification_checks": [
+            "The reference records disagree (AAG weight kg: 3800 kg versus 4535 kg). Confirm the applicable approved manual and configuration before selecting a value."
+          ],
+          "escalation_rule": "",
+          "sources": [
+            {
+              "name": "system specifications",
+              "subsystem": "",
+              "section": ""
+            },
+            {
+              "name": "data",
+              "subsystem": "AAG",
+              "section": ""
+            }
+          ],
+          "work_record": {
+            "eligible": false,
+            "auto_created": false,
+            "logbook_ser": null,
+            "record_type": "maintenance",
+            "requires_technician_confirmation": false
+          },
+          "visual_guide": {
+            "eligible": false,
+            "mode": "not_mapped",
+            "reason": "An ordered procedure is needed before it can be sent to Quest."
+          }
+        },
+        "conversation_id": "73674a8ce0764b648699fecb1921f00b"
+      }
+    },
+    {
+      "question": "What is the function of QZX-999 in PCR?",
+      "seconds": 0.89,
+      "response": {
+        "answer": "I couldn't find relevant information in the knowledge base for this question.",
+        "related_videos": [],
+        "related_resources": {
+          "order": [],
+          "sections": {},
+          "intents": [
+            "reference"
+          ],
+          "primary": "reference"
+        },
+        "language": "en",
+        "animation_trigger": null,
+        "logbook_ser": null,
+        "is_fixed_fault": false,
+        "fault_id": null,
+        "validation_available": false,
+        "validation_workflow_id": null,
+        "clarification_required": false,
+        "clarification_options": [],
+        "clarification_fault_name": null,
+        "clarification_question": null,
+        "visual_guide_available": false,
+        "visual_guide_id": null,
+        "visual_guide_title": null,
+        "visual_guide_step_count": 0,
+        "animation_details": {
+          "mode": "none",
+          "animation_required": false,
+          "animation_trigger": null,
+          "guide_id": null,
+          "total_steps": 0,
+          "steps": [],
+          "reason": "No approved mixed-reality animation is mapped to this response."
+        },
+        "work_answer": {
+          "version": 1,
+          "answer_type": "insufficient_info",
+          "title": "What is the function of QZX-999 in PCR?",
+          "summary": "I couldn't find relevant information in the knowledge base for this question.",
+          "steps": [],
+          "safety_notices": [],
+          "tools": [],
+          "verification_checks": [],
+          "escalation_rule": "",
+          "sources": [],
+          "work_record": {
+            "eligible": false,
+            "auto_created": false,
+            "logbook_ser": null,
+            "record_type": "maintenance",
+            "requires_technician_confirmation": false
+          },
+          "visual_guide": {
+            "eligible": false,
+            "mode": "not_mapped",
+            "reason": "An ordered procedure is needed before it can be sent to Quest."
+          }
+        },
+        "conversation_id": "73674a8ce0764b648699fecb1921f00b"
+      }
+    },
+    {
+      "question": "What is FSU Global Failure?",
+      "seconds": 5.04,
+      "response": {
+        "answer": "The knowledge base does not contain specific information regarding an \"FSU Global Failure\" definition or procedure. Available data focuses on the components and functions within the 3D ASR radar system, including the FSU (Frequency Synthesizer Unit) and its role in signal generation and processing, but does not detail what constitutes a global failure of the FSU.",
+        "related_videos": [],
+        "related_resources": {
+          "order": [],
+          "sections": {},
+          "intents": [
+            "reference"
+          ],
+          "primary": "reference"
+        },
+        "language": "en",
+        "animation_trigger": null,
+        "logbook_ser": null,
+        "is_fixed_fault": false,
+        "fault_id": null,
+        "validation_available": false,
+        "validation_workflow_id": null,
+        "clarification_required": false,
+        "clarification_options": [],
+        "clarification_fault_name": null,
+        "clarification_question": null,
+        "visual_guide_available": false,
+        "visual_guide_id": null,
+        "visual_guide_title": null,
+        "visual_guide_step_count": 0,
+        "animation_details": {
+          "mode": "none",
+          "animation_required": false,
+          "animation_trigger": null,
+          "guide_id": null,
+          "total_steps": 0,
+          "steps": [],
+          "reason": "No approved mixed-reality animation is mapped to this response."
+        },
+        "work_answer": {
+          "version": 1,
+          "answer_type": "reference",
+          "title": "What is FSU Global Failure?",
+          "summary": "The knowledge base does not contain specific information regarding an \"FSU Global Failure\" definition or procedure. Available data focuses on the components and functions within the 3D ASR radar system, including the FSU (Frequency Synthesizer Unit) and its role in signal generation and processing, but does not detail what constitutes a global failure of the FSU.",
+          "steps": [],
+          "safety_notices": [],
+          "tools": [],
+          "verification_checks": [],
+          "escalation_rule": "",
+          "sources": [
+            {
+              "name": "Technical Manual Part I Vol 1 ASR#6",
+              "subsystem": "",
+              "section": ""
+            },
+            {
+              "name": "3D ASR CHARTS",
+              "subsystem": "",
+              "section": "TX IF and RF conversion chain"
+            },
+            {
+              "name": "DAY 2 SESSION 1 & SESSION 2 -  TECHNICAL DESCRIPTION OF BELOW DECK EQPTS",
+              "subsystem": "",
+              "section": ""
+            }
+          ],
+          "work_record": {
+            "eligible": false,
+            "auto_created": false,
+            "logbook_ser": null,
+            "record_type": "defect",
+            "requires_technician_confirmation": false
+          },
+          "visual_guide": {
+            "eligible": false,
+            "mode": "not_mapped",
+            "reason": "An ordered procedure is needed before it can be sent to Quest."
+          }
+        },
+        "conversation_id": "73674a8ce0764b648699fecb1921f00b"
+      }
+    }
+  ],
+  "passed": true,
+  "audit_chat_removed": true,
+  "audit_session_logged_out": true
+}

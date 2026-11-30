@@ -1,0 +1,39 @@
+# Handle line endings consistently across Windows and Linux
+* text=auto
+# Force LF for all Python, JS, and text source files
+*.py text eol=lf
+*.js text eol=lf
+*.ts text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.toml text eol=lf
+*.cfg text eol=lf
+*.sh text eol=lf
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cs text eol=crlf
+# Binary files — never modify line endings
+# Launcher executables (Start/Stop_NAVIKA.exe, publish/) exceed 100 MB: stored with Git LFS.
+*.exe filter=lfs diff=lfs merge=lfs -text
+# NAVIKA Visual Guidance Unity build (~400 MB), installed on the Quest from Super Admin > Ship and Storage.
+visual_guide_apk/*.apk filter=lfs diff=lfs merge=lfs -text
+*.dll binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.fbx binary
+*.bin binary
+*.onnx binary
+*.pt binary
+*.safetensors binary
+*.mp3 binary
+*.wav binary
+*.mp4 binary
+*.webm binary
+web/assets/procedure-videos/*.mp4 filter=lfs diff=lfs merge=lfs -text

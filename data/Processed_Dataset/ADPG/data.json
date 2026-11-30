@@ -1,0 +1,208 @@
+{
+  "subsystem": "ADPG",
+  "full_name": "Auxiliary Drying and Pressurization Group",
+  "description": "The ADPG ensures the interior of the Radar Spine is free of high concentrations of salt and humidity from the external naval environment. It consists of two ADPU units working in redundant configuration. Regular radar operation continues even if this unit fails. Maintenance includes compressor diaphragm replacement, absorber change, humidity indicator change and leak testing.",
+  "specifications": {
+    "part_number": "104100002653",
+    "units": 2,
+    "unit_type": "ADPU (Air Drying and Pressurizing Unit)",
+    "unit_dimensions": {
+      "width_mm": 348,
+      "depth_mm": 231,
+      "height_mm": 910
+    },
+    "unit_weight_kg": 40,
+    "configuration": "Redundant",
+    "operating_pressure": "2-6 mbar",
+    "dew_point": "< -40°C",
+    "criticality": "Non-essential for radar operation"
+  },
+  "faults": [
+    {
+      "fault_name": "Compressor Membrane Parts Replacement",
+      "tools_required": [
+        "Standard Tool Set (FACOM CM.EL33)",
+        "Torque Wrench 2-20 Nm (PALMERA 02000200)"
+      ],
+      "safety_warnings": [
+        "Switch OFF the ADPG",
+        "Disconnect mains connector"
+      ],
+      "remedy": "Step 1: Switch OFF the ADPG from EDR.\nStep 2: Set circuit breaker SK3 in 'O' position.\nStep 3: Disconnect the mains connector.\nStep 4: Remove the front cover panel (14 bolts).\nStep 5: Disconnect connector CN2 (compressor) and CN1 (heater).\nStep 6: Disconnect air hoses SL1 and SL2.\nStep 7: Remove compressor heads (mark positions).\nStep 8: Change the diaphragm: turn fan, unscrew retainer plate, replace O-ring and gasket, tighten to 9 Nm.\nStep 9: Change valves and O-rings: separate head and intermediate plates, replace valves and O-rings.\nStep 10: Change compressor membrane parts: replace O-rings on tubes, refit compressor heads, tighten to 6 Nm, install compressor, connect hoses SL1/SL2, reconnect CN1/CN2.\nStep 11: Leakage test: start dryer and check pressure; drop must be < 10 mbar in 1 minute.\nStep 12: Switch ON the ADPG."
+    },
+    {
+      "fault_name": "Compressor Module Replacement",
+      "tools_required": [
+        "Standard Tool Set (FACOM CM.EL33)"
+      ],
+      "safety_warnings": [
+        "Switch OFF",
+        "Disconnect mains"
+      ],
+      "remedy": "Step 1: Switch OFF ADPG.\nStep 2: Set SK3 to 'O'.\nStep 3: Disconnect mains.\nStep 4: Remove front cover.\nStep 5: Disconnect CN2 and CN1.\nStep 6: Disconnect SL1 and SL2.\nStep 7: Remove four M6 bolts.\nStep 8: Remove compressor.\nStep 9: Place new compressor.\nStep 10: Connect SL1 and SL2.\nStep 11: Connect CN1 and CN2.\nStep 12: Reconnect mains, set SK3 to 'I', execute 0 mbar calibration.\nStep 13: Perform leakage test.\nStep 14: Close cover.\nStep 15: Switch ON."
+    },
+    {
+      "fault_name": "Absorbers Replacement",
+      "tools_required": [
+        "Standard Tool Set (FACOM CM.EL33)"
+      ],
+      "safety_warnings": [
+        "Switch OFF",
+        "Disconnect mains"
+      ],
+      "remedy": "Step 1: Switch OFF ADPG.\nStep 2: Set SK3 to 'O'.\nStep 3: Disconnect mains.\nStep 4: Remove front cover.\nStep 5: Disconnect CN1/CN2 and SL1/SL2.\nStep 6: Remove compressor.\nStep 7: Remove protection cover of absorbers.\nStep 8: Disconnect electrical connections and tubes.\nStep 9: Lift absorbers out.\nStep 10: Transfer insulation, heater and thermostat to new absorbers.\nStep 11: Install new absorbers.\nStep 12: Re-install compressor.\nStep 13: Connect hoses.\nStep 14: Reconnect mains.\nStep 15: Perform leakage test.\nStep 16: Switch ON."
+    },
+    {
+      "fault_name": "Humidity Indicator Replacement",
+      "tools_required": [
+        "Standard Tool Set (FACOM CM.EL33)"
+      ],
+      "safety_warnings": [
+        "Switch OFF"
+      ],
+      "remedy": "Step 1: Switch OFF ADPG.\nStep 2: Remove front cover.\nStep 3: Remove compressor (if required for access).\nStep 4: Hold indicator housing with a suitable wrench and unscrew the hexagon humidity indicator.\nStep 5: Place new humidity indicator with gasket and tighten securely.\nStep 6: Re-install compressor if removed.\nStep 7: Perform leakage test.\nStep 8: Switch ON."
+    },
+    {
+      "fault_name": "Fan Module Replacement",
+      "tools_required": [
+        "Standard Tool Set (FACOM CM.EL33)"
+      ],
+      "safety_warnings": [
+        "Switch OFF"
+      ],
+      "remedy": "Step 1: Switch OFF ADPG.\nStep 2: Remove six mounting screws of fan module.\nStep 3: Disconnect earth connection.\nStep 4: Disconnect fan electrical connector.\nStep 5: Install new fan module with gasket.\nStep 6: Reconnect wire harness and earth connection.\nStep 7: Fasten six screws.\nStep 8: Switch ON and verify airflow."
+    },
+    {
+      "fault_name": "Dryer Not Operating (Dry Air Fail Alarm)",
+      "tools_required": [
+        "Digital Multimeter (FLUKE 179)"
+      ],
+      "safety_warnings": [],
+      "remedy": "Potential Reason: Power supply disconnected or breaker OFF/defective.\nAction 1: Check power connection to ADPG.\nAction 2: Check circuit breaker status; set to ON if OFF.\nAction 3: Check breaker with multimeter and replace if defective."
+    },
+    {
+      "fault_name": "Dry Air Capacity Too Small / Excessive Noise",
+      "tools_required": [
+        "Standard Tool Set (FACOM CM.EL33)"
+      ],
+      "safety_warnings": [],
+      "remedy": "Potential Reason: Compressor diaphragm worn out.\nAction 1: Service compressor module diaphragm (see membrane parts replacement procedure).\nAction 2: Replace compressor module if needed."
+    },
+    {
+      "fault_name": "Dew Point of Dried Air Too High",
+      "tools_required": [
+        "Digital Multimeter (FLUKE 179)"
+      ],
+      "safety_warnings": [],
+      "remedy": "Potential Reason: Air leakage, solenoid valve failure or heater failure.\nAction 1: Check system for air leakage (hoses, fittings, absorbers).\nAction 2: Check solenoid valves Y1 and Y2 for correct operation.\nAction 3: Measure heater resistance (~40 Ω ±10%); replace heater/thermal switch if defective."
+    },
+    {
+      "fault_name": "Pressure Too Low (Low Pressure Alarm)",
+      "tools_required": [
+        "Digital Multimeter (FLUKE 179)"
+      ],
+      "safety_warnings": [],
+      "remedy": "Potential Reason: Air leakage, transducer failure or compressor failure.\nAction 1: Close outlet valves and observe internal pressure to check for internal leakage.\nAction 2: Execute 0 mbar calibration.\nAction 3: Check relief valve for leakage.\nAction 4: Check compressor supply voltage; replace compressor if defective.\nAction 5: Check solenoid Y3."
+    },
+    {
+      "fault_name": "Pump Switching ON/OFF Frequently",
+      "tools_required": [],
+      "safety_warnings": [],
+      "remedy": "Potential Reason: System leakage or pressure drops.\nAction 1: Disconnect hose/tube; dehydrator should then run continuously.\nAction 2: Check for restrictions or leaks in hoses and connectors.\nAction 3: Replace connectors/hoses if needed."
+    }
+  ],
+  "maintenance_tasks": {
+    "daily": [],
+    "weekly": [],
+    "monthly": [],
+    "quarterly": [],
+    "half_yearly": [],
+    "annual": [
+      {
+        "task_id": "ANNUAL-009",
+        "task_name": "Replacement of Compressor Membrane Parts",
+        "description": "Replace diaphragm, valves, O-rings and related compressor membrane parts.",
+        "tools_required": [
+          "Replacement kit",
+          "Standard tool set"
+        ],
+        "spare_parts_required": [
+          "Compressor diaphragm",
+          "Compressor valves",
+          "Compressor O-rings"
+        ],
+        "duration_minutes": 120
+      },
+      {
+        "task_id": "ANNUAL-010",
+        "task_name": "Replacement of Humidity Indicator",
+        "description": "Replace humidity indicator / silica gel cartridge used for visual moisture indication.",
+        "tools_required": [
+          "Replacement humidity indicator"
+        ],
+        "safety_warnings": [
+          "Handle old indicator as hazardous waste if it contains cobalt dichloride; dispose as per safety guidelines."
+        ],
+        "duration_minutes": 20
+      }
+    ]
+  },
+  "test_procedures": [
+    {
+      "test_id": "ADPG-001",
+      "test_name": "Leakage Test",
+      "purpose": "Verify airtightness of the pressurization system",
+      "procedure": [
+        "Start the dryer and allow pressure to stabilize",
+        "Monitor pressure on display",
+        "Check for air leaks at connectors and hoses"
+      ],
+      "acceptance": "Pressure drop must be < 10 mbar in 1 minute"
+    },
+    {
+      "test_id": "ADPG-002",
+      "test_name": "0 mbar Calibration",
+      "purpose": "Calibrate the pressure transducer",
+      "procedure": [
+        "Open all outlet valves to environment",
+        "Ensure no internal pressure",
+        "Execute 0 mbar calibration from the control panel"
+      ],
+      "acceptance": "Display shows 0 mbar when open to atmosphere"
+    }
+  ],
+  "startup_procedure": {
+    "sequence": 1,
+    "estimated_time_minutes": 5,
+    "steps": [
+      {
+        "step": 1,
+        "action": "Connect the dryer to the mains power supply",
+        "verification": "Physical mains connection confirmed"
+      },
+      {
+        "step": 2,
+        "action": "Set power switch to 'I' (ON position)",
+        "verification": "Power LED illuminates"
+      },
+      {
+        "step": 3,
+        "action": "Open the valves of the connected outlets",
+        "verification": "Outlet valves fully open"
+      },
+      {
+        "step": 4,
+        "action": "Check the connections of the dryer for air leaks",
+        "verification": "No hissing sound; all connections are tight"
+      },
+      {
+        "step": 5,
+        "action": "Check the normal working pressure on the display",
+        "verification": "Pressure indication between 2 and 6 mbar"
+      }
+    ],
+    "safety_warnings": [
+      "Ensure compressed air lines are not kinked or damaged before and during operation."
+    ]
+  }
+}

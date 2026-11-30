@@ -1,0 +1,96 @@
+{
+    "subsystem": "DAVC",
+    "full_name": "Digital to Analog Video Converter",
+    "description": "The Digital to Analog Video Converter (DAVC) is a compact unit that converts digital radar video (Asterix CAT-240) into analog signals for legacy display systems. It provides raw analog video from the raw digital video since raw radar video from the Radar data processor is coming over ethernet. The video extractor card is powered through a UPS power supply. It provides Video, ACP/ARP, and Trigger signals.",
+    "specifications": {
+        "part_number": "458800001098",
+        "function": "Digital to Analog Conversion (Asterix CAT-240 to Analog)",
+        "lan_data_streams": "CAT 240, uncompressed",
+        "network_interface": "10 / 100 / 1000 Ethernet",
+        "ip_address": "10.188.135.102",
+        "output_signals": [
+            "Analog Video (0-4 VDC)",
+            "ACP/ARP (Differential)",
+            "Trigger (0-4 VDC)"
+        ],
+        "dimensions": {
+            "width_mm": 260,
+            "depth_mm": 170,
+            "height_mm": 70,
+            "tolerance_mm": 5
+        },
+        "weight_kg": 1.5,
+        "weight_tolerance_kg": 0.5,
+        "input_interface": "Ethernet (Asterix)"
+    },
+    "faults": [
+        {
+            "fault_name": "No Analog Video Output",
+            "tools_required": [
+                "Oscilloscope",
+                "Digital Multimeter (FLUKE 179)"
+            ],
+            "remedy": "Step 1: Verify power supply to DAVC. \nStep 2: Check Ethernet link LED. \nStep 3: Check analog output with oscilloscope. \nStep 4: Verify Asterix data flow from CPR. \nStep 5: Replace DAVC unit if faulty."
+        }
+    ],
+    "maintenance_tasks": {
+        "daily": [],
+        "weekly": [],
+        "monthly": [],
+        "quarterly": [],
+        "half_yearly": [],
+        "annual": [
+            {
+                "task_id": "ANNUAL-DAVC-001",
+                "task_name": "Visual Inspection and Cleaning",
+                "description": "Check connectors and clean external casing",
+                "tools_required": [
+                    "Soft cloth"
+                ],
+                "duration_minutes": 10
+            }
+        ]
+    },
+    "test_procedures": [
+        {
+            "test_id": "DAVC-001",
+            "test_name": "Video Quality Test",
+            "purpose": "Verify analog video signal integrity",
+            "procedure": [
+                "Inject test pattern via PCR",
+                "Monitor DAVC analog output with Oscilloscope",
+                "Measure peak-to-peak voltage and pulse width"
+            ],
+            "acceptance": "Video signal 0-4 VDC, jitter < 50ns"
+        },
+        {
+            "test_id": "DAVC-002",
+            "test_name": "Trigger Timing Test",
+            "purpose": "Verify synchronization with ACP/ARP",
+            "procedure": [
+                "Monitor Trigger and ACP signals simultaneously",
+                "Verify trigger alignment with azimuth pulses"
+            ],
+            "acceptance": "Trigger within ±1 azimuth pulse"
+        }
+    ],
+    "startup_procedure": {
+        "steps": [
+            {
+                "step": 1,
+                "action": "Connect power and Ethernet cables",
+                "verification": "Cables secure"
+            },
+            {
+                "step": 2,
+                "action": "Verify Power LED is ON",
+                "verification": "Power LED Green"
+            },
+            {
+                "step": 3,
+                "action": "Check Link LED",
+                "verification": "Link LED blinking (Data active)"
+            }
+        ]
+    }
+}

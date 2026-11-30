@@ -1,0 +1,2 @@
+INPUT : FSU antenna kharab ho gaya hai, pehle SCG cabinet check karein aur BITE test run karein.
+OUTPUT: FSU दिशान्तर ख़राब हो गया है, पहले SCG कैबिनेट चेक करें और BITE टेस्ट रन करें।

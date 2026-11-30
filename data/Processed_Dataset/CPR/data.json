@@ -1,0 +1,202 @@
+{
+    "subsystem": "CPR",
+    "full_name": "Central Processing Rack",
+    "description": "The Central Processor Rack (CPR) is the high-level processing core of the 3D ASR system. It performs plot extraction, track initiation, track management, and system-wide control and supervision. It hosts several processors including the System Control Processor, Signal Processor, and Data Processor via Generic Processor Boards (GPB). It also manages external interfaces through Switch Routers (SWR).",
+    "specifications": {
+        "part_number": "104100002601",
+        "rack_type": "Standard 19-inch Cabinet",
+        "dimensions_with_antidrip": {
+            "width_mm": 711.3,
+            "depth_mm": 1025.5,
+            "height_mm": 2105.9
+        },
+        "dimensions_without_antidrip": {
+            "width_mm": 628,
+            "depth_mm": 930,
+            "height_mm": 1841.2
+        },
+        "weight_kg": 260,
+        "internal_components": [
+            "GPB (Generic Processor Boards)",
+            "SWR (Switch Router)",
+            "Internal UPS Unit",
+            "PRU (Processing Unit)",
+            "Display and Keyboard Unit"
+        ],
+        "software_tools": [
+            {
+                "tool_name": "RPET (Radar Performance Evaluation Tool)",
+                "description": "Unique test tool for 3D ASR performance evaluation, real-time data recording, and operator training.",
+                "capabilities": [
+                    "Radar control and configuration",
+                    "Continuous real-time radar data recording (plots, tracks, jamming strobes)",
+                    "Off-line data analysis and performance evaluation",
+                    "Simulation of tracks, clutter, and jammers",
+                    "BITE status report analysis"
+                ],
+                "location": "Hosted on CPR (Central Processor Rack)"
+            }
+        ]
+    },
+    "faults": [
+        {
+            "fault_name": "Cleaning / Checking of CPR Rack, Blowers, and Air Filters",
+            "tools_required": [
+                "Soft Low Linting Cloth (KIMBERLY CLARK)",
+                "Isopropyl Alcohol (CERO 250mg)",
+                "Cleaning Brush (SAFRAN)",
+                "Dry Vaccum Cleaner (EUREKA FORBES)",
+                "Compressor (UNICA)",
+                "Standard Tool Set (FACOM CM.EL33)"
+            ],
+            "safety_warnings": [
+                "Stop the Antenna Rotation",
+                "Remove Turning Interlock Key",
+                "Set Circuit Breakers to OFF",
+                "Disconnect Power"
+            ],
+            "remedy": "Step 1: Go to the Operator Room and find the Console. \nStep 2: Stop the Antenna Rotation before opening the CPR Rack. \nStep 3: Go to the Equipment Room and find the TCU. \nStep 4: Remove and keep the Turning Interlock Key from the TCU. \nStep 5: Set all the Circuit Breakers of the CPR to \"OFF” position. \nStep 6: Disconnect the power supply for the CPR from the PDP. \nStep 7: Clean the external structural parts of the CPR-EMA. \nStep 8: Clean the surface of the electronic equipment (GPB, RCU, RXU, etc) with Isopropyl Alcohol. \nStep 9: Dry the surface and remove foreign elements. \nStep 10: Clean the receptacles, rack plates and air intake of the electronic equipment. \nStep 11: Get access to the air filter of the CPR-EMA. \nStep 12: Loosen and remove the 10 screws that fix the air filter. \nStep 13: Remove the air filter and clean it. \nStep 14: Clean the dust from the fans. \nStep 15: Install the upper rear panel in the CPR-EMA. \nStep 16: Install and tighten the 10 screws to fix the air filter. \nStep 17: Connect the power supply for the CPR from the PDP. \nStep 18: Set all the Circuit Breakers of the CPR to \"ON”. \nStep 19: Check that \"PWR\" and \"STATUS\" LEDs are in green. \nStep 20: Check that no red LEDs blink. \nStep 21: Install the turning interlock key. \nStep 22: Start the Antenna Rotation."
+        },
+        {
+            "fault_name": "Generic Processor Board (GPB) Replacement",
+            "tools_required": [
+                "Standard Tool Set (FACOM CM.EL33)"
+            ],
+            "safety_warnings": [
+                "Power OFF the unit"
+            ],
+            "remedy": "Step 1: Power OFF the unit. \nStep 2: Loosen the 2 screws on the GPB. \nStep 3: Remove the GPB. \nStep 4: Remove the PMC or DRC cards from the GPB (if applicable). \nStep 5: Install the PMC or DRC cards on the new GPB (if applicable). \nStep 6: Insert the new GPB. \nStep 7: Tighten the 2 screws. \nStep 8: Power ON the unit. \nStep 9: Check the status LEDs."
+        },
+        {
+            "fault_name": "Switch and Router Board (SWR) Replacement",
+            "tools_required": [
+                "Standard Tool Set (FACOM CM.EL33)"
+            ],
+            "safety_warnings": [
+                "Power OFF the unit"
+            ],
+            "remedy": "Step 1: Power OFF the unit. \nStep 2: Loosen the 2 screws on the SWR. \nStep 3: Remove the SWR by pulling the handles. \nStep 4: Insert the new SWR. \nStep 5: Tighten the 2 screws. \nStep 6: Power ON the unit. \nStep 7: Check the status LEDs."
+        },
+        {
+            "fault_name": "ECMR NFS Access Failure (BITE: NFS_ACCESO)",
+            "tools_required": [
+                "Soft Low Linting Cloth (KIMBERLY CLARK)"
+            ],
+            "safety_warnings": [],
+            "remedy": "Potential Reason: Switch Router or Communication Board Failure. \nAction 1: Clean and Re-insert Switch Router. \nAction 2: Replace Switch Router."
+        },
+        {
+            "fault_name": "Radar Performance Validation (RPET Analog Injection)",
+            "description": "Evaluate RF test paths from SCG to RPG using IF/RF injections.",
+            "tools_required": [
+                "RPET",
+                "Integration Tool"
+            ],
+            "safety_warnings": [
+                "Mode of operation must be other than maintenance",
+                "Simulated synchronisms must be active"
+            ],
+            "remedy": "Step 1: Switch ON PCR and CPR racks.\nStep 2: select any mode of operation other than maintenance.\nStep 3: Select simulated synchronisms in the integration tool.\nStep 4: Select frequency codes (10, 65, 130).\nStep 5: From RPET, perform analog injection (Beam 02, Distance 62NM, Level 0dB, Attenuation 30dB).\nStep 6: Launch monitoring in RPET.\nStep 7: Verify signal reception in Add, Diff Elev, Diff Az, and SLB channels; max difference between F1 and F2 should be < 1dB for IF and < 3dB for RF."
+        }
+    ],
+    "maintenance_tasks": {
+        "daily": [],
+        "weekly": [],
+        "monthly": [],
+        "quarterly": [],
+        "half_yearly": [
+            {
+                "task_id": "HALFYEARLY-011",
+                "task_name": "Cleaning and Checking Rack, Blowers and Air Filters",
+                "description": "Clean air filters, check blower operation",
+                "tools_required": [
+                    "Replacement air filters",
+                    "Vacuum cleaner",
+                    "Compressed air"
+                ],
+                "duration_minutes": 45
+            },
+            {
+                "task_id": "HALFYEARLY-012",
+                "task_name": "Software Maintenance - Rebooting of Computer",
+                "description": "Perform software reboot and check system logs",
+                "tools_required": [
+                    "Console access"
+                ],
+                "duration_minutes": 30
+            }
+        ],
+        "annual": [
+            {
+                "task_id": "ANNUAL-007",
+                "task_name": "Software Maintenance - Checking of Operating System Logs",
+                "description": "Review system logs for errors and anomalies",
+                "tools_required": [
+                    "Console access",
+                    "Log analysis tools"
+                ],
+                "duration_minutes": 60
+            }
+        ]
+    },
+    "test_procedures": [
+        {
+            "test_id": "CPR-001",
+            "test_name": "Plot and Track Validation",
+            "purpose": "Verify plot extraction and track initialization logic",
+            "procedure": [
+                "Initialize radar in Standard Mode",
+                "Inject simulated targets via RPET",
+                "Observe Plot Extractor output",
+                "Verify Track management creates stable tracks"
+            ],
+            "acceptance": "Plot detection probability > 90%, Track stability > 95%"
+        },
+        {
+            "test_id": "CPR-002",
+            "test_name": "RPET Analog Injection",
+            "purpose": "Verify signal processing chain via RPET",
+            "procedure": [
+                "Select mode other than maintenance",
+                "Perform analog injection (e.g., Beam 02, Distance 62NM)",
+                "Verify signal reception in monitoring logs"
+            ],
+            "acceptance": "Signal level matches injection parameters within ±1dB"
+        }
+    ],
+    "startup_procedure": {
+        "sequence": 8,
+        "estimated_time_minutes": 4,
+        "boot_time_minutes": 3,
+        "steps": [
+            {
+                "step": 1,
+                "action": "Switch ON CB1 for extending power supply to UPS",
+                "verification": "Internal UPS powered"
+            },
+            {
+                "step": 2,
+                "action": "Switch ON UPS (UPS button ON)",
+                "verification": "UPS online LED glowing"
+            },
+            {
+                "step": 3,
+                "action": "Switch ON CB2 for extending supply to Switch/Router (SWR)",
+                "verification": "SWR link LEDs active"
+            },
+            {
+                "step": 4,
+                "action": "Switch ON CB3 for extending power supply to Processing Unit (PRU)",
+                "verification": "PRU boot sequence starts"
+            },
+            {
+                "step": 5,
+                "action": "Switch ON CB4 for extending power supply to Display and Keyboard (AUX)",
+                "verification": "Display and keyboard powered"
+            }
+        ],
+        "safety_warnings": [
+            "CPR is configured to auto-start Local Presentation application"
+        ]
+    }
+}

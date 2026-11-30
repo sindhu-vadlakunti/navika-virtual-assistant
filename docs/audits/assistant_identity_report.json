@@ -1,0 +1,391 @@
+{
+  "catalog": "0235d490a064",
+  "catalog_machines": [
+    "AAG",
+    "ADPG",
+    "CPR",
+    "EC",
+    "EDR",
+    "EMCU",
+    "PAU",
+    "PCR",
+    "TCU",
+    "UPS"
+  ],
+  "guides": 24,
+  "outcome": {
+    "machine_part": 10,
+    "machine_only": 16,
+    "none": 2
+  },
+  "unknown_acronyms": [
+    {
+      "token": "DRC",
+      "count": 2,
+      "example": "Remove and re-insert the DRC (Digital Receiver Card) after cleaning with a lint-free cloth."
+    },
+    {
+      "token": "BITE",
+      "count": 2,
+      "example": "Next, remove the ECBU (Equipment Control and BITE Unit), LOSU (Local Oscillator Unit), and Frequency Synthesizer Unit. Clean each unit with a lint-free cloth, then re-insert it."
+    },
+    {
+      "token": "OEM",
+      "count": 2,
+      "example": "Finally, after re-inserting the ECBU, LOSU, and Frequency Synthesizer Unit, check whether the critical BITE failure is still present. If the failure persists, contact the OEM for further debugging."
+    },
+    {
+      "token": "OBS",
+      "count": 1,
+      "example": "If the DRC is not functioning, replace it with OBS as per the replacement procedure shared in Corrective Maintenance."
+    },
+    {
+      "token": "II",
+      "count": 1,
+      "example": "Power OFF PAU II by switching off Input MCCB of PAU II"
+    },
+    {
+      "token": "CB6",
+      "count": 1,
+      "example": "In the EDR, turn on the breaker CB6."
+    }
+  ],
+  "steps": [
+    {
+      "guide": "vg_assistant_978a0f2878594caab39e53e37e87ec87",
+      "step": 1,
+      "instruction": "Check the RPG / PCR cabinet.",
+      "sent": "/",
+      "machine": "PCR",
+      "part": "RPG",
+      "component_id": "PCR.RPG",
+      "catalog_match": "machine_part",
+      "subsystem_source": "step_text",
+      "at": "2026-10-19 13:37:42"
+    },
+    {
+      "guide": "vg_assistant_cedb469a771e479c961a962ecf6bef28",
+      "step": 1,
+      "instruction": "Visual inspection and external cleaning of the EDR rack.",
+      "sent": "/",
+      "machine": "EDR",
+      "part": "",
+      "component_id": "",
+      "catalog_match": "machine_only",
+      "subsystem_source": "step_text",
+      "at": "2026-10-22 13:02:19"
+    },
+    {
+      "guide": "vg_assistant_cedb469a771e479c961a962ecf6bef28",
+      "step": 2,
+      "instruction": "Use a soft lint-free cloth and an approved cleaning agent to clean the exterior of the EDR rack.",
+      "sent": "/",
+      "machine": "EDR",
+      "part": "",
+      "component_id": "",
+      "catalog_match": "machine_only",
+      "subsystem_source": "step_text",
+      "at": "2026-10-22 13:02:58"
+    },
+    {
+      "guide": "vg_assistant_266f47e676114589a6fc52ba4382df46",
+      "step": 2,
+      "instruction": "Remove and re-insert the DRC (Digital Receiver Card) after cleaning with a lint-free cloth.",
+      "sent": "/",
+      "machine": "PCR",
+      "part": "",
+      "component_id": "",
+      "catalog_match": "machine_only",
+      "subsystem_source": "guide_context",
+      "at": "2026-11-02 12:56:56"
+    },
+    {
+      "guide": "vg_assistant_266f47e676114589a6fc52ba4382df46",
+      "step": 3,
+      "instruction": "If the DRC is not functioning, replace it with OBS as per the replacement procedure shared in Corrective Maintenance.",
+      "sent": "/",
+      "machine": "PCR",
+      "part": "",
+      "component_id": "",
+      "catalog_match": "machine_only",
+      "subsystem_source": "guide_context",
+      "at": "2026-11-02 12:57:02"
+    },
+    {
+      "guide": "conversation:57736278c1264d62a84ca89c12a413c1",
+      "step": 1,
+      "instruction": "Begin by inspecting the SCG / PCR cabinet.",
+      "sent": null,
+      "machine": "PCR",
+      "part": "SCG",
+      "component_id": "PCR.SCG",
+      "catalog_match": "machine_part",
+      "subsystem_source": "step_text",
+      "at": ""
+    },
+    {
+      "guide": "conversation:57736278c1264d62a84ca89c12a413c1",
+      "step": 2,
+      "instruction": "Next, remove the ECBU (Equipment Control and BITE Unit), LOSU (Local Oscillator Unit), and Frequency Synthesizer Unit. Clean each unit with a lint-free cloth, then re-insert it.",
+      "sent": null,
+      "machine": "PCR",
+      "part": "ECBU",
+      "component_id": "PCR.ECBU",
+      "catalog_match": "machine_part",
+      "subsystem_source": "step_text",
+      "at": ""
+    },
+    {
+      "guide": "conversation:57736278c1264d62a84ca89c12a413c1",
+      "step": 3,
+      "instruction": "Finally, after re-inserting the ECBU, LOSU, and Frequency Synthesizer Unit, check whether the critical BITE failure is still present. If the failure persists, contact the OEM for further debugging.",
+      "sent": null,
+      "machine": "PCR",
+      "part": "ECBU",
+      "component_id": "PCR.ECBU",
+      "catalog_match": "machine_part",
+      "subsystem_source": "step_text",
+      "at": ""
+    },
+    {
+      "guide": "conversation:35410ebb0fd94d8b81454bf43e99a350",
+      "step": 1,
+      "instruction": "Remove and keep key K1 from the TCU.",
+      "sent": null,
+      "machine": "TCU",
+      "part": "Interlock Key",
+      "component_id": "TCU.INTERLOCK_KEY",
+      "catalog_match": "machine_part",
+      "subsystem_source": "step_text",
+      "at": ""
+    },
+    {
+      "guide": "conversation:35410ebb0fd94d8b81454bf43e99a350",
+      "step": 2,
+      "instruction": "Switch Off the CPR and PCR Racks.",
+      "sent": null,
+      "machine": "CPR",
+      "part": "",
+      "component_id": "",
+      "catalog_match": "machine_only",
+      "subsystem_source": "step_text",
+      "at": ""
+    },
+    {
+      "guide": "conversation:35410ebb0fd94d8b81454bf43e99a350",
+      "step": 3,
+      "instruction": "Access the interior of the Spine and activate the emergency stop button inside the spine. Verify that the power supply to the system is cut OFF (other modules that have remained ON must be turned OFF: spine lights and TCU).",
+      "sent": null,
+      "machine": "TCU",
+      "part": "",
+      "component_id": "",
+      "catalog_match": "machine_only",
+      "subsystem_source": "step_text",
+      "at": ""
+    },
+    {
+      "guide": "conversation:35410ebb0fd94d8b81454bf43e99a350",
+      "step": 4,
+      "instruction": "Access the pedestal and activate the emergency stop button. Verify that the power supply to the system is turned OFF (other modules that have remained ON must be turned OFF: spine lights and TCU).",
+      "sent": null,
+      "machine": "TCU",
+      "part": "",
+      "component_id": "",
+      "catalog_match": "machine_only",
+      "subsystem_source": "step_text",
+      "at": ""
+    },
+    {
+      "guide": "conversation:02592418f03943a7bf2d0b3f882d9ca4",
+      "step": 1,
+      "instruction": "Power OFF PAU I by switching off Input MCCB of PAU I",
+      "sent": null,
+      "machine": "PAU",
+      "part": "MCCB",
+      "component_id": "PAU.MCCB",
+      "catalog_match": "machine_part",
+      "subsystem_source": "step_text",
+      "at": ""
+    },
+    {
+      "guide": "conversation:02592418f03943a7bf2d0b3f882d9ca4",
+      "step": 2,
+      "instruction": "Power OFF PAU II by switching off Input MCCB of PAU II",
+      "sent": null,
+      "machine": "PAU",
+      "part": "MCCB",
+      "component_id": "PAU.MCCB",
+      "catalog_match": "machine_part",
+      "subsystem_source": "step_text",
+      "at": ""
+    },
+    {
+      "guide": "conversation:02592418f03943a7bf2d0b3f882d9ca4",
+      "step": 3,
+      "instruction": "Switch off the drier by means of ON/OFF Switch",
+      "sent": null,
+      "machine": "PAU",
+      "part": "",
+      "component_id": "",
+      "catalog_match": "machine_only",
+      "subsystem_source": "guide_context",
+      "at": ""
+    },
+    {
+      "guide": "conversation:02592418f03943a7bf2d0b3f882d9ca4",
+      "step": 4,
+      "instruction": "Disconnect the dryer from the power supply",
+      "sent": null,
+      "machine": "EMCU",
+      "part": "Power Supply",
+      "component_id": "EMCU.POWER_SUPPLY",
+      "catalog_match": "machine_part",
+      "subsystem_source": "step_text",
+      "at": ""
+    },
+    {
+      "guide": "conversation:02592418f03943a7bf2d0b3f882d9ca4",
+      "step": 5,
+      "instruction": "Close all the ball valves",
+      "sent": null,
+      "machine": "EMCU",
+      "part": "",
+      "component_id": "",
+      "catalog_match": "machine_only",
+      "subsystem_source": "guide_context",
+      "at": ""
+    },
+    {
+      "guide": "conversation:02592418f03943a7bf2d0b3f882d9ca4",
+      "step": 6,
+      "instruction": "Switch off CB1 and CB2 from EMCU which cuts off power supply to EMCU",
+      "sent": null,
+      "machine": "EMCU",
+      "part": "Power Supply",
+      "component_id": "EMCU.POWER_SUPPLY",
+      "catalog_match": "machine_part",
+      "subsystem_source": "step_text",
+      "at": ""
+    },
+    {
+      "guide": "conversation:02592418f03943a7bf2d0b3f882d9ca4",
+      "step": 7,
+      "instruction": "Shutdown the running applications",
+      "sent": null,
+      "machine": "EMCU",
+      "part": "",
+      "component_id": "",
+      "catalog_match": "machine_only",
+      "subsystem_source": "guide_context",
+      "at": ""
+    },
+    {
+      "guide": "conversation:02592418f03943a7bf2d0b3f882d9ca4",
+      "step": 8,
+      "instruction": "Change EC ON/OFF Switch to OFF position",
+      "sent": null,
+      "machine": "EC",
+      "part": "",
+      "component_id": "",
+      "catalog_match": "machine_only",
+      "subsystem_source": "step_text",
+      "at": ""
+    },
+    {
+      "guide": "conversation:1f504fbea81d439fbe25cbe06f31f09d",
+      "step": 1,
+      "instruction": "Turn Off circuit breakers and check connections according to the TCU interconnection diagram.",
+      "sent": null,
+      "machine": "TCU",
+      "part": "",
+      "component_id": "",
+      "catalog_match": "machine_only",
+      "subsystem_source": "step_text",
+      "at": ""
+    },
+    {
+      "guide": "conversation:1f504fbea81d439fbe25cbe06f31f09d",
+      "step": 2,
+      "instruction": "Remove and keep key K1 again.",
+      "sent": null,
+      "machine": "TCU",
+      "part": "Interlock Key",
+      "component_id": "TCU.INTERLOCK_KEY",
+      "catalog_match": "machine_part",
+      "subsystem_source": "step_text",
+      "at": ""
+    },
+    {
+      "guide": "conversation:1f504fbea81d439fbe25cbe06f31f09d",
+      "step": 4,
+      "instruction": "In the EDR, turn on the breaker CB6.",
+      "sent": null,
+      "machine": "EDR",
+      "part": "",
+      "component_id": "",
+      "catalog_match": "machine_only",
+      "subsystem_source": "step_text",
+      "at": ""
+    },
+    {
+      "guide": "conversation:1f504fbea81d439fbe25cbe06f31f09d",
+      "step": 5,
+      "instruction": "Access the interior of the Spine and turn Off the following breakers in the following order:",
+      "sent": null,
+      "machine": "EDR",
+      "part": "",
+      "component_id": "",
+      "catalog_match": "machine_only",
+      "subsystem_source": "guide_context",
+      "at": ""
+    },
+    {
+      "guide": "conversation:1f504fbea81d439fbe25cbe06f31f09d",
+      "step": 6,
+      "instruction": "Verify that the fluorescent light in the ceiling of the Spine is turned OFF.",
+      "sent": null,
+      "machine": "EDR",
+      "part": "",
+      "component_id": "",
+      "catalog_match": "machine_only",
+      "subsystem_source": "guide_context",
+      "at": ""
+    },
+    {
+      "guide": "conversation:1f504fbea81d439fbe25cbe06f31f09d",
+      "step": 7,
+      "instruction": "Activate the emergency stop button inside the spine. Verify that the power supply to the system is cut OFF (other modules that have remained ON must be turned OFF: spine lights and TCU).",
+      "sent": null,
+      "machine": "TCU",
+      "part": "",
+      "component_id": "",
+      "catalog_match": "machine_only",
+      "subsystem_source": "step_text",
+      "at": ""
+    },
+    {
+      "guide": "conversation:85b87b9a185a426fbad1f9c4a7b7ad3e",
+      "step": 1,
+      "instruction": "Approach the Material Organization along with Dockyard for B&D replacement.",
+      "sent": null,
+      "machine": "",
+      "part": "",
+      "component_id": "",
+      "catalog_match": "none",
+      "subsystem_source": "",
+      "at": ""
+    },
+    {
+      "guide": "conversation:85b87b9a185a426fbad1f9c4a7b7ad3e",
+      "step": 2,
+      "instruction": "If the problem still persists, approach the OEM for further debugging.",
+      "sent": null,
+      "machine": "",
+      "part": "",
+      "component_id": "",
+      "catalog_match": "none",
+      "subsystem_source": "",
+      "at": ""
+    }
+  ]
+}

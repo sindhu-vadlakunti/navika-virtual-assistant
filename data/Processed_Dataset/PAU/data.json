@@ -1,0 +1,311 @@
+{
+    "subsystem": "PAU",
+    "full_name": "Power Adaptation Unit (PAU-I and PAU-II)",
+    "description": "The Power Adaptation Units (PAU) are responsible for amplifying and adapting ship's primary power to the specific requirements of the radar system. PAU-I provides 400 VAC (40 kVA) while PAU-II provides 440 VAC (20 kVA). They incorporate isolation transformers, anti-condensation heaters, and protective switchgear. Maintenance focuses on cleaning the transformer, checking earthing continuity, measuring insulation resistance, and verifying the ACH (Heater) function.",
+    "specifications": {
+        "PAU-I": {
+            "type": "Power Adaptation Unit Type-I",
+            "part_number": "458800001029",
+            "input": "380/415/440 VAC, 3-Phase, 50/60 Hz",
+            "output": "400 VAC, 3-Phase, 50 Hz, 40 kVA",
+            "dimensions_with_canopy": {
+                "width_mm": 960,
+                "depth_mm": 810,
+                "height_mm": 1248
+            },
+            "dimensions_without_canopy": {
+                "width_mm": 800,
+                "depth_mm": 662,
+                "height_mm": 998
+            },
+            "weight_kg": 305
+        },
+        "PAU-II": {
+            "type": "Power Adaptation Unit Type-II",
+            "part_number": "458800000944",
+            "input": "380/415/440 VAC, 3-Phase, 50/60 Hz",
+            "output": "440 VAC, 3-Phase, 50 Hz, 20 kVA",
+            "dimensions_with_canopy": {
+                "width_mm": 860,
+                "depth_mm": 660,
+                "height_mm": 1273
+            },
+            "dimensions_without_canopy": {
+                "width_mm": 700,
+                "depth_mm": 500,
+                "height_mm": 1023
+            },
+            "weight_kg": 220
+        },
+        "common_features": [
+            "Isolation Transformer",
+            "Anti-Condensation Heater (ACH)",
+            "Earth Leakage Protection",
+            "Indication LEDs for Input/Output Phase Status"
+        ]
+    },
+    "faults": [
+        {
+            "fault_name": "Outer Cleaning of PAUs",
+            "tools_required": [
+                "Protection Gloves (LAWSON Nitrile)",
+                "Insulated shoes",
+                "Soft Low Linting Cloth (KIMBERLY CLARK)"
+            ],
+            "safety_warnings": [
+                "Wear insulated gloves and shoes"
+            ],
+            "remedy": "Step 1: Wear insulated gloves and shoes before outer cleaning. \nStep 2: Use a dry a lint-free cloth for mopping/dusting the outer body of PAUs."
+        },
+        {
+            "fault_name": "Inner Cleaning of PAUs",
+            "tools_required": [
+                "Protection Gloves (LAWSON Nitrile)",
+                "Insulated shoes",
+                "Compressor (UNICA) / Hot Air Blower",
+                "Soft Low Linting Cloth (KIMBERLY CLARK)"
+            ],
+            "safety_warnings": [
+                "Switch OFF the PAUs",
+                "Wear insulated gloves and shoes"
+            ],
+            "remedy": "Step 1: Wear insulated gloves and shoes before inner cleaning. \nStep 2: Switch OFF the PAUs and open the front cover. \nStep 3: Use a hot air blower for cleaning the dust particles. \nStep 4: Use a lint-free cloth to wipe the internal of PAUs. \nStep 5: Check for the non-availability of any tool or mop particle in PAU before closing the door and charging it."
+        },
+        {
+            "fault_name": "Mechanical and Electrical Connection Tightness",
+            "tools_required": [
+                "Protection Gloves (LAWSON Nitrile)",
+                "Standard Tool Set (FACOM CM.EL33)"
+            ],
+            "safety_warnings": [
+                "Switch OFF the PAUs",
+                "Wear insulated gloves and shoes"
+            ],
+            "remedy": "Step 1: Wear insulated gloves and shoes before inner cleaning. \nStep 2: Switch OFF the PAUs and open the front cover. \nStep 3: Visually inspect for all electrical connections. In case of any loose connections, tighten them with the appropriate tools. \nStep 4: Visually inspect for all Mechanical connections. In case of any loose connection generating any noise, tighten them with an appropriate spanner. \nStep 5: Physically check the levelling of the PAU installation and ensure no water seepage / dripping on it."
+        },
+        {
+            "fault_name": "Earth Continuity Check",
+            "tools_required": [
+                "Digital Multimeter (FLUKE 179)",
+                "Protection Gloves (LAWSON Nitrile)",
+                "Rust lick"
+            ],
+            "safety_warnings": [
+                "Switch OFF the PAUs",
+                "Wear insulated gloves and shoes"
+            ],
+            "remedy": "Step 1: Wear insulated gloves and shoes before inner cleaning. \nStep 2: Switch OFF the PAUs and open the front cover. \nStep 3: Check the earth leakage relay is functioning. \nStep 4: Check the continuity between earthing connections. In case of any rust on connecting terminal, clean it with a rust lick. \nStep 5: If continuity is not appropriate, change the earthing braid wire to find better continuity."
+        },
+        {
+            "fault_name": "Insulation Resistance Check",
+            "tools_required": [
+                "Digital Insulation Tester (MEGGER MIT220EN)",
+                "Protection Gloves (LAWSON Nitrile)"
+            ],
+            "safety_warnings": [
+                "Switch OFF the PAUs",
+                "Wear insulated gloves and shoes"
+            ],
+            "remedy": "Step 1: Wear insulated gloves and shoes before inner cleaning. \nStep 2: Switch OFF the PAUs and open the front cover. \nStep 3: Short the input terminals U1, V1, W1 and N1 of PAU between the input of PAU and Earth terminal of PAU. \nStep 4: Connect the positive probe of the insulation resistance tester to the input of PAU and the negative probe of the insulation resistance tester to the earth terminal of PAU. Similarly, measure for output and between Input and Output. \nStep 5: Set the tester to 500 VDC and turn it ON. The insulation resistance should be >100 MΩ."
+        },
+        {
+            "fault_name": "ACH Functionality Check",
+            "tools_required": [
+                "Protection Gloves (LAWSON Nitrile)"
+            ],
+            "safety_warnings": [
+                "Switch OFF the PAUs",
+                "Wear insulated gloves and shoes",
+                "Check that ACH heater fan turns ON"
+            ],
+            "remedy": "Step 1: Wear insulated gloves and shoes before inner cleaning. \nStep 2: Switch OFF the PAUs and open the front cover. \nStep 3: Connect 230 VAC supply on the input terminals of the ACH heater. \nStep 4: Check that ACH Indication turns ON and subsequently check that the ACH heater fan turns ON and starts heating the cabinet. \nStep 5: Check the functioning of the thermostat by randomly setting the temperature values. \nStep 6: After 2-3 minutes switch off the input supply. The heater should be turned OFF. \nStep 7: Check for the non-availability of any tool or mop particle in PAU before closing the door."
+        },
+        {
+            "fault_name": "Input Supply Not Available (Input LEDs not glowing)",
+            "tools_required": [
+                "Digital Multimeter (FLUKE 179)"
+            ],
+            "remedy": "Potential Reason: Input Supply from Feeder 1/2 not available, MCBs tripped, or Low Input Insulation. \nAction 1: Check the availability of the supply at the input of MCCB with Multimeter. \nAction 2: Check status of MCB 2, 3, 4. If OFF, switch ON. If LEDs not glowing, check LED/Resistor health. \nAction 3: If MCCB is tripped, reset and switch ON. \nAction 4: If MCCB continues to trip, disconnect load. If still does not hold, check input insulation for shorting."
+        },
+        {
+            "fault_name": "Output Supply Not Available (Output LEDs not glowing)",
+            "tools_required": [
+                "Digital Multimeter (FLUKE 179)"
+            ],
+            "remedy": "Potential Reason: MCBs 5/6/7 tripped or Transformer Output insulation low. \nAction 1: Check availability of supply at Output of transformer with Multimeter. \nAction 2: Check status of MCB 5, 6, 7. If OFF, switch ON. If LEDs not glowing, check LED/Resistor health."
+        },
+        {
+            "fault_name": "ACH not working (ACH LED not glowing)",
+            "tools_required": [
+                "Digital Multimeter (FLUKE 179)"
+            ],
+            "remedy": "Potential Reason: Auxiliary Supply not available or MCB 1 tripped. \nAction 1: Check availability of Auxiliary supply at input of ACH. \nAction 2: Check status of MCB1. If OFF, switch ON. If LED not glowing, check LED/Resistor health."
+        },
+        {
+            "fault_name": "PAU I / II Tripping (Main MCCB Trips)",
+            "tools_required": [
+                "Digital Multimeter (FLUKE 179)"
+            ],
+            "safety_warnings": [
+                "Isolate load before testing"
+            ],
+            "remedy": "Potential Reason: Overload, Short Circuit, or Excessive Earth Leakage (>300mA). \nAction 1: Isolate the load from the transformer and switch on the MCCB. If it continues to trip, check for earth leakage/transformer failure. \nAction 2: If earth leakage relay operates, identify reason. If mal-operating, replace relay. \nAction 3: If MCCB trips without earth leakage relay, transformer may be faulty."
+        },
+        {
+            "fault_name": "Load Imbalance (Fluctuating Output)",
+            "tools_required": [
+                "Digital Multimeter (FLUKE 179)"
+            ],
+            "remedy": "Potential Reason: Unbalanced input voltage or Loose/Cross fitted tap links. \nAction 1: Check input voltage. Use healthy input supply. \nAction 2: If input balanced but output unbalanced, check proper fitting of tap links on input terminals (Must be same for Phase R, Y, B)."
+        }
+    ],
+    "maintenance_tasks": {
+        "daily": [],
+        "weekly": [
+            {
+                "task_id": "WEEKLY-001",
+                "task_name": "Internal Cleaning",
+                "description": "Open PAU cabinets and clean internal transformer components",
+                "tools_required": [
+                    "Soft lint-free cloth",
+                    "Compressed air",
+                    "Vacuum cleaner"
+                ],
+                "safety_warnings": [
+                    "Switch OFF power before opening",
+                    "Use ESD protection"
+                ],
+                "duration_minutes": 30
+            }
+        ],
+        "monthly": [
+            {
+                "task_id": "MONTHLY-001",
+                "task_name": "Mechanical and Electrical Connections Tightness",
+                "description": "Check and tighten all electrical terminals and mechanical fasteners",
+                "tools_required": [
+                    "Torque wrench",
+                    "Screwdriver set",
+                    "Spanner set"
+                ],
+                "duration_minutes": 45
+            }
+        ],
+        "quarterly": [
+            {
+                "task_id": "QUARTERLY-007",
+                "task_name": "Earth Continuity Check",
+                "description": "Measure earth continuity resistance of the PAU cabinet",
+                "tools_required": [
+                    "Earth continuity tester"
+                ],
+                "acceptance": "< 2 Ω",
+                "duration_minutes": 20
+            }
+        ],
+        "half_yearly": [],
+        "annual": [
+            {
+                "task_id": "ANNUAL-011",
+                "task_name": "Paint Touch-up and Overall Cleaning",
+                "description": "Comprehensive external refurbishment and cleaning",
+                "tools_required": [
+                    "Touch-up paint",
+                    "Cleaning solution",
+                    "Paintbrush"
+                ],
+                "duration_minutes": 90
+            }
+        ]
+    },
+    "test_procedures": [
+        {
+            "test_id": "PAU-I-001",
+            "test_name": "Visual Inspection",
+            "procedure": [
+                "Inspect for rust, breakage, damage",
+                "Check legibility of labels",
+                "Verify varnish coating",
+                "Verify dimensions and weight"
+            ],
+            "acceptance": "No damage, insulation > 1 MΩ"
+        },
+        {
+            "test_id": "PAU-I-002",
+            "test_name": "Insulation Resistance Test",
+            "test_voltage": "500 VDC",
+            "acceptance": "> 100 MΩ"
+        },
+        {
+            "test_id": "PAU-I-003",
+            "test_name": "High Voltage Test",
+            "test_voltage": "3 kV AC",
+            "duration": "1 minute",
+            "acceptance": "No breakdown, leakage < 30 mA"
+        },
+        {
+            "test_id": "PAU-I-005",
+            "test_name": "No-Load Loss and Current Measurement",
+            "test_voltage": "415 VAC",
+            "acceptance": "Output ~400 VAC, typical current ~5A"
+        },
+        {
+            "test_id": "PAU-I-009",
+            "test_name": "Load Test",
+            "purpose": "Verify voltage regulation at 90%, 100%, 110% rated input",
+            "acceptance": "Output within ± 5%, efficiency > 95%"
+        },
+        {
+            "test_id": "PAU-I-010",
+            "test_name": "Anti-Condensation Heater Test",
+            "procedure": [
+                "Connect 230 VAC",
+                "Check indicator and fan",
+                "Test thermostat functionality"
+            ],
+            "acceptance": "Heater and fan operational"
+        }
+    ],
+    "startup_procedure": {
+        "PAU-I": {
+            "sequence": 2,
+            "steps": [
+                {
+                    "step": 1,
+                    "action": "Verify input power connection",
+                    "verification": "Cables secure"
+                },
+                {
+                    "step": 2,
+                    "action": "Switch ON Input MCCB of PAU-I",
+                    "verification": "MCCB in ON position"
+                },
+                {
+                    "step": 3,
+                    "action": "Check Input Power LED",
+                    "verification": "LED glows Green"
+                }
+            ]
+        },
+        "PAU-II": {
+            "sequence": 3,
+            "steps": [
+                {
+                    "step": 1,
+                    "action": "Verify input power connection",
+                    "verification": "Cables secure"
+                },
+                {
+                    "step": 2,
+                    "action": "Switch ON Input MCCB of PAU-II",
+                    "verification": "MCCB in ON position"
+                },
+                {
+                    "step": 3,
+                    "action": "Check Input Power LED",
+                    "verification": "LED glows Green"
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,21 @@
+{
+  "fault_001": {
+    "speed": 0.97,
+    "pause_ms": 220,
+    "piper_text": "एफ एस यू में ग्लोबल फ़ेलियर है। स्टेप एक। एस सी जी या पी सी आर कैबिनेट को ध्यान से चेक करें। स्टेप दो। ई सी बी यू को निकालें। ई सी बी यू का मतलब है, इक्विपमेंट कंट्रोल एंड बाइट यूनिट। एल ओ एस यू को भी निकालें। एल ओ एस यू का मतलब है, लोकल ऑसिलेटर यूनिट। फ़्रीक्वेंसी सिंथेसाइज़र यूनिट को भी निकालें। सभी यूनिट को लिंट फ़्री कपड़े से साफ़ करें, और फिर दोबारा लगाएँ। स्टेप तीन। अगर क्रिटिकल बाइट फ़ेलियर ठीक नहीं होता है, तो आगे की जाँच के लिए ओ ई एम से संपर्क करें।",
+    "segments": [
+      "FSU mein global failure hai.",
+      "Step ek.",
+      "SCG ya PCR cabinet ko dhyan se check karein.",
+      "Step do.",
+      "ECBU ko nikaalein.",
+      "ECBU ka matlab hai Equipment Control and BITE Unit.",
+      "LOSU ko bhi nikaalein.",
+      "LOSU ka matlab hai Local Oscillator Unit.",
+      "Frequency Synthesizer Unit ko bhi nikaalein.",
+      "Sabhi units ko lint free kapde se saaf karein, aur phir dobara lagaayein.",
+      "Step teen.",
+      "Agar critical BITE failure theek nahi hota hai, to aage ki jaanch ke liye OEM se sampark karein."
+    ]
+  }
+}

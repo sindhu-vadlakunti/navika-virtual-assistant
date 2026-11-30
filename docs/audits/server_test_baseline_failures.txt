@@ -1,0 +1,95 @@
+94 failed, 214 passed, 141 subtests passed in 78.60s (0:01:18)
+FAILED test_safety_routing.py::SafetyRoutingTests::test_information_question_about_exact_fault_goes_to_rag
+FAILED test_safety_routing.py::SafetyRoutingTests::test_information_request_for_abbreviated_task_still_goes_to_rag
+SUBFAILED(alias='gpb replacement', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_generated_acronym_task_alias_routes_without_templates
+SUBFAILED(alias='rcu replacement', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_generated_acronym_task_alias_routes_without_templates
+SUBFAILED(alias='rxu replacement', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_generated_acronym_task_alias_routes_without_templates
+SUBFAILED(alias='sicu replacement', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_generated_acronym_task_alias_routes_without_templates
+SUBFAILED(alias='swr replacement', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_generated_acronym_task_alias_routes_without_templates
+SUBFAILED(alias='txps replacement', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_generated_acronym_task_alias_routes_without_templates
+SUBFAILED(alias='uv or overvoltage ov fault edr contactors tripped edr off', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_generated_acronym_task_alias_routes_without_templates
+SUBFAILED(name='ACH Functionality Check', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='ACH not working (ACH LED not glowing)', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Absorbers Replacement', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Air Outlet Failure / Fan Failure', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Basic Visual Inspection and Cleaning', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Cleaning / Checking of CPR Rack, Blowers, and Air Filters', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Cleaning / Checking of EMCU Rack', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Cleaning / Checking of PCR Rack, Blowers, and Air Filters', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Cleaning / Checking of TCU Rack, Blowers and Air Filters', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Cleaning Procedure for RF Variac', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Cleaning of Air Filters', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Cold check test of EDR', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Communication with Sensors Failure (Rack supply not tripping)', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Compressor Membrane Parts Replacement', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Compressor Module Replacement', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='DRCU Variac #1 & #2 Communication Failure', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='DRCU Variac #1 & #2 Temp Failure', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='DRCU Variac DC Over/Undervolt Failure', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Detailed Procedure for Cleaning and Protecting Surface', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Detailed Visual Inspection (Corrosion)', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Dry Air Capacity Too Small / Excessive Noise', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Dryer Not Operating (Dry Air Fail Alarm)', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='ECMR ECMPA Presence Failure (BITE Critical)', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='ECMR NFS Access Failure (BITE Critical)', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='ECMR NFS Access Failure (BITE: NFS_ACCESO)', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='ECMR RFDU Presence Failure (BITE Critical)', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Earth Continuity Check', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Ethernet Communication Failure (BITE Error)', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='FSU Global Failure', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Fan Module Replacement', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='GCBU A Simultaneous Control Activation Failure (BITE Critical)', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='GCBU Data Line Transceiver Failure (BITE Critical)', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Generic Processor Board (GPB) Replacement', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Grinding Noise in Rotary Joint', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Humidity Indicator Replacement', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='IPA A/B Control Board / RF Power Failure (BITE Critical)', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Inner Cleaning of PAUs', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Inspection of Spine Lights', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Inspection of Turning Gear Interlock', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Insulation Resistance Check', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Internal Cleaning of EDR', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='No Monitor Display (BITE: Boot Error)', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Non-regulated Output (Charge Fault)', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Operator cannot enter data (BITE: Keyboard Error)', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Outer Cleaning of EDR', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Outer Cleaning of PAUs', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Pedestal Motor 1 & 2 Earth/Phase/Short Circuit Failure', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Physical check of Electrical & Mechanical parts', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Pressure Too Low (Low Pressure Alarm)', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='RDMU Presence Failure (BITE Critical)', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='RFI Filters, Inspection, Cleaning and Painting Control', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='RPG Power Supply Failure (BITE Critical)', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Receiver Control Unit (RCU) Replacement', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Receiver Unit (RXU) Replacement', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Replacement of Batteries / Voltage Low', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Replacement of Cooling Fan of RF Variac', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Replacement of RF Variac', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='SCG DSC FIFO Failure (BITE Critical)', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='SCG ECBU RPG Serial Comm Failure (BITE Critical)', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='SCG FUCU Comm Failure (BITE Critical)', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='SCG FUCU Power Supply Failure (BITE Critical)', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='SCG IFAU Comm Failure (BITE Critical)', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='SCG IFAU Power Supply Failure (BITE Critical)', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='SCG LJF Reception Failure (BITE Critical)', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='SCG LOSU Comm Failure (BITE Critical)', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='SCG LOSU Power Supply Failure (BITE Critical)', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='SCG LOSU Presence Failure (BITE Critical)', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='SCG Power Supply Failure (BITE Critical)', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='SCG RFOU Comm Failure (BITE Critical)', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='SCG RFOU Power Supply Failure (BITE Critical)', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Spine Fire at System (Fire Alarm Buzzer)', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Spine Locking System Mechanism Inspection', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Squealing Noise in Slip-Ring', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Switch and Router Board (SWR) Replacement', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Synchronism and Interface Control Unit (SICU) Replacement', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Tx Power Supply (TXPS) Replacement', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(name='Undervoltage (UV) or Overvoltage (OV) Fault (EDR Contactors Tripped / EDR OFF)', mode='information') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_every_fault_name_has_clear_corrective_and_information_routes
+SUBFAILED(noun='calibration') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_maintenance_task_nouns_are_globally_corrective
+SUBFAILED(noun='cleaning') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_maintenance_task_nouns_are_globally_corrective
+SUBFAILED(noun='diagnostic') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_maintenance_task_nouns_are_globally_corrective
+SUBFAILED(noun='inspection') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_maintenance_task_nouns_are_globally_corrective
+SUBFAILED(noun='installation') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_maintenance_task_nouns_are_globally_corrective
+SUBFAILED(noun='replacement') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_maintenance_task_nouns_are_globally_corrective
+SUBFAILED(noun='servicing') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_maintenance_task_nouns_are_globally_corrective
+SUBFAILED(noun='testing') test_fault_catalog_routing.py::FaultCatalogRoutingTests::test_maintenance_task_nouns_are_globally_corrective

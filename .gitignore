@@ -1,0 +1,114 @@
+# ==============================================================
+#  NAVIKA — .gitignore
+#  Tracks code, config, 3D assets, documentation, and tools.
+#  Does NOT track model weights, live data, or local environments.
+# ==============================================================
+
+# ------ Python -----------------------------------------------
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# ------ Node.js ----------------------------------------------
+web/node_modules/
+screen_copy_web/node_modules/
+
+# ------ Runtime logs & generated audio ----------------------
+media/logs/
+media/tts_cache/
+*.log
+*.pid
+.intro-frames/
+.news-intro-frames/
+rag_server_log.txt
+
+# ------ Live operational data (machine-specific) -------------
+# Remove any line here if you want that file tracked in the repo.
+data/users.json
+data/logbook.json
+data/documents.json
+data/maintenance_schedule.json
+data/validation_sessions.json
+data/visual_transport.json
+data/visual_guide_sessions.json
+data/site_settings.json
+data/audit_log.jsonl
+data/spares_stock.json
+data/company_conversations.json
+.env
+.env.*
+!.env.example
+
+# ------ Hidden superadmin credential (never committed) ---------
+backend/.superadmin.json
+data/.backups/
+
+# ------ Vector database (rebuilt from data/Processed_Dataset) -
+data/vector_db/
+
+# ------ Uploaded runtime media (user-generated at runtime) ---
+media/uploaded_documents/*
+!media/uploaded_documents/.gitkeep
+media/logbook_videos/*
+!media/logbook_videos/.gitkeep
+media/validation_evidence/*
+!media/validation_evidence/.gitkeep
+
+# ------ Curated training/procedure videos (large binaries) -----
+# Distributed separately (shared drive / NAS), not committed — one of these
+# alone is close to 1GB, which is too large for this repo. See README.
+media/procedure_videos/*
+!media/procedure_videos/.gitkeep
+
+# ------ Heavy AI model weights (NOT committed to Git) ---------
+# These are distributed separately via shared drive / NAS.
+# Each subdirectory must be downloaded and placed manually — see README.
+media/ollama_models/
+media/huggingface/
+media/stt_models/
+media/cv_models/
+media/kokoro_model/
+media/piper_voices/
+data/cv_training_runs/
+
+# ------ C# build artefacts (keep source, drop binaries) ------
+Tools/NavikaLauncher/bin/
+Tools/NavikaLauncher/obj/
+
+# ------ NAVIKA Cast (Quest MediaProjection) -------------------
+# Gradle state and build outputs; the signing key lives outside the repo.
+navika-cast-android/.gradle/
+navika-cast-android/**/build/
+navika-cast-android/local.properties
+*.jks
+*.keystore
+# Probe evidence contains passthrough imagery of real people/rooms.
+navika-cast-android/probe-results/
+Tools/quest-cast/navika-cast-probe.*
+# Temporary cast recordings/screenshots (saved copies go to the library).
+media/recordings/
+media/screenshots/
+
+# ------ IDE & assistant-local state --------------------------
+.vscode/
+.idea/
+.claude/
+.gemini/
+.agents/
+
+# Private Assistant conversation data is created locally at runtime.
+data/conversations.json
+data/video_library.json
+media/video_thumbnails/
+
+# Revocable device credential hashes (local only).
+backend/.devices.json
+
+# Persistent company/ship metadata, credentials, operations and recovery snapshots.
+NAVIKA_DATA/
+3D ASR 3D Models/
+
+# Local Git backup; never publish repository internals.
+.git_backup/

@@ -1,0 +1,90 @@
+/* NAVIKA Tools & equipment page: search, category chips and tool cards.
+   The header and search box come from work-pages.css. The tools pane is
+   moved into #tools-library-content at start-up (see referenceSectionHosts
+   in script.js). Scoped to #tools-library-screen. */
+#tools-library-screen {
+  --tools-blue:#0f62d8;
+  --tools-purple:#7a5bd0;
+  --tools-green:#15935f;
+  --tools-orange:#e07b12;
+  --tools-red:#d0482a;
+  --tools-teal:#0e8f9c;
+  --tools-slate:#4a6fa5;
+  --tools-amber:#b86a00;
+  --tools-chip-on:#0d2a5c;
+}
+body.app-shell-active #tools-library-screen.wp-page { overflow-y:auto !important; }
+body.app-shell-active #tools-library-screen .wp-top h1 { letter-spacing:-.02em; }
+#tools-library-screen [hidden] { display:none !important; }
+#tools-library-screen .tools-workspace { display:block;width:100%;max-width:none;margin:0;padding:0; }
+#tools-library-screen .tools-pane { display:block;margin:0;padding:0;border:0;border-radius:0;background:none;box-shadow:none; }
+#tools-library-screen mark { padding:0 1px;border-radius:3px;background:#ffe7a8;color:inherit; }
+
+/* Search and category chips */
+#tools-library-screen .tools-bar { display:flex;align-items:center;flex-wrap:wrap;gap:14px;--source-filter-h:46px;--source-filter-r:14px; }
+#tools-library-screen .tools-search { flex:1 1 280px;max-width:420px;height:46px;border-radius:14px;background:#fff; }
+/* All 18 categories stay visible on wide screens; phones scroll sideways. */
+#tools-library-screen .tools-chips { display:flex;flex-wrap:wrap;flex-basis:100%;gap:8px;max-width:100%;padding:2px; }
+#tools-library-screen .tools-bar > .source-filter { margin-left:auto; }
+#tools-library-screen .tools-chips::-webkit-scrollbar { display:none; }
+#tools-library-screen .tools-chip { display:inline-flex;flex:none;align-items:center;gap:8px;height:38px;min-height:38px;margin:0;padding:0 14px;border:1.5px solid var(--wp-line) !important;border-radius:999px;background:#fff !important;color:var(--wp-muted) !important;box-shadow:none !important;font:700 12.5px/1 var(--wp-font);letter-spacing:0;text-transform:none;white-space:nowrap;cursor:pointer;transition:border-color .15s,color .15s; }
+#tools-library-screen .tools-chip:hover { border-color:var(--wp-blue-2) !important;color:var(--wp-blue) !important;transform:none; }
+#tools-library-screen .tools-chip i { padding:1px 7px;border-radius:9px;background:var(--wp-tint);font-size:11px;font-style:normal; }
+#tools-library-screen .tools-chip.is-active { border-color:var(--tools-chip-on) !important;background:var(--tools-chip-on) !important;color:#fff !important; }
+#tools-library-screen .tools-chip.is-active i { background:rgba(255,255,255,.18); }
+#tools-library-screen .tools-count { margin:20px 2px 12px;color:var(--wp-muted);font-size:12.5px;font-weight:700; }
+
+/* Cards */
+#tools-library-screen .tools-grid { display:grid;grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr));gap:16px;width:auto;margin:0; }
+#tools-library-screen [class*="tools-tone--"] { --c:var(--tools-slate); }
+#tools-library-screen .tools-tone--blue { --c:var(--tools-blue); }
+#tools-library-screen .tools-tone--purple { --c:var(--tools-purple); }
+#tools-library-screen .tools-tone--green { --c:var(--tools-green); }
+#tools-library-screen .tools-tone--orange { --c:var(--tools-orange); }
+#tools-library-screen .tools-tone--red { --c:var(--tools-red); }
+#tools-library-screen .tools-tone--teal { --c:var(--tools-teal); }
+#tools-library-screen .tools-tone--amber { --c:var(--tools-amber); }
+#tools-library-screen .tools-card { position:relative;display:flex;flex-direction:column;gap:16px;width:100%;min-width:0;min-height:0;height:auto;margin:0;padding:18px;border:1.5px solid var(--wp-line) !important;border-radius:22px;background:#fff !important;color:var(--wp-ink) !important;box-shadow:0 24px 44px -34px rgba(15,98,216,.5) !important;font:inherit;font-family:var(--wp-font);letter-spacing:0;text-align:left;text-transform:none;transition:border-color .2s,transform .2s; }
+#tools-library-screen .tools-card:hover { border-color:#b8d3f6 !important;transform:translateY(-2px); }
+#tools-library-screen .tools-card-head { display:flex;align-items:flex-start;gap:14px; }
+#tools-library-screen .tools-tile { display:grid;place-items:center;flex:none;width:54px;height:54px;overflow:hidden;border-radius:16px;background:color-mix(in srgb,var(--c) 13%,#fff);color:var(--c);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--c) 20%,#fff); }
+#tools-library-screen .tools-tile svg { width:27px;height:27px;fill:currentColor;fill-opacity:.28;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round; }
+#tools-library-screen .tools-tile--photo { width:80px;height:80px;padding:7px;border-radius:18px;background:#fff;box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--c) 30%,#fff); }
+#tools-library-screen .tools-tile--photo img { width:100%;height:100%;object-fit:contain; }
+#tools-library-screen .tools-tile--photo > svg { display:none; }
+#tools-library-screen .tools-tile--photo.is-image-fallback > svg { display:block; }
+#tools-library-screen .tools-tile--photo.is-image-fallback > img { display:none; }
+#tools-library-screen .tools-tile--photo.is-loading { background:var(--wp-soft); }
+#tools-library-screen .tools-tile--photo.is-image-fallback svg { width:27px;height:27px; }
+#tools-library-screen .tools-card-copy { display:block;flex:1;min-width:0; }
+#tools-library-screen .tools-card-label-row { display:flex;align-items:center;gap:8px;min-width:0; }
+#tools-library-screen .tools-cat { display:block;min-width:0;max-width:100%;color:var(--c);font-size:10.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;overflow-wrap:anywhere; }
+#tools-library-screen .tools-card-label-row .tools-cat { overflow:hidden;text-overflow:ellipsis;white-space:nowrap; }
+#tools-library-screen .tools-card-label-row .provenance-badge { flex:none;margin:0;padding:3px 8px;white-space:nowrap; }
+#tools-library-screen .tools-card-copy b { display:block;margin-top:3px;color:var(--wp-navy);font-size:15.5px;font-weight:800;line-height:1.3;overflow-wrap:anywhere; }
+#tools-library-screen .tools-use { display:block;margin-top:5px;color:var(--wp-muted);font-size:12.5px;font-weight:500;line-height:1.45; }
+#tools-library-screen .tools-meta { display:grid;grid-template-columns:1fr auto;gap:12px;margin-top:auto;padding:12px 14px;border-radius:14px;background:#f5f9ff; }
+#tools-library-screen .tools-meta small { display:block;margin-bottom:3px;color:var(--wp-muted);font-size:10.5px;font-weight:700; }
+#tools-library-screen .tools-meta > span > span { font-size:13px;font-weight:700;overflow-wrap:anywhere; }
+#tools-library-screen .tools-meta .tools-nr { color:#8aa0c4;font-style:italic;font-weight:600; }
+#tools-library-screen .tools-qty { text-align:right; }
+#tools-library-screen .tools-qty > span { display:inline-block;padding:2px 10px;border-radius:999px;background:var(--wp-blue-bg);color:var(--wp-blue);font-weight:800 !important;white-space:nowrap; }
+
+/* Empty state and the manual's notes */
+#tools-library-screen .tools-empty { padding:60px 20px;border:1.5px dashed #a9c8f3;border-radius:22px;background:#fff;color:var(--wp-muted);font-size:13px;text-align:center; }
+#tools-library-screen .tools-empty b { display:block;margin-bottom:6px;color:var(--wp-ink);font-size:16px; }
+#tools-library-screen .tools-empty .wp-btn { display:flex;margin:14px auto 0; }
+#tools-library-screen .tools-notes { margin-top:18px;padding:14px 18px;border:1px solid var(--wp-line);border-radius:18px;background:#fff;color:var(--wp-muted);font-size:12.5px;line-height:1.55; }
+#tools-library-screen .tools-notes summary { color:var(--wp-ink);font-size:13px;font-weight:800;cursor:pointer; }
+#tools-library-screen .tools-notes ul { margin:10px 0 0;padding-left:18px; }
+#tools-library-screen .tools-notes li + li { margin-top:4px; }
+#tools-library-screen .tools-notes p { margin:10px 0 0;font-size:12px; }
+
+@media (max-width:860px) {
+  #tools-library-screen .tools-grid { grid-template-columns:1fr; }
+  #tools-library-screen .tools-search { max-width:none; }
+  #tools-library-screen .tools-chips { flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none; }
+}
+@media (prefers-reduced-motion:reduce) {
+  #tools-library-screen * { transition:none !important; }
+}

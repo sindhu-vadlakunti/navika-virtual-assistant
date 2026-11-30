@@ -1,0 +1,319 @@
+{
+    "subsystem": "EC",
+    "full_name": "Engineering Console",
+    "description": "The Engineering Console serves as the primary operator interface for radar control and monitoring. It houses MFC-PC and NIU-PC processor modules hosting multiple applications for system operation and maintenance. Features a 24-inch full HD display with contemporary Intel processor. Interfaces with various sensors/systems and provides HMI for radar operations. Preventive maintenance focuses on display cleaning, internal inspection, and cleaning of honeycomb air filters.",
+    "specifications": {
+        "display": "24-inch Full HD",
+        "processor_modules": [
+            "MFC-PC (Multi-Function Console)",
+            "NIU-PC (Network Interface Unit)"
+        ],
+        "interfaces": "Multi-port Ethernet switch, Analog Signal Distribution Board",
+        "dimensions": {
+            "width_mm": 600,
+            "depth_mm": 600,
+            "height_mm": 1800
+        },
+        "power_requirements": "230V 1-phase from UPS",
+        "detailed_components": {
+            "cabinet": {
+                "item": "Wired Cabinet, MFC, 3D ASR",
+                "part_no": "60051002001"
+            },
+            "monitor": {
+                "item": "24\" Rugged Monitor",
+                "part_no": "458800001099"
+            },
+            "keyboard": {
+                "item": "Foldable Keyboard Assy, Fitted",
+                "part_no": "60051078009"
+            },
+            "drawer_1": {
+                "item": "Drawer - 1 Assy w/ Eth SW",
+                "part_no": "60051022002",
+                "components": [
+                    {
+                        "item": "USB DVI KVM Switch",
+                        "part_no": "470000000439"
+                    },
+                    {
+                        "item": "16 Port Ethernet Switch",
+                        "part_no": "458700000276"
+                    }
+                ]
+            },
+            "drawer_2": {
+                "item": "Drawer - 2 Assy w/ ASDB",
+                "part_no": "60051027005",
+                "components": [
+                    {
+                        "item": "Analog Signal Distribution Board (ASDB)",
+                        "part_no": "458800001104"
+                    },
+                    {
+                        "item": "Pre-Sync Interface Board",
+                        "part_no": "458800001105"
+                    },
+                    {
+                        "item": "Power Distribution System 24VDC, 150W",
+                        "part_no": "104100003850"
+                    }
+                ]
+            },
+            "processor_units": [
+                {
+                    "item": "MFC PC Assembly (Situation Display)",
+                    "part_no": "60051008001"
+                },
+                {
+                    "item": "NIU PC Assembly (Ship Sensor Interface)",
+                    "part_no": "60051009007",
+                    "serial_card": "8 Channel Serial Interface Card (446000001549)"
+                }
+            ]
+        }
+    },
+    "faults": [
+        {
+            "fault_name": "Basic Visual Inspection and Cleaning",
+            "tools_required": [
+                "Soft Low Linting Cloth (KIMBERLY CLARK)"
+            ],
+            "safety_warnings": [],
+            "remedy": "Step 1: Check the EC rack for any dust/debris/loose items. \nStep 2: Clean the display panel exterior with a soft cloth. \nStep 3: Check and ensure no loose clothes or other items are kept on top of it."
+        },
+        {
+            "fault_name": "Detailed Visual Inspection (Corrosion)",
+            "tools_required": [
+                "WD-40",
+                "Standard Tool Set (FACOM CM.EL33)"
+            ],
+            "safety_warnings": [
+                "Switch off the system before applying WD-40"
+            ],
+            "remedy": "Step 1: Visually inspect EC from outside for any corrosion, damage or accumulation of dust. \nStep 2: Open the EC racks and perform the visual inspection from the inside for any dust, debris or corrosion. \nStep 3: Inspect interconnection cables for any damages or loose connections. \nStep 4: In case of any rusted connection, switch off the system and apply WD-40 for the removal of rust."
+        },
+        {
+            "fault_name": "Cleaning of Air Filters",
+            "tools_required": [
+                "Compressor (UNICA Fenix MC Serie 100)"
+            ],
+            "safety_warnings": [],
+            "remedy": "Step 1: Open the front and Rear doors of EC and inspect the honeycomb filters. \nStep 2: Use the blower to clean the dust from intake and outlet filters. \nStep 3: Check that blowen dust does not accumulate on connections or any internal components of EC."
+        },
+        {
+            "fault_name": "Operator cannot enter data (BITE: Keyboard Error)",
+            "tools_required": [],
+            "safety_warnings": [],
+            "remedy": "Potential Reason: Keyboard not inserted properly or faulty. \nAction 1: Re-Insert the Keyboard into the EC Computer. \nAction 2: Replace the Keyboard."
+        },
+        {
+            "fault_name": "Trackball not functioning (BITE: Mouse Error)",
+            "tools_required": [],
+            "safety_warnings": [],
+            "remedy": "Potential Reason: Trackball USB loosely connected or faulty. \nAction 1: Re-Insert the Trackball USB into the EC Computer. \nAction 2: Replace the Trackball."
+        },
+        {
+            "fault_name": "No Monitor Display (BITE: Boot Error)",
+            "tools_required": [
+                "Standard Tool Set (FACOM CM.EL33)"
+            ],
+            "safety_warnings": [],
+            "remedy": "Potential Reason: Graphics card not inserted properly or faulty. \nAction 1: Re-Insert the Graphics Card. \nAction 2: Replace the Graphics Card."
+        },
+        {
+            "fault_name": "No Communication with Ship Sensors (No Interface Display)",
+            "tools_required": [],
+            "safety_warnings": [],
+            "remedy": "Potential Reason: NIU PC not started or faulty. \nAction 1: Restart NIU PC. \nAction 2: Check NIU PC Connections. \nAction 3: Replace NIU PC."
+        },
+        {
+            "fault_name": "Radar Display Software Not Functioning",
+            "tools_required": [],
+            "safety_warnings": [],
+            "remedy": "Potential Reason: MFC Computer malfunction. \nAction 1: Restart MFC Computer. \nAction 2: Replace MFC Computer."
+        },
+        {
+            "fault_name": "Ethernet Communication Failure (BITE Error)",
+            "tools_required": [],
+            "safety_warnings": [],
+            "remedy": "Potential Reason: Switch disconnected or faulty. \nAction 1: Restart Ethernet Switch. \nAction 2: Replace Ethernet Switch."
+        },
+        {
+            "fault_name": "Air Outlet Failure / Fan Failure",
+            "tools_required": [
+                "Standard Tool Set (FACOM CM.EL33)"
+            ],
+            "safety_warnings": [],
+            "remedy": "Potential Reason: Power Supply or Fan Failure. \nAction 1: Replace Power Supply Unit. \nAction 2: Replace Fan Unit."
+        },
+        {
+            "fault_name": "EC Not Operational (No Power)",
+            "tools_required": [
+                "Digital Multimeter (FLUKE 179)"
+            ],
+            "safety_warnings": [],
+            "remedy": "Potential Reason: Power Supply Failure or Display Fault. \nAction 1: Check SMPS Power in Drawer-2 for 24V output. \nAction 2: Replace Display."
+        }
+    ],
+    "maintenance_tasks": {
+        "daily": [],
+        "weekly": [],
+        "monthly": [
+            {
+                "task_id": "MONTHLY-006",
+                "task_name": "Basic Visual Inspection and Cleaning",
+                "description": "Inspect display and clean external surfaces",
+                "tools_required": [
+                    "Soft cloth",
+                    "Screen cleaning solution"
+                ],
+                "duration_minutes": 15
+            }
+        ],
+        "quarterly": [],
+        "half_yearly": [
+            {
+                "task_id": "HALFYEARLY-020",
+                "task_name": "Detailed Visual Inspection for Corrosion and Damage",
+                "description": "Thorough inspection of console components",
+                "tools_required": [
+                    "Visual inspection"
+                ],
+                "duration_minutes": 20
+            },
+            {
+                "task_id": "HALFYEARLY-021",
+                "task_name": "Cleaning of Air Filters",
+                "description": "Clean or replace console air filters",
+                "tools_required": [
+                    "Replacement air filters",
+                    "Vacuum cleaner"
+                ],
+                "duration_minutes": 15
+            }
+        ],
+        "annual": []
+    },
+    "test_procedures": [
+        {
+            "test_id": "EC-001",
+            "test_name": "Boot Sequence Test",
+            "purpose": "Verify proper boot of MFC and NIU PCs",
+            "procedure": [
+                "Power ON EC",
+                "Observe BIOS messages",
+                "Verify OS loads",
+                "Check MFC application starts",
+                "Check NIU application starts"
+            ],
+            "acceptance": "Both PCs boot within 2 minutes, applications auto-start"
+        },
+        {
+            "test_id": "EC-002",
+            "test_name": "LAN Communication Test",
+            "purpose": "Verify network connectivity",
+            "procedure": [
+                "Ping CPR from EC",
+                "Ping PCR from EC",
+                "Check switch port LEDs",
+                "Verify ASTERIX data flow"
+            ],
+            "acceptance": "All devices reachable, < 10ms latency"
+        },
+        {
+            "test_id": "EC-003",
+            "test_name": "Video Output Test",
+            "purpose": "Verify display quality",
+            "procedure": [
+                "Display test pattern",
+                "Check for dead pixels",
+                "Verify color accuracy",
+                "Check brightness uniformity"
+            ],
+            "acceptance": "No dead pixels, uniform display"
+        },
+        {
+            "test_id": "EC-004",
+            "task_name": "Cooling System Test",
+            "purpose": "Verify thermal management",
+            "procedure": [
+                "Run EC at full load for 30 minutes",
+                "Measure air intake temperature",
+                "Measure air outlet temperature",
+                "Check fan RPM"
+            ],
+            "acceptance": "Temperature rise < 15°C, fans operational"
+        },
+        {
+            "test_id": "EC-005",
+            "test_name": "Software Login & Setup",
+            "purpose": "Verify user access and console initialization",
+            "procedure": [
+                "Switch ON UPS supply to EC",
+                "Connect license dongle to USB port",
+                "Enter valid Username and Password on login screen",
+                "Verify Situation Display starts (MFC)",
+                "Verify Sensor communication status (NIU)"
+            ],
+            "acceptance": "System grants access and displays tactical screen"
+        }
+    ],
+    "assembly_procedure": {
+        "steps": [
+            {
+                "step": 1,
+                "action": "Place EC as per footprint in compartment"
+            },
+            {
+                "step": 2,
+                "action": "Install EC on shock mount assembly"
+            },
+            {
+                "step": 3,
+                "action": "Connect Cable W114 (J37) to PCR (J16) for Sync ESM"
+            },
+            {
+                "step": 4,
+                "action": "Connect Cable W115 (J06) to CPR (J09) for Aux LAN"
+            },
+            {
+                "step": 5,
+                "action": "Connect Cable W116 (J05) to CPR (J10) for Main LAN"
+            },
+            {
+                "step": 6,
+                "action": "Connect Cable W126 (J09) to EMCU (J02) for LAN Comm"
+            },
+            {
+                "step": 7,
+                "action": "Connect Cable W203 (J08) to DAVC (J05) for Raw Video Comm"
+            }
+        ]
+    },
+    "startup_procedure": {
+        "sequence": 7,
+        "estimated_time_minutes": 3,
+        "boot_time_minutes": 2,
+        "steps": [
+            {
+                "step": 1,
+                "action": "Turn MAINS-ACH Switch to Mains Position",
+                "verification": "Switch in MAINS position"
+            },
+            {
+                "step": 2,
+                "action": "Extend Power supply to EC by switching ON EC & VB PWR OUT CB from EDR",
+                "verification": "EC power CB ON"
+            },
+            {
+                "step": 3,
+                "action": "Turn EC ON-OFF Switch to ON Position",
+                "verification": "Console boots, display ON, boot sequence visible"
+            }
+        ],
+        "safety_warnings": [
+            "Allow console to complete boot sequence before use"
+        ]
+    }
+}

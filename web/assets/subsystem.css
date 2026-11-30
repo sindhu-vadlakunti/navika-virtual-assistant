@@ -1,0 +1,280 @@
+/* Radar System Map: subsystem picker and the shared equipment guide.
+   The page shell (sticky header, cards, buttons, search, select) comes from
+   work-pages.css; this file holds the layout specific to these two views and
+   overrides the legacy fixed-height map screen in professional.css. */
+#subsystem-screen {
+  --ss-blue:var(--wp-blue);
+  --ss-blue-2:var(--wp-blue-2);
+  --ss-ink:var(--wp-ink);
+  --ss-muted:var(--wp-muted);
+  --ss-label:var(--wp-label);
+  --ss-line:var(--wp-line);
+  --ss-row-line:#edf3fb;
+  --ss-soft:#f6faff;
+  --ss-panel-bg:#fbfdff;
+  --ss-tint:var(--wp-tint);
+  --ss-green:var(--wp-green);
+  --ss-green-text:#0f7a4d;
+  --ss-green-bg:var(--wp-green-bg);
+  --ss-green-soft:#eef8f2;
+  --ss-amber:var(--wp-amber);
+  --ss-amber-bg:var(--wp-amber-bg);
+  --ss-body-text:#4f648a;
+  --ss-code-bg:linear-gradient(135deg,#e4f0ff,#cfe3ff);
+  --ss-code-ring:#c3dafa;
+  --ss-step-line:#cfe0f8;
+  --ss-stage-bg:radial-gradient(60% 55% at 50% 45%,#ffffff,#eaf2fd 70%,#dde9f9);
+  --ss-shadow:0 20px 40px -32px rgba(15,98,216,.5);
+  --ss-top-h:96px;
+  font-family:var(--wp-font);
+}
+
+/* The page scrolls as one document; the ship map keeps a fixed-height section. */
+body.app-shell-active #subsystem-screen.panel-screen,
+body.app-shell-active #subsystem-screen.panel-screen.subsystem-tour-open {
+  flex-direction:column;height:100vh;min-height:0;padding:0;overflow-x:hidden;overflow-y:auto;
+}
+#subsystem-screen #subsystem-picker-view { display:block;height:auto;min-height:0; }
+#subsystem-screen #subsystem-picker-view,#subsystem-screen #subsystem-tour { width:100%;max-width:1500px;margin:0 auto; }
+#subsystem-screen #subsystem-tour { padding-top:26px; }
+#subsystem-screen .wp-top-actions[hidden] { display:none; }
+#subsystem-screen .ss-search { width:min(320px,100%);min-width:260px;flex:none; }
+#subsystem-screen .ss-switch { max-width:300px; }
+#subsystem-screen button:focus-visible,#subsystem-screen [tabindex]:focus-visible { outline:2px solid var(--ss-blue-2);outline-offset:2px; }
+
+/* ---------- SubsystemPicker ---------- */
+#subsystem-screen .ss-pick { display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:18px; }
+#subsystem-screen .ss-card {
+  display:flex;flex-direction:column;gap:14px;min-width:0;min-height:0;height:auto;margin:0;padding:20px;
+  border:1px solid var(--ss-line);border-radius:22px;background:#fff;color:var(--ss-ink);box-shadow:var(--ss-shadow);
+  font:inherit;letter-spacing:0;text-align:left;text-transform:none;cursor:pointer;transition:transform .2s,border-color .2s,box-shadow .2s;
+}
+#subsystem-screen .ss-card:hover { transform:translateY(-3px);border-color:#b8d3f6;background:#fff;color:var(--ss-ink);box-shadow:0 26px 44px -26px rgba(15,98,216,.55); }
+#subsystem-screen .ss-card-head { display:flex;align-items:center;gap:14px;min-width:0; }
+#subsystem-screen .ss-card-head b { min-width:0;font-size:16px;font-weight:800;line-height:1.3;overflow-wrap:anywhere; }
+#subsystem-screen .ss-code {
+  display:grid;place-items:center;flex:none;min-width:58px;height:58px;padding:0 8px;border-radius:18px;
+  background:var(--ss-code-bg);box-shadow:inset 0 0 0 1px var(--ss-code-ring);color:var(--ss-blue);font-size:15px;font-weight:800;letter-spacing:.03em;
+}
+/* Equipment picture ("Subsystem Logo/<CODE>.png", transparent renders) on the model-stage backdrop; code badge in the corner. */
+#subsystem-screen .ss-card-media { position:relative;display:grid;place-items:center;height:176px;margin:-8px -8px 0;padding:16px 16px 12px;border-radius:16px;overflow:hidden;background:var(--ss-stage-bg);box-shadow:inset 0 0 0 1px var(--ss-code-ring); }
+#subsystem-screen .ss-card-media::after { content:"";position:absolute;left:22%;right:22%;bottom:12px;height:12px;border-radius:50%;background:radial-gradient(closest-side,rgba(16,54,108,.22),transparent);pointer-events:none; }
+#subsystem-screen .ss-card-media img { position:absolute;inset:18px 18px 14px;z-index:1;display:block;width:calc(100% - 36px);height:calc(100% - 32px);object-fit:contain;filter:drop-shadow(0 10px 14px rgba(16,54,108,.18));transition:transform .3s ease; }
+#subsystem-screen .ss-card:hover .ss-card-media img { transform:translateY(-2px) scale(1.04); }
+#subsystem-screen .ss-card-media .ss-code { position:absolute;top:12px;left:12px;z-index:2;min-width:0;height:28px;padding:0 10px;border-radius:999px;background:#fff;font-size:12px;box-shadow:0 4px 12px -6px rgba(16,54,108,.35),inset 0 0 0 1px var(--ss-code-ring); }
+#subsystem-screen .ss-card--no-image .ss-card-media::after { display:none; }
+#subsystem-screen .ss-card--no-image .ss-card-media .ss-code { position:static;height:72px;min-width:96px;padding:0 18px;border-radius:22px;font-size:22px;background:var(--ss-code-bg); }
+@media (prefers-reduced-motion: reduce) { #subsystem-screen .ss-card-media img { transition:none; } #subsystem-screen .ss-card:hover .ss-card-media img { transform:none; } }
+#subsystem-screen .ss-card-desc { display:-webkit-box;min-height:3.1em;overflow:hidden;color:var(--ss-muted);font-size:13px;line-height:1.55;-webkit-line-clamp:3;-webkit-box-orient:vertical; }
+#subsystem-screen .ss-card-foot { display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:auto; }
+#subsystem-screen .ss-chip { display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border-radius:999px;background:var(--ss-tint);color:var(--ss-blue);font-size:10.5px;font-weight:800;letter-spacing:.08em;line-height:1.2;text-transform:uppercase;white-space:nowrap; }
+#subsystem-screen .ss-chip::before { content:"";width:6px;height:6px;border-radius:50%;background:currentColor; }
+#subsystem-screen .ss-card-go { margin-left:auto;color:var(--ss-blue);font-size:13px;font-weight:800; }
+#subsystem-screen .ss-none { grid-column:1/-1;padding:36px 20px;color:var(--ss-muted);font-size:14px;text-align:center; }
+#subsystem-screen .ss-none b { display:block;margin-bottom:5px;color:var(--ss-ink);font-size:15.5px; }
+
+/* ---------- "How the radar team works" (read-only diagram below the cards) ----------
+   The five journey stages are real grid columns; every machine sits in its stage's column
+   and one of three rows (RADAR_MAP_NODES in script.js), so the diagram grows with its
+   content instead of placing machines at fixed percentages over a fixed-height stage.
+   Machines are not interactive: the cards above open each guide. These rules override the
+   older absolute-position styles in professional.css. */
+#subsystem-screen .ss-map-section { height:auto;margin-top:26px; }
+#subsystem-screen .ss-map-section .radar-map-compact { display:block;height:auto;border:1px solid var(--ss-line);border-radius:22px;box-shadow:var(--ss-shadow); }
+#subsystem-screen .radar-map-compact, #subsystem-screen .radar-map-compact :is(h2,p,span,small,b,button) { font-family:var(--wp-font); }
+#subsystem-screen .radar-map-compact .radar-experience-header { min-height:0;margin:0;padding:22px 26px 16px; }
+#subsystem-screen .radar-map-compact .radar-experience-copy { max-width:none; }
+#subsystem-screen .radar-map-compact .radar-experience-copy > span { font-size:10.5px;font-weight:800;letter-spacing:.12em; }
+#subsystem-screen .radar-map-compact .radar-experience-copy h2 { margin:6px 0 4px;font-size:clamp(22px,2vw,28px);font-weight:800;line-height:1.15;letter-spacing:-.02em; }
+#subsystem-screen .radar-map-compact .radar-experience-copy p { display:block;max-width:760px;font-size:13px;line-height:1.55; }
+#subsystem-screen .radar-map-compact .radar-experience-toolbar { padding:10px 18px; }
+#subsystem-screen .radar-map-compact .radar-map-actions { display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;min-height:0; }
+#subsystem-screen .radar-map-compact .radar-toolbar-label { display:inline;font-size:10.5px;font-weight:800;letter-spacing:.1em; }
+#subsystem-screen .radar-map-compact .radar-map-layer-tabs { display:flex;flex-wrap:wrap;gap:2px; }
+#subsystem-screen .radar-map-compact .radar-map-layer-tabs button { min-height:34px;padding-inline:14px;font-size:12px;font-weight:700;letter-spacing:.02em; }
+#subsystem-screen .radar-map-compact .radar-map-play { min-height:38px;margin-left:auto;padding-inline:18px;font-size:12px;font-weight:800;letter-spacing:.02em; }
+#subsystem-screen .radar-map-compact .radar-map-legend { flex-wrap:wrap;gap:6px 18px;min-height:0;padding:8px 20px; }
+#subsystem-screen .radar-map-compact .radar-map-legend span { font-size:12px;font-weight:700; }
+#subsystem-screen .radar-map-compact .radar-map-legend small { display:block;max-width:none;font-size:12px;font-weight:600; }
+#subsystem-screen .radar-map-compact .radar-map-workspace { display:block;height:auto;padding:12px;overflow-x:auto; }
+#subsystem-screen .radar-map-compact .radar-swipe-hint { display:none; }
+
+/* WATCH RADAR JOURNEY: numbered markers on the lit wires, explained in one list above the
+   diagram (min-height fits the busiest step, so the page does not jump between steps). */
+#subsystem-screen .radar-map-compact .radar-story-connections { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-content:start;gap:8px 18px;min-height:106px;margin:0;padding:10px 20px;border-bottom:1px solid var(--ss-line);list-style:none;background:var(--ss-soft,#f5f9fe); }
+#subsystem-screen .radar-map-compact .radar-story-connections[hidden] { display:none; }
+#subsystem-screen .radar-map-compact #radar-mode-description.is-story-live { flex-basis:100%;min-height:2.9em;text-align:left; }
+@media (max-width:760px) { #subsystem-screen .radar-map-compact .radar-story-connections { grid-template-columns:1fr;min-height:190px; } }
+#subsystem-screen .radar-map-compact .radar-story-connections li { display:flex;align-items:flex-start;gap:9px;color:var(--ss-muted);font-size:12.5px;line-height:1.45; }
+#subsystem-screen .radar-map-compact .radar-story-connections strong { color:var(--ss-blue);font-weight:800;white-space:nowrap; }
+#subsystem-screen .radar-map-compact :is(.radar-story-connections b,.radar-edge-marker) { display:grid;place-items:center;flex:none;width:20px;height:20px;border-radius:50%;background:var(--ss-blue);color:#fff;font-size:11px;font-weight:800;line-height:1; }
+#subsystem-screen .radar-map-compact .radar-edge-marker { position:absolute;transform:translate(-50%,-50%);box-shadow:0 0 0 2px #fff,0 3px 8px rgba(9,104,232,.35); }
+#subsystem-screen .radar-map-compact .radar-visual-stage { position:relative;height:auto;min-height:0;min-width:660px;overflow:hidden; }
+
+/* Lane strips behind everything; their headings sit in the machine grid's first row. */
+#subsystem-screen .radar-map-compact .radar-journey-lanes { position:absolute;inset:0;z-index:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr)); }
+#subsystem-screen .radar-map-compact .radar-journey-lanes > div { padding:16px 16px 0; }
+#subsystem-screen .radar-map-compact .radar-journey-lanes b { width:26px;height:26px;margin-bottom:8px;border-radius:8px;font-size:11px;font-weight:800; }
+#subsystem-screen .radar-map-compact .radar-journey-lanes span { color:var(--ss-ink);font-size:12.5px;font-weight:800;letter-spacing:.06em; }
+#subsystem-screen .radar-map-compact .radar-journey-lanes small { display:block;max-width:none;margin-top:3px;color:var(--ss-muted);font-size:12px;font-weight:500;line-height:1.4; }
+
+/* Machines share the lane strips' five columns. Row 1 is the lane headings; rows 2-4 hold
+   the machines. Read-only, so the layer ignores the pointer and the connector tooltips
+   underneath stay hoverable. */
+#subsystem-screen .radar-map-compact .radar-grid-canvas { z-index:3; }
+#subsystem-screen .radar-map-compact .radar-map-node-layer { position:relative;inset:auto;z-index:4;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));grid-template-rows:92px repeat(3,auto);row-gap:62px;padding-bottom:20px;pointer-events:none; }
+#subsystem-screen .radar-map-compact .radar-map-node-layer > * { pointer-events:none; }
+#subsystem-screen .radar-map-compact .radar-map-loading { grid-column:1/-1;grid-row:2;min-height:240px; }
+#subsystem-screen .radar-map-compact .radar-3d-node { position:relative;top:auto;left:auto;z-index:auto;display:flex;flex-direction:column;align-items:center;gap:6px;justify-self:stretch;width:auto;min-height:0;margin:0 10px;padding:0;transform:none;filter:none;cursor:default;transition:none; }
+#subsystem-screen .radar-map-compact .radar-3d-node:is(:hover,.is-focused) { transform:none;filter:none; }
+#subsystem-screen .radar-map-compact .radar-3d-mount { position:relative;width:min(58%,170px);height:clamp(104px,8.6vw,150px);overflow:visible;background:none; }
+#subsystem-screen .radar-map-compact [data-radar-node="AAG"] .radar-3d-mount { height:clamp(132px,11vw,190px); }
+#subsystem-screen .radar-map-compact :is([data-radar-node="AAG"],[data-radar-node="DAVC"]) .radar-3d-mount { width:min(64%,220px); }
+#subsystem-screen .radar-map-compact .radar-3d-placeholder { position:absolute;inset:0;display:grid;place-items:center;border-radius:14px;background:none;color:var(--ss-muted);font-size:11.5px;font-weight:600; }
+#subsystem-screen .radar-map-compact .radar-3d-mount.is-ready .radar-3d-placeholder { display:none; }
+#subsystem-screen .radar-map-compact .radar-node-caption { display:grid;grid-template-columns:none;justify-items:center;gap:2px;width:auto;max-width:100%;min-height:0;padding:3px 8px;border-radius:9px;background:var(--radar-caption-bg,rgba(250,252,255,.9));text-align:center; }
+#subsystem-screen .radar-map-compact .radar-node-caption b { display:block;min-height:0;padding:0;border-radius:0;background:none;color:var(--ss-blue);font-size:14px;font-weight:800;letter-spacing:.02em; }
+#subsystem-screen .radar-map-compact .radar-node-caption small { display:block;color:var(--ss-ink);font-size:12.5px;font-weight:600;line-height:1.35;letter-spacing:0;-webkit-line-clamp:unset; }
+
+/* Narrower screens: shorter lane headings; below ~760px the diagram keeps its five columns
+   and scrolls sideways inside its frame. */
+@media (max-width:1100px) { #subsystem-screen .radar-map-compact .radar-journey-lanes small { display:none; } #subsystem-screen .radar-map-compact .radar-map-node-layer { grid-template-rows:70px repeat(3,auto); } }
+@media (max-width:760px) { #subsystem-screen .radar-map-compact .radar-experience-header { padding:18px 18px 12px; } #subsystem-screen .radar-map-compact .radar-toolbar-label { display:none; } #subsystem-screen .radar-map-compact .radar-map-actions { display:grid;grid-template-columns:1fr; } #subsystem-screen .radar-map-compact .radar-map-layer-tabs { display:flex;flex-wrap:wrap;width:auto;max-width:none; } #subsystem-screen .radar-map-compact .radar-map-layer-tabs button { flex:1 1 auto;width:auto;white-space:nowrap; } #subsystem-screen .radar-map-compact .radar-map-play { width:100%;margin-left:0;justify-content:center; } #subsystem-screen .radar-map-compact .radar-swipe-hint { display:block;margin:0 0 8px;color:var(--ss-muted);font-size:12px;font-weight:600; } #subsystem-screen .radar-map-compact .radar-3d-mount { height:104px; } #subsystem-screen .radar-map-compact [data-radar-node="AAG"] .radar-3d-mount { height:132px; } }
+
+/* ---------- Model card + identity card ---------- */
+#subsystem-screen .ss-hero { display:grid;grid-template-columns:minmax(0,1.5fr) minmax(320px,1fr);gap:18px;align-items:stretch; }
+#subsystem-screen .ss-model-card { position:relative;display:flex;flex-direction:column;min-height:480px;padding:0;overflow:hidden; }
+#subsystem-screen .ss-model-bar { display:flex;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid var(--wp-row-line); }
+#subsystem-screen .ss-model-bar h2 { flex:1;margin:0;color:var(--ss-ink);font-size:15px;font-weight:800; }
+#subsystem-screen .ss-model-status { display:inline-flex;align-items:center;gap:7px;padding:5px 12px;border-radius:999px;background:var(--ss-amber-bg);color:var(--ss-amber);font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase; }
+#subsystem-screen .ss-model-status::before { content:"";width:7px;height:7px;border-radius:50%;background:currentColor; }
+#subsystem-screen .ss-model-status[data-state="ready"] { background:var(--ss-green-bg);color:var(--ss-green); }
+#subsystem-screen .ss-model-status:is([data-state="error"],[data-state="unavailable"],[data-state="waiting"]) { background:var(--wp-grey-bg);color:var(--wp-grey); }
+#subsystem-screen .ss-model-bar .ss-reset { height:36px;min-height:36px;padding:0 14px;font-size:12px; }
+#subsystem-screen #subsystem-tour .tour-model-stage { position:relative;flex:1;width:100%;height:auto;min-height:380px;overflow:hidden;background:var(--ss-stage-bg);cursor:grab;touch-action:none; }
+#subsystem-screen #subsystem-tour .tour-model-stage:active { cursor:grabbing; }
+#subsystem-screen #subsystem-tour .tour-model-stage canvas { position:absolute;inset:0;display:block;width:100%;height:100%;outline:none; }
+#subsystem-screen #subsystem-tour .tour-model-message { color:var(--ss-muted);font-size:12.5px;font-weight:600; }
+#subsystem-screen .ss-model-hint { position:absolute;left:0;right:0;bottom:12px;z-index:2;color:var(--ss-label);font-size:10.5px;font-weight:800;letter-spacing:.14em;text-align:center;text-transform:uppercase;pointer-events:none; }
+#subsystem-screen .ss-model-hint i { margin:0 8px;font-style:normal; }
+#subsystem-screen .ss-identity { display:flex;flex-direction:column;gap:18px;min-width:0;padding:26px; }
+#subsystem-screen .ss-identity-head { display:flex;align-items:center;gap:16px;min-width:0; }
+#subsystem-screen .ss-identity .ss-code { min-width:68px;height:68px;border-radius:20px;font-size:17px; }
+#subsystem-screen .ss-identity h2 { min-width:0;margin:0;color:var(--ss-ink);font-size:23px;font-weight:800;line-height:1.25;letter-spacing:-.015em;overflow-wrap:anywhere; }
+#subsystem-screen .ss-identity p { margin:0;color:var(--ss-body-text);font-size:14px;line-height:1.7; }
+#subsystem-screen .ss-stats { display:grid;grid-template-columns:1fr 1fr;gap:10px; }
+#subsystem-screen .ss-stats:empty { display:none; }
+#subsystem-screen .ss-stat { min-width:0;padding:13px 15px;border:1px solid #e4eefb;border-left:4px solid var(--ss-blue-2);border-radius:15px;background:var(--ss-soft); }
+#subsystem-screen .ss-stat--wide { grid-column:1/-1; }
+#subsystem-screen .ss-stat small { display:block;color:var(--ss-label);font-size:10.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase; }
+#subsystem-screen .ss-stat b { display:block;margin-top:5px;color:var(--ss-ink);font-size:17px;font-weight:800;line-height:1.35;overflow-wrap:anywhere; }
+#subsystem-screen .ss-stat--wide b { font-size:14px;font-weight:700; }
+
+/* ---------- DiagramGallery ---------- */
+#subsystem-screen .ss-gallery { margin-top:18px; }
+#subsystem-screen .ss-gallery-bar { display:flex;align-items:center;gap:12px;padding:16px 20px; }
+#subsystem-screen .ss-gallery-count { margin-left:auto;color:var(--ss-muted);font-size:12.5px;font-weight:600; }
+#subsystem-screen .ss-thumbs { display:flex;gap:14px;padding:4px 20px 20px;overflow-x:auto;scrollbar-width:thin; }
+#subsystem-screen .ss-thumb {
+  flex:none;width:250px;min-height:0;height:auto;margin:0;padding:0;overflow:hidden;border:1.5px solid var(--ss-line);border-radius:16px;
+  background:#fff;color:var(--ss-ink);box-shadow:none;font:inherit;letter-spacing:0;text-align:left;text-transform:none;cursor:zoom-in;transition:transform .15s,border-color .15s;
+}
+#subsystem-screen .ss-thumb:hover { transform:translateY(-2px);border-color:var(--ss-blue-2);background:#fff;color:var(--ss-ink); }
+#subsystem-screen .ss-thumb img { display:block;width:100%;aspect-ratio:4/3;border-bottom:1px solid var(--wp-row-line);background:#fff;object-fit:contain; }
+#subsystem-screen .ss-thumb span { display:block;padding:10px 14px;overflow:hidden;font-size:12.5px;font-weight:700;line-height:1.35;text-overflow:ellipsis;white-space:nowrap; }
+
+/* ---------- GuideTabs ---------- */
+#subsystem-screen .ss-guide-card { margin-top:18px; }
+#subsystem-screen .ss-tabs {
+  position:sticky;top:var(--ss-top-h);z-index:3;display:flex;gap:6px;padding:10px 12px 0;overflow-x:auto;
+  border-bottom:1px solid var(--ss-line);border-radius:22px 22px 0 0;background:#fff;scrollbar-width:none;
+}
+#subsystem-screen .ss-tab {
+  display:flex;align-items:center;flex:none;gap:9px;min-height:0;height:auto;margin:0;padding:13px 18px;border:0;border-bottom:3px solid transparent;border-radius:0;
+  background:none;color:var(--ss-muted);box-shadow:none;font:700 14px/1.2 var(--wp-font);letter-spacing:0;text-transform:none;white-space:nowrap;cursor:pointer;transition:color .15s,border-color .15s;
+}
+#subsystem-screen .ss-tab i { padding:2px 9px;border-radius:9px;background:var(--ss-tint);color:var(--ss-blue);font-size:11px;font-style:normal; }
+#subsystem-screen .ss-tab:hover { background:none;color:var(--ss-blue); }
+#subsystem-screen .ss-tab.is-active { border-bottom-color:var(--ss-blue-2);color:var(--ss-blue); }
+#subsystem-screen .ss-tab.is-active i { background:var(--ss-blue);color:#fff; }
+#subsystem-screen .ss-tab.is-empty { opacity:.5; }
+#subsystem-screen .ss-panel { padding:24px;outline:0; }
+#subsystem-screen .ss-panel:focus-visible { outline:2px solid var(--ss-blue-2);outline-offset:-4px;border-radius:0 0 22px 22px; }
+#subsystem-screen .ss-panel-hint { margin:0 0 16px;color:var(--ss-muted);font-size:13px;font-weight:600; }
+#subsystem-screen .ss-lead { display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px; }
+#subsystem-screen .ss-lead span { padding:7px 13px;border-radius:999px;background:#f1f6fd;color:#35557f;font-size:12.5px;font-weight:700; }
+#subsystem-screen .ss-lead b { color:var(--ss-ink); }
+
+/* Key details */
+#subsystem-screen .ss-key-grid { display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:16px;align-items:start; }
+#subsystem-screen .ss-key-card { min-width:0;padding:18px 20px;border:1px solid var(--ss-line);border-radius:18px;background:#fcfdff; }
+#subsystem-screen .ss-key-card h3 { margin:0 0 12px;color:var(--ss-blue);font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase; }
+#subsystem-screen .ss-key-row { display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-top:1px solid var(--ss-row-line);font-size:13.5px; }
+#subsystem-screen .ss-key-row:first-of-type { border-top:0; }
+#subsystem-screen .ss-key-row span { min-width:0;color:var(--ss-muted); }
+#subsystem-screen .ss-key-row b { max-width:62%;color:var(--ss-ink);font-weight:700;text-align:right;overflow-wrap:anywhere; }
+
+/* Start equipment */
+#subsystem-screen .ss-warnings { margin:0 0 18px;padding:14px 18px;border:1px solid #f3cf9a;border-radius:16px;background:#fff8ec;color:#8a5a12;font-size:13.5px;line-height:1.55; }
+#subsystem-screen .ss-warnings ul { margin:6px 0 0;padding-left:20px; }
+#subsystem-screen .ss-timeline { display:grid;gap:12px;margin:0;padding:0;list-style:none; }
+#subsystem-screen .ss-step { position:relative;display:grid;grid-template-columns:42px 1fr;gap:16px; }
+#subsystem-screen .ss-step::before { content:"";position:absolute;left:20px;top:44px;bottom:-14px;width:2px;background:var(--ss-step-line); }
+#subsystem-screen .ss-step:last-child::before { display:none; }
+#subsystem-screen .ss-step-no { display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--ss-blue-2),var(--wp-blue-deep));box-shadow:0 10px 18px -10px rgba(11,91,211,.8);color:#fff;font-size:15px;font-weight:800; }
+#subsystem-screen .ss-step-body { min-width:0;padding:15px 18px;border:1px solid var(--ss-line);border-radius:18px;background:var(--ss-panel-bg); }
+#subsystem-screen .ss-step-body > b { display:block;color:var(--ss-ink);font-size:15.5px;line-height:1.5; }
+#subsystem-screen .ss-step-ok { display:flex;align-items:flex-start;gap:8px;margin-top:8px;color:var(--ss-green-text);font-size:13.5px;font-weight:700; }
+#subsystem-screen .ss-step-ok svg { flex:none;width:17px;height:17px;margin-top:2px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round; }
+#subsystem-screen .ss-step-note { margin-top:6px;color:var(--ss-muted);font-size:12.5px;line-height:1.55; }
+
+/* Regular maintenance */
+#subsystem-screen .ss-intervals { display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px; }
+#subsystem-screen .ss-interval {
+  min-height:0;height:auto;margin:0;padding:10px 18px;border:1.5px solid var(--ss-line);border-radius:999px;background:#fff;color:var(--ss-ink);box-shadow:none;
+  font:700 13px/1.2 var(--wp-font);letter-spacing:0;text-transform:none;cursor:pointer;transition:border-color .15s,background .15s,color .15s;
+}
+#subsystem-screen .ss-interval i { margin-left:6px;font-style:normal;opacity:.7; }
+#subsystem-screen .ss-interval:hover { border-color:#a9c8f3;background:#fff;color:var(--ss-ink); }
+#subsystem-screen .ss-interval.is-active { border-color:var(--ss-blue);background:var(--ss-blue);color:#fff; }
+#subsystem-screen :is(.ss-task,.ss-check) { margin-bottom:14px;padding:18px 20px;border:1px solid var(--ss-line);border-radius:18px;background:var(--ss-panel-bg); }
+#subsystem-screen :is(.ss-task,.ss-check):last-child { margin-bottom:0; }
+#subsystem-screen .ss-task-head { display:flex;align-items:flex-start;justify-content:space-between;gap:12px; }
+#subsystem-screen :is(.ss-task,.ss-check) h3 { margin:0;color:var(--ss-ink);font-size:16px;font-weight:800;line-height:1.4; }
+#subsystem-screen .ss-duration { flex:none;padding:5px 12px;border-radius:999px;background:#e8f1ff;color:var(--ss-blue);font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase; }
+#subsystem-screen .ss-task p { margin:8px 0 0;color:var(--ss-body-text);font-size:14px;line-height:1.65; }
+#subsystem-screen .ss-tools { display:flex;flex-wrap:wrap;gap:8px;margin-top:12px; }
+#subsystem-screen .ss-tools span { padding:5px 12px;border:1px solid #c9dcf5;border-radius:999px;background:#fff;color:var(--ss-blue);font-size:12px;font-weight:700; }
+#subsystem-screen .ss-task .ss-ask { height:40px;min-height:40px;margin-top:14px; }
+
+/* Checks & tests */
+#subsystem-screen .ss-check > p { margin:5px 0 0;color:var(--ss-muted);font-size:13.5px; }
+#subsystem-screen .ss-check ol { display:grid;gap:7px;margin:14px 0 0;padding-left:22px;color:var(--ss-ink);font-size:14px;line-height:1.6; }
+#subsystem-screen .ss-acceptance { margin-top:16px;padding:12px 16px;border-radius:14px;background:var(--ss-green-soft);color:var(--ss-green-text);font-size:13.5px;font-weight:600;line-height:1.55; }
+#subsystem-screen .ss-acceptance b { font-weight:800; }
+
+/* ---------- Responsive ---------- */
+@media (max-width:1100px) {
+  #subsystem-screen .ss-hero { grid-template-columns:1fr; }
+  #subsystem-screen .ss-model-card { min-height:420px; }
+}
+@media (max-width:860px) {
+  #subsystem-screen #subsystem-tour { padding-top:18px; }
+  #subsystem-screen .wp-top-actions { width:100%; }
+  #subsystem-screen .ss-search { flex:1;width:auto;min-width:0; }
+  #subsystem-screen .ss-switch { flex:1;min-width:0;max-width:none; }
+  #subsystem-screen .ss-panel { padding:16px; }
+  #subsystem-screen .ss-identity { padding:20px; }
+  #subsystem-screen .ss-step { grid-template-columns:34px 1fr;gap:12px; }
+  #subsystem-screen .ss-step-no { width:34px;height:34px;font-size:13px; }
+  #subsystem-screen .ss-step::before { left:16px;top:36px; }
+}
+@media (max-width:560px) {
+  #subsystem-screen .ss-thumb { width:210px; }
+  #subsystem-screen .ss-key-row { flex-direction:column;gap:3px; }
+  #subsystem-screen .ss-key-row b { max-width:none;text-align:left; }
+  #subsystem-screen .ss-gallery-bar,#subsystem-screen .ss-thumbs { padding-left:16px;padding-right:16px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  #subsystem-screen .ss-card,#subsystem-screen .ss-thumb { transition:none; }
+}

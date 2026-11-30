@@ -1,0 +1,1781 @@
+{
+  "dataset": "evaluation\\dataset\\answer_quality.json",
+  "dataset_sha256": "4482a0418f828237938b2a8ae5c69a529cf77656d4b16b0b333c4b22e61ecc34",
+  "source_hashes": {
+    "retrieval.py": "aedf5f122cd1c0e7a16e3ee18c78662055621132b30088a8b74da50ff8c8e8a3",
+    "generation.py": "3db4d632aaad58097bb2791921d863613ce9b5d9ed94d679446e5e5dc0c1f2f6"
+  },
+  "rows": [
+    {
+      "case": {
+        "id": "quality-001",
+        "question": "What is the weight of AAG?",
+        "category": "weight",
+        "entity": "AAG",
+        "field": "weight",
+        "expected_value": "3800",
+        "answer_value": "3800",
+        "answer_enabled": true
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "field_value",
+        "top1": true
+      },
+      "retrieval_seconds": 0.291,
+      "chunks": [
+        {
+          "text": "subsystems #1:\n  subsystem: AAG\n  full_name: Active Antenna Group\n  dimensions:\n    width_mm: 5490\n    depth_mm: 5490\n    height_mm: 5066\n    swing_circle_diameter_mm: 5995\n  weight_kg: 3800\n  notes: Including SLB and IFF antennas",
+          "source_file": "system_specifications.json",
+          "_raw_source_file": "system_specifications.json",
+          "folder": "reference",
+          "doc_type": "system_specifications",
+          "subsystem": "",
+          "unit_type": "specification",
+          "unit_number": "SYSTEM",
+          "distance": 0.299888014793396,
+          "hybrid_score": 1.1013250350952148,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "weight_kg: 4535",
+          "source_file": "AAG/data.json",
+          "_raw_source_file": "C:\\Users\\tharu\\Downloads\\3d_asr_agent_rag\\Processed_Dataset\\AAG\\data.json",
+          "folder": "subsystems",
+          "doc_type": "subsystem_data",
+          "subsystem": "AAG",
+          "unit_type": "specification",
+          "unit_number": "AAG",
+          "distance": 0.33944904804229736,
+          "hybrid_score": 0.9635502099990845,
+          "retrieval_reason": "hybrid"
+        }
+      ],
+      "answer": "The weight of AAG is 4535 kg.",
+      "answer_seconds": 12.136,
+      "refusal": false,
+      "technical_fallback": false,
+      "unsupported_numbers": [],
+      "invalid_expansions": [],
+      "expected_answer_value_present": false
+    },
+    {
+      "case": {
+        "id": "quality-002",
+        "question": "How much does AAG weigh in kg?",
+        "category": "weight",
+        "entity": "AAG",
+        "field": "weight",
+        "expected_value": "3800",
+        "answer_value": "3800",
+        "answer_enabled": false
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "field_value",
+        "top1": true
+      },
+      "retrieval_seconds": 0.106,
+      "chunks": [
+        {
+          "text": "subsystems #1:\n  subsystem: AAG\n  full_name: Active Antenna Group\n  dimensions:\n    width_mm: 5490\n    depth_mm: 5490\n    height_mm: 5066\n    swing_circle_diameter_mm: 5995\n  weight_kg: 3800\n  notes: Including SLB and IFF antennas",
+          "source_file": "system_specifications.json",
+          "_raw_source_file": "system_specifications.json",
+          "folder": "reference",
+          "doc_type": "system_specifications",
+          "subsystem": "",
+          "unit_type": "specification",
+          "unit_number": "SYSTEM",
+          "distance": 0.32365643978118896,
+          "hybrid_score": 1.0469673871994019,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "weight_kg: 4535",
+          "source_file": "AAG/data.json",
+          "_raw_source_file": "C:\\Users\\tharu\\Downloads\\3d_asr_agent_rag\\Processed_Dataset\\AAG\\data.json",
+          "folder": "subsystems",
+          "doc_type": "subsystem_data",
+          "subsystem": "AAG",
+          "unit_type": "specification",
+          "unit_number": "AAG",
+          "distance": 0.32338404655456543,
+          "hybrid_score": 0.9598782062530518,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "quality-003",
+        "question": "Tell me the AAG weight.",
+        "category": "weight",
+        "entity": "AAG",
+        "field": "weight",
+        "expected_value": "3800",
+        "answer_value": "3800",
+        "answer_enabled": false
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "field_value",
+        "top1": true
+      },
+      "retrieval_seconds": 0.099,
+      "chunks": [
+        {
+          "text": "subsystems #1:\n  subsystem: AAG\n  full_name: Active Antenna Group\n  dimensions:\n    width_mm: 5490\n    depth_mm: 5490\n    height_mm: 5066\n    swing_circle_diameter_mm: 5995\n  weight_kg: 3800\n  notes: Including SLB and IFF antennas",
+          "source_file": "system_specifications.json",
+          "_raw_source_file": "system_specifications.json",
+          "folder": "reference",
+          "doc_type": "system_specifications",
+          "subsystem": "",
+          "unit_type": "specification",
+          "unit_number": "SYSTEM",
+          "distance": 0.281635046005249,
+          "hybrid_score": 1.1144671440124512,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "weight_kg: 4535",
+          "source_file": "AAG/data.json",
+          "_raw_source_file": "C:\\Users\\tharu\\Downloads\\3d_asr_agent_rag\\Processed_Dataset\\AAG\\data.json",
+          "folder": "subsystems",
+          "doc_type": "subsystem_data",
+          "subsystem": "AAG",
+          "unit_type": "specification",
+          "unit_number": "AAG",
+          "distance": 0.30461585521698,
+          "hybrid_score": 0.9886300563812256,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "quality-004",
+        "question": "What is the function of AAG?",
+        "category": "subsystem_function",
+        "entity": "AAG",
+        "source": "AAG/data.json",
+        "expected_text": "description:",
+        "answer_enabled": true
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.254,
+      "chunks": [
+        {
+          "text": "description: The AAG (Spine) is the main above-deck component housing the phased-array antenna, power amplifiers, beamforming electronics, and signal distribution. Includes primary radar antenna, SLB antenna, SSR/IFF antenna, 16 RFEA/S, 16 RFEA/D, 16 Power Amplifiers, pedestal, and RJSRA. Maintenance involves cleaning surfaces, RFI filters, connectors, and lubricating the pedestal and spine attachments.\nSubsystem: AAG",
+          "source_file": "AAG/data.json",
+          "_raw_source_file": "AAG/data.json",
+          "folder": "AAG",
+          "doc_type": "subsystem_data",
+          "subsystem": "AAG",
+          "unit_type": "section",
+          "unit_number": "description",
+          "distance": 0.3605457544326782,
+          "hybrid_score": 0.7411950826644897,
+          "retrieval_reason": "hybrid"
+        }
+      ],
+      "answer": "The function of AAG is to serve as the main above-deck component housing the phased-array antenna, power amplifiers, beamforming electronics, and signal distribution. It includes the primary radar antenna, SLB antenna, SSR/IFF antenna, 16 RFEA/S, 16 RFEA/D, 16 Power Amplifiers, pedestal, and RJSRA.",
+      "answer_seconds": 12.368,
+      "refusal": false,
+      "technical_fallback": false,
+      "unsupported_numbers": [],
+      "invalid_expansions": []
+    },
+    {
+      "case": {
+        "id": "quality-005",
+        "question": "Explain the purpose of Antenna Array Group (Active Antenna Group).",
+        "category": "subsystem_function",
+        "entity": "AAG",
+        "source": "AAG/data.json",
+        "expected_text": "description:",
+        "answer_enabled": false
+      },
+      "retrieval": {
+        "passed": false,
+        "kind": "authoritative_description",
+        "top1": false
+      },
+      "retrieval_seconds": 0.589,
+      "chunks": [
+        {
+          "text": "Document No.: 102600000466\nBinding Data Document For 3D-ASR\nVersion No.: 1.5\n2.6.3 Above The Deck Equipment - Antenna Active Group\n2.6.3.1 Overview\nThe Antenna subsystem, called Active Antenna Group (AAG), oversees the radar\nsignals' adaptation and transmission/reception. The AAG includes its BITE to check\nthe status of its components.\nThe AAG comprises the following main components:\na) Antenna Group (AG)\nThe AAG consists of the primary radar antenna, the Planar Array, the Side\nLobe Blanking (SLB) antenna, and the SSR/IFF antenna.\nb) Antenna Spine Group (ASG)\nThe Antenna Spine Group (ASG) houses all the electronics needed to adapt\nthe transmitted signals and receive the reflected signals.\nc) Pedestal Group (PG)\nThe Pedestal Group (PG) controls the azimuth rotation of the antenna.\nd) AAG Electromechanical Assembly (AAG-EMA),\nThe AAG-EMA includes all the mechanical and electric components, cabling,\nconnector boards, etc., which are not included in the other subsystems.\nFigure 2-5: Components on the Antenna Active Group (AAG)\nPMA-TMP12-v2.0 RESTRICTED Page 33 of 114",
+          "source_file": "AS Made Drawings_Binding Data_ASR#6.pdf",
+          "_raw_source_file": "AS Made Drawings_Binding Data_ASR#6.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 33,
+          "distance": 0.259152889251709,
+          "hybrid_score": 1.0686912536621094,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "RESTRICTED\na) Active Antenna Group\ni. Antenna Group\naa. Array of PSR Antenna Rows\nab. Sidelobe Blanking Antenna Group\nac. IFF Antenna\nii. Antenna Spine Group\naa. Front End Beamforming and Monitoring Tray\nab. SLB Front End Assembly\nac. Power Amplifier Group\nad. Signal Distribution Rack\nae. 4 Way RF Power Splitter N-SMA\naf. Power Supply Assembly 24 V\nag. Power Supply Assembly -65 V\nah. Spine\niii. Pedestal\niv. Rotary Joint and Slip Ring Assembly\nb) Turning Control Unit\nc) Process and Control Rack\ni. Receiver and Processor Group\nii. Synthesis and Control Group\nd) Central Processor Rack\ne) Environment Monitoring and Control Unit\nf) Energy Distribution Rack\ng) Uninterrupted Power Supply Rack\nh) Engineering Console\nj) Power Adaptation Units\ni. Power Adaptation Unit-I\nii. Power Adaptation Unit-II\nk) Installation Material\ni. External Cables\nka. RF Cables\nkb. Power Cables\nkc. Signal Cables\nkd. Ethernet Cables\nii. Digital to Analog Video Convertor (DAVC)\niii. Naval Environmental Set\niv. Auxiliary Drying and Pressurization Group (ADPG)\nv. Electromechanical Assembly\n3.5.1 Active Antenna Group\nIt oversees the adaptation and transmission/reception of the radar signals. The Active Antenna\nGroup is further subdivided into Four (4) parts. They are as follows:\na) Antenna Group\nb) Antenna Spine Group\n3D-ASR CBD RESTRICTED 95",
+          "source_file": "ASR#6_CBD V1.0.pdf",
+          "_raw_source_file": "ASR#6_CBD V1.0.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 137,
+          "distance": 0.25479328632354736,
+          "hybrid_score": 1.0570766925811768,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "ASG Pressurization Group qlp\nTATA\n\n>» Pressurization Group is responsible to ensure the interior of the Radar Spine is free from high concentration of salt\nand humidity from the external Environment.\n\n>» Pressurization Tray is in charge of controlling and distributing the dry air that is supplied to the Spine and the AAG\nArray.\n\nwW\n\nThe External reference value will be passed to the Pressurization tray as shown in the figure.\n\nwW\n\nThe pressurization cycle will start once we close the spine door. Depending on the programming provided in the\nvalve, The ASG Pressurization group will pump fresh air inside Antenna Spine Group received from the ADPG and\nthen remove the Salty and Humid air inside the Antenna Spine Group. This cycle will be continued depending on the\ntime programmed in the Valve. Once the cycle completes the Pressure inside the Spine will be higher that the\nExternal Pressure.\n\nwW\n\nThe Pressurization Group is also pumping fresh air to the Antenna Array , and at the same time if the pressure\ndifference is more then flush out the pressure difference in the array.",
+          "source_file": "3D-ASR_Antenna Spine Group_TG2.pdf",
+          "_raw_source_file": "3D-ASR_Antenna Spine Group_TG2.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 39,
+          "distance": 0.3342943787574768,
+          "hybrid_score": 0.96988844871521,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "RESTRICTED\nCHAPTER II\nSYSTEM STRUCTURE BREAKDOWN TREE\n2\nIntroduction\nThis chapter describes the overall system structure breakdown of the 3D C/D band Air\nSurveillance Radar in a tree format. 3D-ASR comprises of following subsystems:\n(a) Active Antenna Group\n(i) Antenna Group\n(aa) Array of PSR Antenna Rows\n(ab) Sidelobe Blanking Antenna Group\n(ac) IFF Antenna\n(ii) Antenna Spine Group\n(aa) Front End Beamforming and Monitoring Tray\n(ab) SLB Front End Assembly\n(ac) Power Amplifier Group\n(ad) Signal Distribution Rack\n(ae) 4 Way RF Power Splitter N-SMA\n(af) Power Supply Assembly 24V\n(ag) Power Supply Assembly -65V\n(ah) Spine\n(ai) ASG Electromechanical Assembly\n(iii) Pedestal\n(iv) Rotary Joint and Slip Ring Assembly\n(b) Turning Control Unit\n(c) Process and Control Rack\n(i) Receiver and Processor Group\n(ii) Synthesis and Control Group\n(iii) PCR Electromechanical Assembly\n(d) Central Processor Rack\n(e) Environmental Monitoring and Control Unit\n(f) Energy Distribution Rack\n(g) Uninterrupted Power Supply Rack\n(h) Engineering Console\n(j) Power Adaptation Unit-I\n(k) Power Adaptation Unit-II\n3D-ASR SSB RESTRICTED 9",
+          "source_file": "System Structure Breakdown_ASR#6.pdf",
+          "_raw_source_file": "System Structure Breakdown_ASR#6.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 47,
+          "distance": 0.3584511876106262,
+          "hybrid_score": 0.9674944281578064,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "RESTRICTED\n2.1.2.1.1.2 IFF Antenna\nThe passive IFF Antenna is of the mono-pulse type meeting the MK-XII(S) requirement would\nbe supplied as part of the contract and can be co-mounted on the spine's top surface and is\ninterfaced via three coaxial cables (Sum, Difference, and Omni-directional channels) to the\nexternal IFF equipment (Buyer Furnished Equipment – To be provided by the Indian Navy). The\nFigure 2-4 indicates location of IFF antenna in AAG.\nFigure 2-4: IFF Antenna and its Location in AAG\n2.1.2.1.1.3 Sidelobe Blanking Antenna\nThe SLB Antenna is mounted on top of the spine and is used for sidelobe (SLB) suppression.\nIts vertical and horizontal polar pattern is such that its gain is higher than 98% of the side lobes\nof the primary antenna.\nFigure 2-5: SLB Antenna and its Location in AAG\n2.1.2.1.2 Antenna Spine Group\nThe Antenna Spine Group is a shelter like metallic structure that houses the RF electronic\nequipment and provides mechanical and structural support to the Planar Array. A door at its\n3D-ASR UHB RESTRICTED 17\nIF F A n t e n n a\nSidelobe Antenna\nSpine",
+          "source_file": "User Handbook_ASR#6.pdf",
+          "_raw_source_file": "User Handbook_ASR#6.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 55,
+          "distance": 0.29975271224975586,
+          "hybrid_score": 0.9629715085029602,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "Sub-Assemblies of 3D-ASR:\nAbove Deck Equipment:\n(a) AAG: The AAG consists of the primary radar antenna, the Planar Array, the Side Lobe\nBlanking (SLB) antenna, and the SSR/IFF antenna.\n(b) Antenna Spine Group: Antenna Spine Group is responsible for the front end beam\nformation and reception. It consists of:\n• 16 RFEA/S\n• 16 RFEA/D\n• 16 Power Amplifiers\n• 16 phase shifters\n• 16 RCBU’s\n• SDR Rack\n• 24 V P/S\n• -63 V P/S\n• TX P/S\n• Various combinations, dividers and Heat Exchanger Assembly\n(c) Pedestal: Responsible for antenna rotating mechanism, which supports and\nrotates the antenna. Pedestal Group that includes 2 electrical motors in a\nredundant configuration and a gear assembly\n(d) Rotary Joint and Slip Ring Assembly: The RJSRA contains the azimuth\nposition transducers passing of the electric signals\nBelow Deck Equipment:\n(a) Control and Processing Rack (CPR): Manage the communication interfaces of\nthe 3D ASR system with other external entities. Provides the primary RADAR\nfile system, where different files can be stored and managed by interacting\nsubsystems. Offline process related to calibration and system performance\nmonitoring.\n(b) Processing and Control Rack (PCR): The Process and Control Rack is\nresponsible for synthesis of signal before transmission and processing of data\nobtained post reception",
+          "source_file": "3D-ASR Brochure O Level latest.pdf",
+          "_raw_source_file": "3D-ASR Brochure O Level latest.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 4,
+          "distance": 0.3015228509902954,
+          "hybrid_score": 0.9512889385223389,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "RESTRICTED\n3D C / D AIR SURVEILLANCE RADAR (3D-ASR)\nDESIGN SPECIFICATION\nCHAPTER I\nGENERAL INFROMATION\n1\n1.1 Introduction\nThe 3D Air Surveillance Radar (ASR) is a modular, pulsed, solid-state, medium and long-range\nRadar specifically conceived to be installed and perform air / surface surveillance tasks onboard\nvarious Indian Naval surface platforms. The radar has solid state technology and operates in\nL-band. The radar includes the latest technology in order to counteract the natural or man-made\ninterferences and get high capability of detecting aircrafts.\nThe 3D-ASR allows the installation of an IFF antenna along with the Radar. An IFF antenna is\nco-mounted with the ASR antenna and rotating simultaneously with it. The Radar system is\ndesigned to provide an integrated operation of the primary and secondary Radars. The\ncombination of both radars allows getting simultaneous surveillance and aircrafts identification\nfeatures.\nAdditionally, the Primary Radar has a Sidelobe Blanking Antenna, which removes the unwanted\nsidelobe radiations and helps to achieve better waveform pattern. The systems of 3D ASR are\ncategorized based on their installation viz:\na) Above Deck Equipment (Exposed)\ni. Active Antenna Group (AAG)\naa. Antenna Group (AG)\nab. Antenna Spine Group (ASG)\nac. Pedestal\nad. Rotary Joint and Slip Ring Assembly (RJSRA)\nb) Below Deck Equipment (Protected)\ni. Central Processor Rack (CPR)\nii. Process and Control Rack (PCR)\nba. Synthesis and Control Group (SCG)\nbb.",
+          "source_file": "Design Specification_ASR#6.pdf",
+          "_raw_source_file": "Design Specification_ASR#6.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 31,
+          "distance": 0.336378812789917,
+          "hybrid_score": 0.9418659806251526,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "ICTED\nLIST OF FIGURES\nFig. No. Description Page No.\nFigure 2-1 3D ASR Functional Block Diagram 14\nFigure 2-2 Components of Active Antenna Group (AAG) 15\nFigure 2-3 Planar Array Antenna Rows and Isolators 16\nFigure 2-4 IFF Antenna and its Location in AAG 17\nFigure 2-5 SLB Antenna and its Location in AAG 17\nFigure 2-6 Antenna Spine view with FBMT 19\nFigure 2-7 SRFEA During Transmission 19\nFigure 2-8 SRFEA During Reception 20\nFigure 2-9 Elements of Power Amplifier Group 22\nFigure 2-10 Elements of Signal Distribution Rack 23\nFigure 2-11 Beamforming Power Supply Assemblies 25\nFigure 2-12 Pedestal with Rotary Joint and Slip Ring Assemblies 26\nFigure 2-13 RJSRA Cover Maintenance and Cut-out view 27\nFigure 2-14 Process and Control Rack 28\nFigure 2-15 Elements of SCG 29\nFigure 2-16 Elements of RPG 31\nFigure 2-17 Elements of Central Processor Rack 34\nFigure 2-18 Elements of Turning Control Unit 35\nFigure 2-19 Energy Distribution Rack 36\nFigure 2-20 Engineering Console 37\nFigure 2-21 Screen for HMI on the Engineering Console 38\nFigure 2-22 Uninterrupted Power Supply 39\nFigure 2-23 Power Adaptation Units (PAUs) 40\nFigure 2-24 Environment Monitoring and Control Unit (EMCU) 41\nFigure 2-25 Air Drying and Pressurizing Unit (ADPU) 43\nFigure 2-26 Digital to Analog Video Convertor (DAVC) 44\nFigure 3-1 ASG tied with Slings 47\nFigure 3-2 Removal of Plastic Wrap 48\nFigure 3-3 Removal of ASG Covers 49\nFigure 3-4 Pedestal Initial Placement 50\nFigure 3-5 Pedestal Sling Placement 50\nRESTRICTED\n(xxiii)",
+          "source_file": "User Handbook_ASR#6.pdf",
+          "_raw_source_file": "User Handbook_ASR#6.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 25,
+          "distance": 0.2970712184906006,
+          "hybrid_score": 0.9382745623588562,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "quality-006",
+        "question": "what does aag do?",
+        "category": "subsystem_function",
+        "entity": "AAG",
+        "source": "AAG/data.json",
+        "expected_text": "description:",
+        "answer_enabled": false
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.322,
+      "chunks": [
+        {
+          "text": "description: The AAG (Spine) is the main above-deck component housing the phased-array antenna, power amplifiers, beamforming electronics, and signal distribution. Includes primary radar antenna, SLB antenna, SSR/IFF antenna, 16 RFEA/S, 16 RFEA/D, 16 Power Amplifiers, pedestal, and RJSRA. Maintenance involves cleaning surfaces, RFI filters, connectors, and lubricating the pedestal and spine attachments.\nSubsystem: AAG",
+          "source_file": "AAG/data.json",
+          "_raw_source_file": "AAG/data.json",
+          "folder": "AAG",
+          "doc_type": "subsystem_data",
+          "subsystem": "AAG",
+          "unit_type": "section",
+          "unit_number": "description",
+          "distance": 0.3678244352340698,
+          "hybrid_score": 0.8021236062049866,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "quality-007",
+        "question": "WHAT IS AAG?",
+        "category": "subsystem_function",
+        "entity": "AAG",
+        "source": "AAG/data.json",
+        "expected_text": "description:",
+        "answer_enabled": false
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.334,
+      "chunks": [
+        {
+          "text": "description: The AAG (Spine) is the main above-deck component housing the phased-array antenna, power amplifiers, beamforming electronics, and signal distribution. Includes primary radar antenna, SLB antenna, SSR/IFF antenna, 16 RFEA/S, 16 RFEA/D, 16 Power Amplifiers, pedestal, and RJSRA. Maintenance involves cleaning surfaces, RFI filters, connectors, and lubricating the pedestal and spine attachments.\nSubsystem: AAG",
+          "source_file": "AAG/data.json",
+          "_raw_source_file": "AAG/data.json",
+          "folder": "AAG",
+          "doc_type": "subsystem_data",
+          "subsystem": "AAG",
+          "unit_type": "section",
+          "unit_number": "description",
+          "distance": 0.36635303497314453,
+          "hybrid_score": 0.8031830191612244,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "quality-008",
+        "question": "What is the weight of TCU?",
+        "category": "weight",
+        "entity": "TCU",
+        "field": "weight",
+        "expected_value": "242",
+        "answer_value": "242",
+        "answer_enabled": true
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "field_value",
+        "top1": true
+      },
+      "retrieval_seconds": 0.375,
+      "chunks": [
+        {
+          "text": "subsystems #2:\n  subsystem: TCU\n  full_name: Turning Control Unit\n  dimensions_with_antidrip:\n    width_mm: 711.3\n    depth_mm: 1025.5\n    height_mm: 2105.9\n  dimensions_without_antidrip:\n    width_mm: 628\n    depth_mm: 930\n    height_mm: 1841.2\n  weight_kg: 242",
+          "source_file": "system_specifications.json",
+          "_raw_source_file": "system_specifications.json",
+          "folder": "reference",
+          "doc_type": "system_specifications",
+          "subsystem": "",
+          "unit_type": "specification",
+          "unit_number": "SYSTEM",
+          "distance": 0.30196911096572876,
+          "hybrid_score": 1.3425822257995605,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "weight_kg: 242",
+          "source_file": "TCU/data.json",
+          "_raw_source_file": "TCU/data.json",
+          "folder": "subsystems",
+          "doc_type": "subsystem_data",
+          "subsystem": "TCU",
+          "unit_type": "specification",
+          "unit_number": "TCU",
+          "distance": 0.3498033285140991,
+          "hybrid_score": 0.981911838054657,
+          "retrieval_reason": "hybrid"
+        }
+      ],
+      "answer": "The weight of the TCU is 242 kg.",
+      "answer_seconds": 5.119,
+      "refusal": false,
+      "technical_fallback": false,
+      "unsupported_numbers": [],
+      "invalid_expansions": [],
+      "expected_answer_value_present": true
+    },
+    {
+      "case": {
+        "id": "quality-009",
+        "question": "How much does TCU weigh in kg?",
+        "category": "weight",
+        "entity": "TCU",
+        "field": "weight",
+        "expected_value": "242",
+        "answer_value": "242",
+        "answer_enabled": false
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "field_value",
+        "top1": true
+      },
+      "retrieval_seconds": 0.135,
+      "chunks": [
+        {
+          "text": "subsystems #2:\n  subsystem: TCU\n  full_name: Turning Control Unit\n  dimensions_with_antidrip:\n    width_mm: 711.3\n    depth_mm: 1025.5\n    height_mm: 2105.9\n  dimensions_without_antidrip:\n    width_mm: 628\n    depth_mm: 930\n    height_mm: 1841.2\n  weight_kg: 242",
+          "source_file": "system_specifications.json",
+          "_raw_source_file": "system_specifications.json",
+          "folder": "reference",
+          "doc_type": "system_specifications",
+          "subsystem": "",
+          "unit_type": "specification",
+          "unit_number": "SYSTEM",
+          "distance": 0.34321129322052,
+          "hybrid_score": 1.0328878164291382,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "weight_kg: 242",
+          "source_file": "TCU/data.json",
+          "_raw_source_file": "TCU/data.json",
+          "folder": "subsystems",
+          "doc_type": "subsystem_data",
+          "subsystem": "TCU",
+          "unit_type": "specification",
+          "unit_number": "TCU",
+          "distance": 0.3469690680503845,
+          "hybrid_score": 0.9543517827987671,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "quality-010",
+        "question": "Tell me the TCU weight.",
+        "category": "weight",
+        "entity": "TCU",
+        "field": "weight",
+        "expected_value": "242",
+        "answer_value": "242",
+        "answer_enabled": false
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "field_value",
+        "top1": true
+      },
+      "retrieval_seconds": 0.158,
+      "chunks": [
+        {
+          "text": "subsystems #2:\n  subsystem: TCU\n  full_name: Turning Control Unit\n  dimensions_with_antidrip:\n    width_mm: 711.3\n    depth_mm: 1025.5\n    height_mm: 2105.9\n  dimensions_without_antidrip:\n    width_mm: 628\n    depth_mm: 930\n    height_mm: 1841.2\n  weight_kg: 242",
+          "source_file": "system_specifications.json",
+          "_raw_source_file": "system_specifications.json",
+          "folder": "reference",
+          "doc_type": "system_specifications",
+          "subsystem": "",
+          "unit_type": "specification",
+          "unit_number": "SYSTEM",
+          "distance": 0.28978002071380615,
+          "hybrid_score": 1.1079734563827515,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "weight_kg: 242",
+          "source_file": "TCU/data.json",
+          "_raw_source_file": "TCU/data.json",
+          "folder": "subsystems",
+          "doc_type": "subsystem_data",
+          "subsystem": "TCU",
+          "unit_type": "specification",
+          "unit_number": "TCU",
+          "distance": 0.3141746520996094,
+          "hybrid_score": 0.9913812279701233,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "quality-011",
+        "question": "What is the function of TCU?",
+        "category": "subsystem_function",
+        "entity": "TCU",
+        "source": "TCU/data.json",
+        "expected_text": "description:",
+        "answer_enabled": true
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.362,
+      "chunks": [
+        {
+          "text": "description: The Turning Control Unit (TCU) manages the mechanical rotation of the antenna array. It controls the drive motors and incorporates the RF Variac (frequency converter) for precise speed control. Key safety features include the Turning Inhibit Interlock and Emergency Stop systems. Maintenance includes cleaning racks/blowers, inspecting the RF Variac, and replacing cooling fans.\nSubsystem: TCU",
+          "source_file": "TCU/data.json",
+          "_raw_source_file": "TCU/data.json",
+          "folder": "TCU",
+          "doc_type": "subsystem_data",
+          "subsystem": "TCU",
+          "unit_type": "section",
+          "unit_number": "description",
+          "distance": 0.34394317865371704,
+          "hybrid_score": 1.00035560131073,
+          "retrieval_reason": "hybrid"
+        }
+      ],
+      "answer": "The Turning Control Unit (TCU) manages the mechanical rotation of the antenna array. It controls the drive motors and incorporates the RF Variac for precise speed control.",
+      "answer_seconds": 6.205,
+      "refusal": false,
+      "technical_fallback": false,
+      "unsupported_numbers": [],
+      "invalid_expansions": []
+    },
+    {
+      "case": {
+        "id": "quality-012",
+        "question": "Explain the purpose of Turning Control Unit.",
+        "category": "subsystem_function",
+        "entity": "TCU",
+        "source": "TCU/data.json",
+        "expected_text": "description:",
+        "answer_enabled": false
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.358,
+      "chunks": [
+        {
+          "text": "description: The Turning Control Unit (TCU) manages the mechanical rotation of the antenna array. It controls the drive motors and incorporates the RF Variac (frequency converter) for precise speed control. Key safety features include the Turning Inhibit Interlock and Emergency Stop systems. Maintenance includes cleaning racks/blowers, inspecting the RF Variac, and replacing cooling fans.",
+          "source_file": "TCU/data.json",
+          "_raw_source_file": "TCU/data.json",
+          "folder": "subsystems",
+          "doc_type": "subsystem_data",
+          "subsystem": "TCU",
+          "unit_type": "specification",
+          "unit_number": "TCU",
+          "distance": 0.26670384407043457,
+          "hybrid_score": 1.1042418479919434,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "quality-013",
+        "question": "what does tcu do?",
+        "category": "subsystem_function",
+        "entity": "TCU",
+        "source": "TCU/data.json",
+        "expected_text": "description:",
+        "answer_enabled": false
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.354,
+      "chunks": [
+        {
+          "text": "description: The Turning Control Unit (TCU) manages the mechanical rotation of the antenna array. It controls the drive motors and incorporates the RF Variac (frequency converter) for precise speed control. Key safety features include the Turning Inhibit Interlock and Emergency Stop systems. Maintenance includes cleaning racks/blowers, inspecting the RF Variac, and replacing cooling fans.\nSubsystem: TCU",
+          "source_file": "TCU/data.json",
+          "_raw_source_file": "TCU/data.json",
+          "folder": "TCU",
+          "doc_type": "subsystem_data",
+          "subsystem": "TCU",
+          "unit_type": "section",
+          "unit_number": "description",
+          "distance": 0.3581506609916687,
+          "hybrid_score": 1.032339334487915,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "quality-014",
+        "question": "WHAT IS TCU?",
+        "category": "subsystem_function",
+        "entity": "TCU",
+        "source": "TCU/data.json",
+        "expected_text": "description:",
+        "answer_enabled": false
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.338,
+      "chunks": [
+        {
+          "text": "description: The Turning Control Unit (TCU) manages the mechanical rotation of the antenna array. It controls the drive motors and incorporates the RF Variac (frequency converter) for precise speed control. Key safety features include the Turning Inhibit Interlock and Emergency Stop systems. Maintenance includes cleaning racks/blowers, inspecting the RF Variac, and replacing cooling fans.\nSubsystem: TCU",
+          "source_file": "TCU/data.json",
+          "_raw_source_file": "TCU/data.json",
+          "folder": "TCU",
+          "doc_type": "subsystem_data",
+          "subsystem": "TCU",
+          "unit_type": "section",
+          "unit_number": "description",
+          "distance": 0.3678692579269409,
+          "hybrid_score": 1.0253418684005737,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "quality-015",
+        "question": "What is the weight of PCR?",
+        "category": "weight",
+        "entity": "PCR",
+        "field": "weight",
+        "expected_value": "279.5",
+        "answer_value": "279.5",
+        "answer_enabled": true
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "field_value",
+        "top1": true
+      },
+      "retrieval_seconds": 0.502,
+      "chunks": [
+        {
+          "text": "subsystems #3:\n  subsystem: PCR\n  full_name: Process & Control Rack\n  dimensions_with_antidrip:\n    width_mm: 711.3\n    depth_mm: 1025.5\n    height_mm: 2105.9\n  dimensions_without_antidrip:\n    width_mm: 628\n    depth_mm: 930\n    height_mm: 1841.2\n  weight_kg: 279.5",
+          "source_file": "system_specifications.json",
+          "_raw_source_file": "system_specifications.json",
+          "folder": "reference",
+          "doc_type": "system_specifications",
+          "subsystem": "",
+          "unit_type": "specification",
+          "unit_number": "SYSTEM",
+          "distance": 0.2494933009147644,
+          "hybrid_score": 1.3803648948669434,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "weight_kg: 279.5",
+          "source_file": "PCR/data.json",
+          "_raw_source_file": "C:\\Users\\tharu\\Downloads\\3d_asr_agent_rag\\Processed_Dataset\\PCR\\data.json",
+          "folder": "subsystems",
+          "doc_type": "subsystem_data",
+          "subsystem": "PCR",
+          "unit_type": "specification",
+          "unit_number": "PCR",
+          "distance": 0.31037652492523193,
+          "hybrid_score": 1.0226266384124756,
+          "retrieval_reason": "hybrid"
+        }
+      ],
+      "answer": "The weight of PCR is 279.5 kg.",
+      "answer_seconds": 5.101,
+      "refusal": false,
+      "technical_fallback": false,
+      "unsupported_numbers": [],
+      "invalid_expansions": [],
+      "expected_answer_value_present": true
+    },
+    {
+      "case": {
+        "id": "quality-016",
+        "question": "How much does PCR weigh in kg?",
+        "category": "weight",
+        "entity": "PCR",
+        "field": "weight",
+        "expected_value": "279.5",
+        "answer_value": "279.5",
+        "answer_enabled": false
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "field_value",
+        "top1": true
+      },
+      "retrieval_seconds": 0.175,
+      "chunks": [
+        {
+          "text": "subsystems #3:\n  subsystem: PCR\n  full_name: Process & Control Rack\n  dimensions_with_antidrip:\n    width_mm: 711.3\n    depth_mm: 1025.5\n    height_mm: 2105.9\n  dimensions_without_antidrip:\n    width_mm: 628\n    depth_mm: 930\n    height_mm: 1841.2\n  weight_kg: 279.5",
+          "source_file": "system_specifications.json",
+          "_raw_source_file": "system_specifications.json",
+          "folder": "reference",
+          "doc_type": "system_specifications",
+          "subsystem": "",
+          "unit_type": "specification",
+          "unit_number": "SYSTEM",
+          "distance": 0.2771274447441101,
+          "hybrid_score": 1.0804681777954102,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "weight_kg: 279.5",
+          "source_file": "PCR/data.json",
+          "_raw_source_file": "C:\\Users\\tharu\\Downloads\\3d_asr_agent_rag\\Processed_Dataset\\PCR\\data.json",
+          "folder": "subsystems",
+          "doc_type": "subsystem_data",
+          "subsystem": "PCR",
+          "unit_type": "specification",
+          "unit_number": "PCR",
+          "distance": 0.2909435033798218,
+          "hybrid_score": 1.0068517923355103,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "quality-017",
+        "question": "Tell me the PCR weight.",
+        "category": "weight",
+        "entity": "PCR",
+        "field": "weight",
+        "expected_value": "279.5",
+        "answer_value": "279.5",
+        "answer_enabled": false
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "field_value",
+        "top1": true
+      },
+      "retrieval_seconds": 0.169,
+      "chunks": [
+        {
+          "text": "subsystems #3:\n  subsystem: PCR\n  full_name: Process & Control Rack\n  dimensions_with_antidrip:\n    width_mm: 711.3\n    depth_mm: 1025.5\n    height_mm: 2105.9\n  dimensions_without_antidrip:\n    width_mm: 628\n    depth_mm: 930\n    height_mm: 1841.2\n  weight_kg: 279.5",
+          "source_file": "system_specifications.json",
+          "_raw_source_file": "system_specifications.json",
+          "folder": "reference",
+          "doc_type": "system_specifications",
+          "subsystem": "",
+          "unit_type": "specification",
+          "unit_number": "SYSTEM",
+          "distance": 0.24499177932739258,
+          "hybrid_score": 1.1226571798324585,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "weight_kg: 279.5",
+          "source_file": "PCR/data.json",
+          "_raw_source_file": "C:\\Users\\tharu\\Downloads\\3d_asr_agent_rag\\Processed_Dataset\\PCR\\data.json",
+          "folder": "subsystems",
+          "doc_type": "subsystem_data",
+          "subsystem": "PCR",
+          "unit_type": "specification",
+          "unit_number": "PCR",
+          "distance": 0.29643893241882324,
+          "hybrid_score": 1.0025207996368408,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "quality-018",
+        "question": "What is the function of PCR?",
+        "category": "subsystem_function",
+        "entity": "PCR",
+        "source": "PCR/data.json",
+        "expected_text": "description:",
+        "answer_enabled": true
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.509,
+      "chunks": [
+        {
+          "text": "description: The Process and Control Rack (PCR) is responsible for signal generation, reception, and initial signal processing. It houses the Signal Generation Unit (SCG) and the Radar Processing Group (RPG). Key functions include generating RF pulses, local oscillator signals, and performing digital down-conversion. Maintenance involves cleaning the RPG/SCG modules, checking EMI gaskets, and replacing faulty boards like GPB, RCU, and RXU.\nSubsystem: PCR",
+          "source_file": "PCR/data.json",
+          "_raw_source_file": "PCR/data.json",
+          "folder": "PCR",
+          "doc_type": "subsystem_data",
+          "subsystem": "PCR",
+          "unit_type": "section",
+          "unit_number": "description",
+          "distance": 0.3275737762451172,
+          "hybrid_score": 1.0038092136383057,
+          "retrieval_reason": "hybrid"
+        }
+      ],
+      "answer": "The Process and Control Rack (PCR) is responsible for signal generation, reception, and initial signal processing. It houses the Signal Generation Unit (SCG) and the Radar Processing Group (RPG). Key functions include generating RF pulses, local oscillator signals, and performing digital down-conversion.",
+      "answer_seconds": 7.275,
+      "refusal": false,
+      "technical_fallback": false,
+      "unsupported_numbers": [],
+      "invalid_expansions": []
+    },
+    {
+      "case": {
+        "id": "quality-019",
+        "question": "Explain the purpose of Process and Control Rack.",
+        "category": "subsystem_function",
+        "entity": "PCR",
+        "source": "PCR/data.json",
+        "expected_text": "description:",
+        "answer_enabled": false
+      },
+      "retrieval": {
+        "passed": false,
+        "kind": "authoritative_description",
+        "top1": false
+      },
+      "retrieval_seconds": 0.584,
+      "chunks": [
+        {
+          "text": "full_name: Process and Control Rack",
+          "source_file": "PCR/data.json",
+          "_raw_source_file": "C:\\Users\\tharu\\Downloads\\3d_asr_agent_rag\\Processed_Dataset\\PCR\\data.json",
+          "folder": "subsystems",
+          "doc_type": "subsystem_data",
+          "subsystem": "PCR",
+          "unit_type": "specification",
+          "unit_number": "PCR",
+          "distance": 0.22835582494735718,
+          "hybrid_score": 1.154419183731079,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "l Rack (PCR)\nThe Process and Control Rack (PCR) is responsible for processing of signal before transmission\nand processing of waveform post reception. PCR is divided into three sub-components:\n3D ASR TM PI V1 RESTRICTED 9",
+          "source_file": "Technical Manual Part I_Vol 1_ASR#6.pdf",
+          "_raw_source_file": "Technical Manual Part I_Vol 1_ASR#6.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 41,
+          "distance": 0.2708839774131775,
+          "hybrid_score": 1.0708987712860107,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "RESTRICTED\n1.6.2 Turning Control Unit\nRefer to Figure 1-9 for the Turning Control Unit tree.\nFigure 1-9: Turning Control Unit Tree\n1.6.3 Process and Control Rack\nRefer to Figure 1-10 for the Process and Control Rack tree.\nReceiver and Processor\nGroup\n3-1\nProcess and Control\nRack\n3\nSynthesis and Control\nGroup\n3-2\nFigure 1-10: Process and Control Rack Tree\n12 RESTRICTED 3D-ASR CBD\ngninruT\ntinU\nlortnoC\n2\nTCU Motor Drive\n(Variator-1)\n2-1\nTCU Motor Drive\n(Variator-2)\n2-2",
+          "source_file": "ASR#6_CBD V1.0.pdf",
+          "_raw_source_file": "ASR#6_CBD V1.0.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 54,
+          "distance": 0.325451135635376,
+          "hybrid_score": 1.0643763542175293,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "Process and Control Rack (PCR)\nThe Process and Control Rack is responsible for synthesis of signal before transmission\nand processing of data obtained post reception. It consists of following elements:\n(i) Synthesis and Control Group (SCG): It generates the waveform to be\ntransmitted and controls the coordinated operation of the radar elements.\n(ii) Receiver and Processing Group (RPG): It consists of back-end receiver, radar\ndata extractor and radar processor.\n(iii) Electronic Counter Measure (ECM) Receiver: It analyses the C/D band used\nby the radar to locate the least jammed frequency when operating in this mode.\nCentral Processor Rack (CPR)\nThe CPR is based on a COTS workstation processing unit. The functions are processed\nin high level software.",
+          "source_file": "3D-ASR Brochure D level.pdf",
+          "_raw_source_file": "3D-ASR Brochure D level.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 9,
+          "distance": 0.2863975763320923,
+          "hybrid_score": 1.0545790195465088,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "subsystems #3:\n  subsystem: PCR\n  full_name: Process & Control Rack\n  dimensions_with_antidrip:\n    width_mm: 711.3\n    depth_mm: 1025.5\n    height_mm: 2105.9\n  dimensions_without_antidrip:\n    width_mm: 628\n    depth_mm: 930\n    height_mm: 1841.2\n  weight_kg: 279.5",
+          "source_file": "system_specifications.json",
+          "_raw_source_file": "system_specifications.json",
+          "folder": "reference",
+          "doc_type": "system_specifications",
+          "subsystem": "",
+          "unit_type": "specification",
+          "unit_number": "SYSTEM",
+          "distance": 0.31232190132141113,
+          "hybrid_score": 1.0514613389968872,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "RESTRICTED\nc) Pedestal\nd) Rotary Joint and Slip Ring Assembly\n3.5.2 Turning Control Unit\nThe TCU generates the high-power electrical signals that drive the antenna rotation motors to\nallow the 3D Air Surveillance Radar to operate at a defined and accurate antenna rotation speed.\n3.5.3 Process and Control Rack\nThe Process and Control Rack (PCR) is used for processing the data prior to transmission and\nafter the reception. The Process and Control Rack is further subdivided into Two (2) parts as\nfollows:\na) Receiver and Processor Group\nb) Synthesis and Control Group\n3.5.4 Central Processor Rack\nCentral Processor Rack is the component that controls and stores the radar system operation,\ndistributes the radar data in ASTERIX format and manages the time synchronization among the\ndifferent radar elements. It also manages the failure detection and identification (through BITE),\nsystem configuration and maintenance, radar self-calibration, and local control.\n3.5.5 Environment Monitoring and Control Unit\nEnvironment Monitoring and Control Unit is used for supervision of the environment where the\nequipment is located to measure and monitor the humidity and temperature values.",
+          "source_file": "ASR#6_CBD V1.0.pdf",
+          "_raw_source_file": "ASR#6_CBD V1.0.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 138,
+          "distance": 0.30616533756256104,
+          "hybrid_score": 1.0511693954467773,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "SUBSYSTEMS AND THEIR BRIEF DESCRIPTION OF 3D-ASR contd…\nProcess and Control Rack (PCR)\nThe Process and Control Rack is responsible for synthesis of signal before transmission and processing of data obtained post reception.\nIt consists of following elements\nSynthesis and Control Group (SCG)\nReceiver and Processing Group (RPG)\nElectronic Counter Measure (ECM) Receiver\nUNCLASSIFIED\n31",
+          "source_file": "DAY 1 SESSION1  PPT 2 - OVER VIEW OF 3DASR.pptx",
+          "_raw_source_file": "DAY 1 SESSION1  PPT 2 - OVER VIEW OF 3DASR.pptx",
+          "folder": "PPTS",
+          "doc_type": "pptx",
+          "subsystem": "",
+          "unit_type": "slide",
+          "unit_number": 31,
+          "distance": 0.29569435119628906,
+          "hybrid_score": 1.0494203567504883,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "Document: 3D ASR CHARTS. Page 1. Drawing: FRONTISPIECE. Section: Central radar racks. The Energy Distribution Rack, Central Processor Rack, Process & Control Rack and Turning Control Unit are grouped together in the under-deck radar-room equipment area. The EDR receives the major power inputs. The CPR and PCR are the principal computing and real-time radar processing racks. The TCU is connected to the antenna turning system. Page 1 also shows LAN, control, operational power and status-related connections among the racks and console. Keywords: radar racks, processing, control, turning, distribution. Entities: Energy Distribution Rack, Central Processor Rack, Process & Control Rack, Turning Control Unit.",
+          "source_file": "3D ASR CHARTS.pdf",
+          "_raw_source_file": "3D ASR CHARTS.pdf",
+          "folder": "rag_chunks",
+          "doc_type": "",
+          "subsystem": "",
+          "unit_type": "",
+          "unit_number": "",
+          "distance": 0.32567769289016724,
+          "hybrid_score": 1.0471727848052979,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "quality-020",
+        "question": "what does pcr do?",
+        "category": "subsystem_function",
+        "entity": "PCR",
+        "source": "PCR/data.json",
+        "expected_text": "description:",
+        "answer_enabled": false
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.313,
+      "chunks": [
+        {
+          "text": "description: The Process and Control Rack (PCR) is responsible for signal generation, reception, and initial signal processing. It houses the Signal Generation Unit (SCG) and the Radar Processing Group (RPG). Key functions include generating RF pulses, local oscillator signals, and performing digital down-conversion. Maintenance involves cleaning the RPG/SCG modules, checking EMI gaskets, and replacing faulty boards like GPB, RCU, and RXU.\nSubsystem: PCR",
+          "source_file": "PCR/data.json",
+          "_raw_source_file": "PCR/data.json",
+          "folder": "PCR",
+          "doc_type": "subsystem_data",
+          "subsystem": "PCR",
+          "unit_type": "section",
+          "unit_number": "description",
+          "distance": 0.34231865406036377,
+          "hybrid_score": 1.0251262187957764,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "quality-021",
+        "question": "WHAT IS PCR?",
+        "category": "subsystem_function",
+        "entity": "PCR",
+        "source": "PCR/data.json",
+        "expected_text": "description:",
+        "answer_enabled": false
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.31,
+      "chunks": [
+        {
+          "text": "description: The Process and Control Rack (PCR) is responsible for signal generation, reception, and initial signal processing. It houses the Signal Generation Unit (SCG) and the Radar Processing Group (RPG). Key functions include generating RF pulses, local oscillator signals, and performing digital down-conversion. Maintenance involves cleaning the RPG/SCG modules, checking EMI gaskets, and replacing faulty boards like GPB, RCU, and RXU.\nSubsystem: PCR",
+          "source_file": "PCR/data.json",
+          "_raw_source_file": "PCR/data.json",
+          "folder": "PCR",
+          "doc_type": "subsystem_data",
+          "subsystem": "PCR",
+          "unit_type": "section",
+          "unit_number": "description",
+          "distance": 0.33634495735168457,
+          "hybrid_score": 1.0294272899627686,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "quality-022",
+        "question": "What is the weight of CPR?",
+        "category": "weight",
+        "entity": "CPR",
+        "field": "weight",
+        "expected_value": "260",
+        "answer_value": "260",
+        "answer_enabled": true
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "field_value",
+        "top1": true
+      },
+      "retrieval_seconds": 0.309,
+      "chunks": [
+        {
+          "text": "subsystems #4:\n  subsystem: CPR\n  full_name: Central Processor Rack\n  dimensions_with_antidrip:\n    width_mm: 711.3\n    depth_mm: 1025.5\n    height_mm: 2105.9\n  dimensions_without_antidrip:\n    width_mm: 628\n    depth_mm: 930\n    height_mm: 1841.2\n  weight_kg: 260",
+          "source_file": "system_specifications.json",
+          "_raw_source_file": "system_specifications.json",
+          "folder": "reference",
+          "doc_type": "system_specifications",
+          "subsystem": "",
+          "unit_type": "specification",
+          "unit_number": "SYSTEM",
+          "distance": 0.2894871234893799,
+          "hybrid_score": 1.131569266319275,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "weight_kg: 260",
+          "source_file": "CPR/data.json",
+          "_raw_source_file": "C:\\Users\\tharu\\Downloads\\3d_asr_agent_rag\\Processed_Dataset\\CPR\\data.json",
+          "folder": "subsystems",
+          "doc_type": "subsystem_data",
+          "subsystem": "CPR",
+          "unit_type": "specification",
+          "unit_number": "CPR",
+          "distance": 0.33991438150405884,
+          "hybrid_score": 0.9866265654563904,
+          "retrieval_reason": "hybrid"
+        }
+      ],
+      "answer": "The weight of CPR is 260 kg.",
+      "answer_seconds": 5.046,
+      "refusal": false,
+      "technical_fallback": false,
+      "unsupported_numbers": [],
+      "invalid_expansions": [],
+      "expected_answer_value_present": true
+    },
+    {
+      "case": {
+        "id": "quality-023",
+        "question": "How much does CPR weigh in kg?",
+        "category": "weight",
+        "entity": "CPR",
+        "field": "weight",
+        "expected_value": "260",
+        "answer_value": "260",
+        "answer_enabled": false
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "field_value",
+        "top1": true
+      },
+      "retrieval_seconds": 0.125,
+      "chunks": [
+        {
+          "text": "subsystems #4:\n  subsystem: CPR\n  full_name: Central Processor Rack\n  dimensions_with_antidrip:\n    width_mm: 711.3\n    depth_mm: 1025.5\n    height_mm: 2105.9\n  dimensions_without_antidrip:\n    width_mm: 628\n    depth_mm: 930\n    height_mm: 1841.2\n  weight_kg: 260",
+          "source_file": "system_specifications.json",
+          "_raw_source_file": "system_specifications.json",
+          "folder": "reference",
+          "doc_type": "system_specifications",
+          "subsystem": "",
+          "unit_type": "specification",
+          "unit_number": "SYSTEM",
+          "distance": 0.3189506530761719,
+          "hybrid_score": 1.0503555536270142,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "weight_kg: 260",
+          "source_file": "CPR/data.json",
+          "_raw_source_file": "C:\\Users\\tharu\\Downloads\\3d_asr_agent_rag\\Processed_Dataset\\CPR\\data.json",
+          "folder": "subsystems",
+          "doc_type": "subsystem_data",
+          "subsystem": "CPR",
+          "unit_type": "specification",
+          "unit_number": "CPR",
+          "distance": 0.331307590007782,
+          "hybrid_score": 0.9632385969161987,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "quality-024",
+        "question": "Tell me the CPR weight.",
+        "category": "weight",
+        "entity": "CPR",
+        "field": "weight",
+        "expected_value": "260",
+        "answer_value": "260",
+        "answer_enabled": false
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "field_value",
+        "top1": true
+      },
+      "retrieval_seconds": 0.136,
+      "chunks": [
+        {
+          "text": "subsystems #4:\n  subsystem: CPR\n  full_name: Central Processor Rack\n  dimensions_with_antidrip:\n    width_mm: 711.3\n    depth_mm: 1025.5\n    height_mm: 2105.9\n  dimensions_without_antidrip:\n    width_mm: 628\n    depth_mm: 930\n    height_mm: 1841.2\n  weight_kg: 260",
+          "source_file": "system_specifications.json",
+          "_raw_source_file": "system_specifications.json",
+          "folder": "reference",
+          "doc_type": "system_specifications",
+          "subsystem": "",
+          "unit_type": "specification",
+          "unit_number": "SYSTEM",
+          "distance": 0.2736399173736572,
+          "hybrid_score": 1.1228197813034058,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "weight_kg: 260",
+          "source_file": "CPR/data.json",
+          "_raw_source_file": "C:\\Users\\tharu\\Downloads\\3d_asr_agent_rag\\Processed_Dataset\\CPR\\data.json",
+          "folder": "subsystems",
+          "doc_type": "subsystem_data",
+          "subsystem": "CPR",
+          "unit_type": "specification",
+          "unit_number": "CPR",
+          "distance": 0.30185842514038086,
+          "hybrid_score": 1.000248908996582,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "quality-025",
+        "question": "What is the function of CPR?",
+        "category": "subsystem_function",
+        "entity": "CPR",
+        "source": "CPR/data.json",
+        "expected_text": "description:",
+        "answer_enabled": true
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.344,
+      "chunks": [
+        {
+          "text": "description: The Central Processor Rack (CPR) is the high-level processing core of the 3D ASR system. It performs plot extraction, track initiation, track management, and system-wide control and supervision. It hosts several processors including the System Control Processor, Signal Processor, and Data Processor via Generic Processor Boards (GPB). It also manages external interfaces through Switch Routers (SWR).\nSubsystem: CPR",
+          "source_file": "CPR/data.json",
+          "_raw_source_file": "CPR/data.json",
+          "folder": "CPR",
+          "doc_type": "subsystem_data",
+          "subsystem": "CPR",
+          "unit_type": "section",
+          "unit_number": "description",
+          "distance": 0.3539290428161621,
+          "hybrid_score": 0.7721342444419861,
+          "retrieval_reason": "hybrid"
+        }
+      ],
+      "answer": "The Central Processor Rack (CPR) functions as the high-level processing core of the 3D ASR system. It performs plot extraction, track initiation, track management, and system-wide control and supervision. It hosts processors such as the System Control Processor, Signal Processor, and Data Processor via Generic Processor Boards (GPB) and manages external interfaces through Switch Routers (SWR).",
+      "answer_seconds": 8.318,
+      "refusal": false,
+      "technical_fallback": false,
+      "unsupported_numbers": [],
+      "invalid_expansions": []
+    },
+    {
+      "case": {
+        "id": "quality-026",
+        "question": "Explain the purpose of Central Processing Rack.",
+        "category": "subsystem_function",
+        "entity": "CPR",
+        "source": "CPR/data.json",
+        "expected_text": "description:",
+        "answer_enabled": false
+      },
+      "retrieval": {
+        "passed": false,
+        "kind": "authoritative_description",
+        "top1": false
+      },
+      "retrieval_seconds": 0.698,
+      "chunks": [
+        {
+          "text": "Document: 3D ASR CHARTS. Page 1. Drawing: FRONTISPIECE. Section: Central radar racks. The Energy Distribution Rack, Central Processor Rack, Process & Control Rack and Turning Control Unit are grouped together in the under-deck radar-room equipment area. The EDR receives the major power inputs. The CPR and PCR are the principal computing and real-time radar processing racks. The TCU is connected to the antenna turning system. Page 1 also shows LAN, control, operational power and status-related connections among the racks and console. Keywords: radar racks, processing, control, turning, distribution. Entities: Energy Distribution Rack, Central Processor Rack, Process & Control Rack, Turning Control Unit.",
+          "source_file": "3D ASR CHARTS.pdf",
+          "_raw_source_file": "3D ASR CHARTS.pdf",
+          "folder": "rag_chunks",
+          "doc_type": "",
+          "subsystem": "",
+          "unit_type": "",
+          "unit_number": "",
+          "distance": 0.3432326912879944,
+          "hybrid_score": 1.0419507026672363,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "RESTRICTED\n1.2.2 Central Processor Rack (CPR)\nCentral Processor Rack (CPR) is the component that controls and stores the radar system\noperation, distributes the radar data in ASTERIX format and manages the time synchronization\namong the different radar elements. It also manages the failure detection and identification\n(through BITE), system configuration and maintenance, radar self-calibration and local control.\nRefer Table 1-3 for the CPR Specification.\nTable 1-3: CPR Specifications\nSl.\nParameters Specifications\nNo.\nThe Central Processor Rack is based on a COTS workstation processing unit. Its functions are programmed\nin high-level software and performs various activities such as managing the communication interface of 3D-\nASR with external entities, provide common interface point for Radar sub-systems, recording of all control,\nmonitoring and data messages etc. CPR consists of various sub-components and their parameters are\nindicated ahead.\nGeneral Parameters\na) Input Supply 230VAC, 1Ph, 50Hz for CPR operation from EDR\ni. AC On / Off indication.\nb) Control / Indications / Protections ii.",
+          "source_file": "Technical Manual Part I_Vol 1_ASR#6.pdf",
+          "_raw_source_file": "Technical Manual Part I_Vol 1_ASR#6.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 40,
+          "distance": 0.3157920837402344,
+          "hybrid_score": 1.0087149143218994,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "Process and Control Rack (PCR)\nThe Process and Control Rack is responsible for synthesis of signal before transmission\nand processing of data obtained post reception. It consists of following elements:\n(i) Synthesis and Control Group (SCG): It generates the waveform to be\ntransmitted and controls the coordinated operation of the radar elements.\n(ii) Receiver and Processing Group (RPG): It consists of back-end receiver, radar\ndata extractor and radar processor.\n(iii) Electronic Counter Measure (ECM) Receiver: It analyses the C/D band used\nby the radar to locate the least jammed frequency when operating in this mode.\nCentral Processor Rack (CPR)\nThe CPR is based on a COTS workstation processing unit. The functions are processed\nin high level software.",
+          "source_file": "3D-ASR Brochure D level.pdf",
+          "_raw_source_file": "3D-ASR Brochure D level.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 9,
+          "distance": 0.344030499458313,
+          "hybrid_score": 1.006968379020691,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "OVERVIEW OF BELOW DECK EQUIPMENTS\nBELOW DECK EQUIPMENTS\nProcessing and Control Rack (PCR)\nCentral Processing Rack (CPR)\nTurning Control Rack (TCU)\nEnvironment Monitoring and Control Unit (EMCU)\nEnergy Distribution Rack (EDR)\nPower Units\nUninterrupted Power Supply (UPS)\nEngineering Console (EC)\nDigital to Analogue Video Converter (DAVC)\nAuxiliary Drier and Pressurisation Group\nUNCLASSIFIED\n5",
+          "source_file": "DAY 2 SESSION 1 & SESSION 2 -  TECHNICAL DESCRIPTION OF BELOW DECK EQPTS.pptx",
+          "_raw_source_file": "DAY 2 SESSION 1 & SESSION 2 -  TECHNICAL DESCRIPTION OF BELOW DECK EQPTS.pptx",
+          "folder": "PPTS",
+          "doc_type": "pptx",
+          "subsystem": "",
+          "unit_type": "slide",
+          "unit_number": 5,
+          "distance": 0.3651808500289917,
+          "hybrid_score": 0.99233078956604,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "ing) is performed in below deck racks. Further they required power supply along\nwith the antenna speed rotation are governed through below deck racks. Various racks\nalong with their functioning are described below:\nProcess and Control Rack (PCR)\nThe Process and Control Rack is responsible for synthesis of signal before transmission\nand processing of data obtained post reception. It consists of following elements:\n(i) Synthesis and Control Group (SCG): It generates the waveform to be\ntransmitted and controls the coordinated operation of the radar elements.\n(ii) Receiver and Processing Group (RPG): It consists of back-end receiver, radar\ndata extractor and radar processor.\n(iii) Electronic Counter Measure (ECM) Receiver: It analyses the C/D band used\nby the radar to locate the least jammed frequency when operating in this mode.\nCentral Processor Rack (CPR)\nThe CPR is based on a COTS workstation processing unit. The functions are processed\nin high level software. It performs the following functions.\n• Manage the communication interfaces of the 3D-ASR system with other\nexternal entities, adapting and converting the internal subsystem protocols\ninto the required output format.",
+          "source_file": "3D-ASR Brochure O Level latest.pdf",
+          "_raw_source_file": "3D-ASR Brochure O Level latest.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 8,
+          "distance": 0.327248215675354,
+          "hybrid_score": 0.983893096446991,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "Document No.: 102600000466\nBinding Data Document For 3D-ASR\nVersion No.: 1.5\n2.6.4.2 Central Processor Rack (CPR)\nFigure 2-13: Example of Central Processor Rack (CPR)\nThe Central Processor (CPR) is based on a COTS workstation processing unit and\nperforms the following functions:\n Operation Mode Management and Radar Control Management.\n Data and Control Interface with the Engineering Console & various ship systems\nto transmit radar data/status and receive control commands (through the\nInterface Unit), Tracks report for gun control support.\n Atmospheric refraction modelling to compute the height to the targets from the\nmeasured range and elevation angle.\n Management of the control orders sent to the Radar from the Remote Radar\nConsoles.\n Local Operation for Maintenance and Fault Detection, Control and Isolation.\nPMA-TMP12-v2.0 RESTRICTED Page 43 of 114",
+          "source_file": "AS Made Drawings_Binding Data_ASR#6.pdf",
+          "_raw_source_file": "AS Made Drawings_Binding Data_ASR#6.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 43,
+          "distance": 0.36782926321029663,
+          "hybrid_score": 0.9650334119796753,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "RESTRICTED\nc) Pedestal\nd) Rotary Joint and Slip Ring Assembly\n3.5.2 Turning Control Unit\nThe TCU generates the high-power electrical signals that drive the antenna rotation motors to\nallow the 3D Air Surveillance Radar to operate at a defined and accurate antenna rotation speed.\n3.5.3 Process and Control Rack\nThe Process and Control Rack (PCR) is used for processing the data prior to transmission and\nafter the reception. The Process and Control Rack is further subdivided into Two (2) parts as\nfollows:\na) Receiver and Processor Group\nb) Synthesis and Control Group\n3.5.4 Central Processor Rack\nCentral Processor Rack is the component that controls and stores the radar system operation,\ndistributes the radar data in ASTERIX format and manages the time synchronization among the\ndifferent radar elements. It also manages the failure detection and identification (through BITE),\nsystem configuration and maintenance, radar self-calibration, and local control.\n3.5.5 Environment Monitoring and Control Unit\nEnvironment Monitoring and Control Unit is used for supervision of the environment where the\nequipment is located to measure and monitor the humidity and temperature values.",
+          "source_file": "ASR#6_CBD V1.0.pdf",
+          "_raw_source_file": "ASR#6_CBD V1.0.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 138,
+          "distance": 0.35521620512008667,
+          "hybrid_score": 0.9584973454475403,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "JSRA)\nb) Below Deck Equipment (Protected)\ni. Central Processor Rack (CPR)\nii. Process and Control Rack (PCR)\nba. Synthesis and Control Group (SCG)\nbb. Receiver and Processing Group (RPG)\niii. Turning Control Unit (TCU)\niv. Energy Distribution Rack (EDR)\nv. Engineering Console (EC)\nvi. Power Adaptation Units\nba. Power Adaptation Unit Type-I (PAU-I)\nbb. Power Adaptation Unit Type-II (PAU-II)\nvii. Uninterrupted Power Supply Rack (UPS)\nviii. Environment Monitoring and Control Unit (EMCU)\nix. Major Installation Accessories\nba. Digital to Analog Video Convertor (DAVC)\nbb. Auxiliary Drying and Pressurization Group (ADPG)\n3D-ASR UHB RESTRICTED 11",
+          "source_file": "User Handbook_ASR#6.pdf",
+          "_raw_source_file": "User Handbook_ASR#6.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 49,
+          "distance": 0.3809260129928589,
+          "hybrid_score": 0.9475628733634949,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "quality-027",
+        "question": "what does cpr do?",
+        "category": "subsystem_function",
+        "entity": "CPR",
+        "source": "CPR/data.json",
+        "expected_text": "description:",
+        "answer_enabled": false
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.367,
+      "chunks": [
+        {
+          "text": "description: The Central Processor Rack (CPR) is the high-level processing core of the 3D ASR system. It performs plot extraction, track initiation, track management, and system-wide control and supervision. It hosts several processors including the System Control Processor, Signal Processor, and Data Processor via Generic Processor Boards (GPB). It also manages external interfaces through Switch Routers (SWR).\nSubsystem: CPR",
+          "source_file": "CPR/data.json",
+          "_raw_source_file": "CPR/data.json",
+          "folder": "CPR",
+          "doc_type": "subsystem_data",
+          "subsystem": "CPR",
+          "unit_type": "section",
+          "unit_number": "description",
+          "distance": 0.369096040725708,
+          "hybrid_score": 0.778801679611206,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "quality-028",
+        "question": "WHAT IS CPR?",
+        "category": "subsystem_function",
+        "entity": "CPR",
+        "source": "CPR/data.json",
+        "expected_text": "description:",
+        "answer_enabled": false
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.324,
+      "chunks": [
+        {
+          "text": "description: The Central Processor Rack (CPR) is the high-level processing core of the 3D ASR system. It performs plot extraction, track initiation, track management, and system-wide control and supervision. It hosts several processors including the System Control Processor, Signal Processor, and Data Processor via Generic Processor Boards (GPB). It also manages external interfaces through Switch Routers (SWR).\nSubsystem: CPR",
+          "source_file": "CPR/data.json",
+          "_raw_source_file": "CPR/data.json",
+          "folder": "CPR",
+          "doc_type": "subsystem_data",
+          "subsystem": "CPR",
+          "unit_type": "section",
+          "unit_number": "description",
+          "distance": 0.3547355532646179,
+          "hybrid_score": 0.7891412973403931,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "quality-029",
+        "question": "What is the weight of EDR?",
+        "category": "weight",
+        "entity": "EDR",
+        "field": "weight",
+        "expected_value": "175",
+        "answer_value": "175",
+        "answer_enabled": true
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "field_value",
+        "top1": true
+      },
+      "retrieval_seconds": 0.305,
+      "chunks": [
+        {
+          "text": "subsystems #5:\n  subsystem: EDR\n  full_name: Energy Distribution Rack\n  dimensions_with_canopy:\n    width_mm: 780\n    depth_mm: 775.5\n    height_mm: 1582\n  dimensions_without_canopy:\n    width_mm: 665\n    depth_mm: 732\n    height_mm: 1389\n  weight_kg: 175",
+          "source_file": "system_specifications.json",
+          "_raw_source_file": "system_specifications.json",
+          "folder": "reference",
+          "doc_type": "system_specifications",
+          "subsystem": "",
+          "unit_type": "specification",
+          "unit_number": "SYSTEM",
+          "distance": 0.3324657678604126,
+          "hybrid_score": 1.100624680519104,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "weight_kg: 175",
+          "source_file": "EDR/data.json",
+          "_raw_source_file": "C:\\Users\\tharu\\Downloads\\3d_asr_agent_rag\\Processed_Dataset\\EDR\\data.json",
+          "folder": "subsystems",
+          "doc_type": "subsystem_data",
+          "subsystem": "EDR",
+          "unit_type": "specification",
+          "unit_number": "EDR",
+          "distance": 0.32617223262786865,
+          "hybrid_score": 0.9906871914863586,
+          "retrieval_reason": "hybrid"
+        }
+      ],
+      "answer": "The weight of EDR is 175 kg.",
+      "answer_seconds": 5.155,
+      "refusal": false,
+      "technical_fallback": false,
+      "unsupported_numbers": [],
+      "invalid_expansions": [],
+      "expected_answer_value_present": true
+    },
+    {
+      "case": {
+        "id": "quality-030",
+        "question": "How much does EDR weigh in kg?",
+        "category": "weight",
+        "entity": "EDR",
+        "field": "weight",
+        "expected_value": "175",
+        "answer_value": "175",
+        "answer_enabled": false
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "field_value",
+        "top1": true
+      },
+      "retrieval_seconds": 0.104,
+      "chunks": [
+        {
+          "text": "subsystems #5:\n  subsystem: EDR\n  full_name: Energy Distribution Rack\n  dimensions_with_canopy:\n    width_mm: 780\n    depth_mm: 775.5\n    height_mm: 1582\n  dimensions_without_canopy:\n    width_mm: 665\n    depth_mm: 732\n    height_mm: 1389\n  weight_kg: 175",
+          "source_file": "system_specifications.json",
+          "_raw_source_file": "system_specifications.json",
+          "folder": "reference",
+          "doc_type": "system_specifications",
+          "subsystem": "",
+          "unit_type": "specification",
+          "unit_number": "SYSTEM",
+          "distance": 0.36041176319122314,
+          "hybrid_score": 1.0205035209655762,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "weight_kg: 175",
+          "source_file": "EDR/data.json",
+          "_raw_source_file": "C:\\Users\\tharu\\Downloads\\3d_asr_agent_rag\\Processed_Dataset\\EDR\\data.json",
+          "folder": "subsystems",
+          "doc_type": "subsystem_data",
+          "subsystem": "EDR",
+          "unit_type": "specification",
+          "unit_number": "EDR",
+          "distance": 0.31965696811676025,
+          "hybrid_score": 0.9655861854553223,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "quality-031",
+        "question": "Tell me the EDR weight.",
+        "category": "weight",
+        "entity": "EDR",
+        "field": "weight",
+        "expected_value": "175",
+        "answer_value": "175",
+        "answer_enabled": false
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "field_value",
+        "top1": true
+      },
+      "retrieval_seconds": 0.134,
+      "chunks": [
+        {
+          "text": "subsystems #5:\n  subsystem: EDR\n  full_name: Energy Distribution Rack\n  dimensions_with_canopy:\n    width_mm: 780\n    depth_mm: 775.5\n    height_mm: 1582\n  dimensions_without_canopy:\n    width_mm: 665\n    depth_mm: 732\n    height_mm: 1389\n  weight_kg: 175",
+          "source_file": "system_specifications.json",
+          "_raw_source_file": "system_specifications.json",
+          "folder": "reference",
+          "doc_type": "system_specifications",
+          "subsystem": "",
+          "unit_type": "specification",
+          "unit_number": "SYSTEM",
+          "distance": 0.30719268321990967,
+          "hybrid_score": 1.1068320274353027,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "weight_kg: 175",
+          "source_file": "EDR/data.json",
+          "_raw_source_file": "C:\\Users\\tharu\\Downloads\\3d_asr_agent_rag\\Processed_Dataset\\EDR\\data.json",
+          "folder": "subsystems",
+          "doc_type": "subsystem_data",
+          "subsystem": "EDR",
+          "unit_type": "specification",
+          "unit_number": "EDR",
+          "distance": 0.2784762382507324,
+          "hybrid_score": 1.0170841217041016,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "quality-032",
+        "question": "What is the function of EDR?",
+        "category": "subsystem_function",
+        "entity": "EDR",
+        "source": "EDR/data.json",
+        "expected_text": "description:",
+        "answer_enabled": true
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.296,
+      "chunks": [
+        {
+          "text": "description: The Energy Distribution Rack (EDR) is the central power management and distribution unit for the 3D-ASR system. It consists of safety switch gears (circuit breakers, contactors, filters, indicators, etc.) and control logic. It distributes Power to the Radar subsystems: 3 Phase AC supply from PAUs, 1 Phase AC supply from UPS Rack and 1 Phase AC supply from the ship ACH will feed the Radar electronics (AAG, CPR, PCR, and TCU), Engineering console and other accessories after conditioning through EDR. It features digital panel meters, status indicators, and critical safety interlocks.\nSubsystem: EDR",
+          "source_file": "EDR/data.json",
+          "_raw_source_file": "EDR/data.json",
+          "folder": "EDR",
+          "doc_type": "subsystem_data",
+          "subsystem": "EDR",
+          "unit_type": "section",
+          "unit_number": "description",
+          "distance": 0.39037179946899414,
+          "hybrid_score": 0.7575111985206604,
+          "retrieval_reason": "hybrid"
+        }
+      ],
+      "answer": "The Energy Distribution Rack (EDR) is the central power management and distribution unit for the 3D-ASR system. It distributes power to the Radar subsystems, including the AAG, CPR, PCR, and TCU, as well as the Engineering console and other accessories. It conditions power from sources like PAUs, UPS Rack, and ship ACH before distribution and includes safety features such as safety switch gears and critical safety interlocks.",
+      "answer_seconds": 9.128,
+      "refusal": false,
+      "technical_fallback": false,
+      "unsupported_numbers": [],
+      "invalid_expansions": []
+    },
+    {
+      "case": {
+        "id": "quality-033",
+        "question": "Explain the purpose of Energy Distribution Rack.",
+        "category": "subsystem_function",
+        "entity": "EDR",
+        "source": "EDR/data.json",
+        "expected_text": "description:",
+        "answer_enabled": false
+      },
+      "retrieval": {
+        "passed": false,
+        "kind": "authoritative_description",
+        "top1": false
+      },
+      "retrieval_seconds": 0.461,
+      "chunks": [
+        {
+          "text": "RESTRICTED\nFigure 3-75: Block Diagram of EMCU\n3.2.6 Energy Distribution Rack (EDR)\nEnergy Distribution Rack (EDR) is used to distribute Power to the Radar subsystems. 3 Phase\nAC supply from PAUs, 1 Phase AC supply from UPS Rack and 1 Phase AC supply from the ship\nACH will feed the Radar electronics (AAG, CPR, PCR, and TCU), Engineering console and other\naccessories after conditioning through EDR.\n“EMERGENCY\nOFF” Push\nButton\nFigure 3-76: Energy Distribution Rack\n126 RESTRICTED 3D ASR TM PI V1",
+          "source_file": "Technical Manual Part I_Vol 1_ASR#6.pdf",
+          "_raw_source_file": "Technical Manual Part I_Vol 1_ASR#6.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 158,
+          "distance": 0.262090265750885,
+          "hybrid_score": 1.104844570159912,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "RESTRICTED\n2.2.5 Energy Distribution Rack (EDR)\nThe Energy Distribution Rack (EDR) as shown in Figure 2-5 is used to distribute Power to the\nRadar subsystems. 3 Phase AC supply from PAUs, 1 Phase AC supply from UPS Rack and 1\nPhase AC supply from the ship ACH will feed the Radar electronics (AAG, CPR, PCR, and TCU),\nEngineering console and other accessories after conditioning through EDR. EDR consists of\nsafety switch gears (circuit breakers, contactors, filters indicators, etc.) and controls logic.\n“EMERGENCY\nOFF” Push\nButton\nFigure 2-5: Energy Distribution Rack\nRefer Table 2-5 for the EDR Specifications.\n54 RESTRICTED 3D-ASR_DS",
+          "source_file": "Design Specification_ASR#6.pdf",
+          "_raw_source_file": "Design Specification_ASR#6.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 84,
+          "distance": 0.2631375789642334,
+          "hybrid_score": 1.0920627117156982,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "RESTRICTED\n4.1.4 Energy Distribution Rack (EDR)\nEnergy Distribution Rack (EDR) is used to distribute the power supply to different subsystems of\nthe Radar used for naval application (Ship based). It accepts the three 3-Ph supplies from ship’s\nsources via Isolation Transformers and a 1-ph supply from the UPS. These supplies are then fed\nto different subsystems (loads) after suitable safety interlocks and switch gears. Refer\nTable 4-4 for the various tests performed.\nTable 4-4: Test Specification and Procedure for EDR\nSr.",
+          "source_file": "Technical Manual Part II_ASR#6.pdf",
+          "_raw_source_file": "Technical Manual Part II_ASR#6.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 229,
+          "distance": 0.26109039783477783,
+          "hybrid_score": 1.0690679550170898,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "OVERVIEW OF BELOW DECK EQUIPMENTS\nEnergy Distribution Rack (EDR)\nEnergy Distribution Rack (EDR) is used to distribute Power to the Radar subsystems.\n 3 Phase AC supply from PAUs, 1 Phase AC supply from UPS Rack and 1 Phase AC supply from the ship ACH will feed the Radar electronics (AAG, CPR, PCR, and TCU), Engineering console and other accessories after conditioning through EDR.\nUNCLASSIFIED\n72",
+          "source_file": "DAY 2 SESSION 1 & SESSION 2 -  TECHNICAL DESCRIPTION OF BELOW DECK EQPTS.pptx",
+          "_raw_source_file": "DAY 2 SESSION 1 & SESSION 2 -  TECHNICAL DESCRIPTION OF BELOW DECK EQPTS.pptx",
+          "folder": "PPTS",
+          "doc_type": "pptx",
+          "subsystem": "",
+          "unit_type": "slide",
+          "unit_number": 72,
+          "distance": 0.2642616629600525,
+          "hybrid_score": 1.0588740110397339,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "RESTRICTED\n5.2.2.7 Energy Distribution Rack (EDR)\n5.2.2.7.1 EDR Description\nEnergy Distribution Rack (EDR) is used to distribute Power to the Radar subsystems. 3 Phase\nAC supply from PAUs, 1 Phase AC supply from UPS Rack and 1 Phase AC supply from the ship\nACH will feed the Radar electronics (AAG, CPR, PCR, and TCU), Engineering console and other\naccessories after conditioning through EDR.\nEDR consists of safety switch gears (circuit breakers, contactors, filter indicators, etc.) and\ncontrols logic. For example, the radar subsystems can be switched ON / OFF through EDR.\nOther functions of the EDR are:\na) Power supply interlock with the three-phase network control.\nb) Fire detection signalling inside the radar spine and interlock.\nc) \"Standby\" mode switch.\nd) \"Battle short\" mode switch.\ne) Emergency OFF switch.\n“EMERGENCY\nOFF” Push\nButton\nFigure 5-9: Energy Distribution Rack\n50 RESTRICTED 3D-ASR_IM",
+          "source_file": "Installation Manual_ASR#6.pdf",
+          "_raw_source_file": "Installation Manual_ASR#6.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 90,
+          "distance": 0.27696657180786133,
+          "hybrid_score": 1.046140193939209,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "SUBSYSTEMS AND THEIR BRIEF DESCRIPTION OF 3D-ASR contd…\nEnergy Distribution Rack (EDR)\nEnergy Distribution Rack (EDR) is used to distribute Power to the Radar subsystems.\n 3 Phase AC supply from PAUs, 1 Phase AC supply from UPS Rack and 1 Phase AC supply from the ship ACH\nFeed the Radar electronics (AAG, CPR, PCR, and TCU), Engineering console and other accessories after conditioning through EDR.\nUNCLASSIFIED\n49",
+          "source_file": "DAY 1 SESSION1  PPT 2 - OVER VIEW OF 3DASR.pptx",
+          "_raw_source_file": "DAY 1 SESSION1  PPT 2 - OVER VIEW OF 3DASR.pptx",
+          "folder": "PPTS",
+          "doc_type": "pptx",
+          "subsystem": "",
+          "unit_type": "slide",
+          "unit_number": 49,
+          "distance": 0.27935487031936646,
+          "hybrid_score": 1.0450353622436523,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "RESTRICTED\n2.2.5 Environment Monitoring and Control Unit\nRefer Figure 2-14 for SSB tree of the Environment Monitoring and Control Unit.\n22 RESTRICTED 3D-ASR_SSB\nE n v ia r on nd m\nC\neo nn\n5\ntt Mr\no\nol nU in t oi\nt\nr i n g\nA m b i e n\n5\nt\n-\nS1 e n s o r s\nFigure 2-14: SSB Tree of Environment Monitoring and Control Unit\n2.2.6 Energy Distribution Rack\nRefer Figure 2-15 for the SSB tree of the Energy Distribution Rack.\nEnergy Distribution Rack\n24V Transformer\n6 6-1\nFigure 2-15: SSB Tree of Energy Distribution Rack",
+          "source_file": "System Structure Breakdown_ASR#6.pdf",
+          "_raw_source_file": "System Structure Breakdown_ASR#6.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 60,
+          "distance": 0.35270100831985474,
+          "hybrid_score": 1.0358760356903076,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "Document No.: 102600000466\nBinding Data Document For 3D-ASR\nVersion No.: 1.5\n2.6.4.4 Energy Distribution Rack (EDR)\n\nFigure 2-15: Energy Distribution Rack\nEnergy Distribution Rack (EDR) is used to distribute power to the Radar subsystems.\n3 Phase AC supply from PAUs, 1 Phase AC supply from UPS Rack, and 1 Phase AC\nsupply from the ship ACH will feed the Radar electronics (AAG, CPR, PCR, and TCU),\nEngineering console & other accessories after conditioning through EDR.\nEDR consists of safety switch gears (circuit breakers, contactors, filters indicators,\netc.) and controls logic. The radar subsystems can be switched ON/OFF through EDR.\nOther functions of the EDR are:\n Power supply interlock with the three-phase network control\n Fire detection signalling inside the radar spine & interlock\n \"Standby\" mode switch\n \"Battle short\" mode switch\nPMA-TMP12-v2.0 RESTRICTED Page 47 of 114",
+          "source_file": "AS Made Drawings_Binding Data_ASR#6.pdf",
+          "_raw_source_file": "AS Made Drawings_Binding Data_ASR#6.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 47,
+          "distance": 0.3084690570831299,
+          "hybrid_score": 1.0257368087768555,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "quality-034",
+        "question": "what does edr do?",
+        "category": "subsystem_function",
+        "entity": "EDR",
+        "source": "EDR/data.json",
+        "expected_text": "description:",
+        "answer_enabled": false
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.208,
+      "chunks": [
+        {
+          "text": "description: The Energy Distribution Rack (EDR) is the central power management and distribution unit for the 3D-ASR system. It consists of safety switch gears (circuit breakers, contactors, filters, indicators, etc.) and control logic. It distributes Power to the Radar subsystems: 3 Phase AC supply from PAUs, 1 Phase AC supply from UPS Rack and 1 Phase AC supply from the ship ACH will feed the Radar electronics (AAG, CPR, PCR, and TCU), Engineering console and other accessories after conditioning through EDR. It features digital panel meters, status indicators, and critical safety interlocks.\nSubsystem: EDR",
+          "source_file": "EDR/data.json",
+          "_raw_source_file": "EDR/data.json",
+          "folder": "EDR",
+          "doc_type": "subsystem_data",
+          "subsystem": "EDR",
+          "unit_type": "section",
+          "unit_number": "description",
+          "distance": 0.3892419934272766,
+          "hybrid_score": 0.7883500456809998,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "quality-035",
+        "question": "WHAT IS EDR?",
+        "category": "subsystem_function",
+        "entity": "EDR",
+        "source": "EDR/data.json",
+        "expected_text": "description:",
+        "answer_enabled": false
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.229,
+      "chunks": [
+        {
+          "text": "description: The Energy Distribution Rack (EDR) is the central power management and distribution unit for the 3D-ASR system. It consists of safety switch gears (circuit breakers, contactors, filters, indicators, etc.) and control logic. It distributes Power to the Radar subsystems: 3 Phase AC supply from PAUs, 1 Phase AC supply from UPS Rack and 1 Phase AC supply from the ship ACH will feed the Radar electronics (AAG, CPR, PCR, and TCU), Engineering console and other accessories after conditioning through EDR. It features digital panel meters, status indicators, and critical safety interlocks.\nSubsystem: EDR",
+          "source_file": "EDR/data.json",
+          "_raw_source_file": "EDR/data.json",
+          "folder": "EDR",
+          "doc_type": "subsystem_data",
+          "subsystem": "EDR",
+          "unit_type": "section",
+          "unit_number": "description",
+          "distance": 0.3802122473716736,
+          "hybrid_score": 0.7948514819145203,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Source-derived, not SME-certified.",
+    "Lexical/numeric checks do not prove every technical relationship.",
+    "A safe refusal is reported separately from a substantive supported answer."
+  ],
+  "summary": {
+    "cases": 35,
+    "retrieval_checks_passed": 31,
+    "answer_cases": 10,
+    "technical_fallbacks": 0,
+    "refusals": 0
+  }
+}

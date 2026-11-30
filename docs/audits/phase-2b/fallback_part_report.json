@@ -1,0 +1,3349 @@
+{
+  "summary": {
+    "faults_with_guides": 203,
+    "steps": 1211,
+    "fallback_steps": 104,
+    "fallback_faults": 44,
+    "catalog_match": {
+      "machine_part": 104
+    },
+    "animation_possible_steps": 0,
+    "fallback_targets": [
+      {
+        "machine": "PCR",
+        "part": "SCG",
+        "steps": 26
+      },
+      {
+        "machine": "PCR",
+        "part": "RXU",
+        "steps": 24
+      },
+      {
+        "machine": "PCR",
+        "part": "SICU",
+        "steps": 18
+      },
+      {
+        "machine": "AAG",
+        "part": "Spine",
+        "steps": 12
+      },
+      {
+        "machine": "ADPG",
+        "part": "Humidity indicator",
+        "steps": 6
+      },
+      {
+        "machine": "ADPG",
+        "part": "fan module",
+        "steps": 6
+      },
+      {
+        "machine": "EC",
+        "part": "Monitor",
+        "steps": 4
+      },
+      {
+        "machine": "PCR",
+        "part": "RPG",
+        "steps": 4
+      },
+      {
+        "machine": "PAU",
+        "part": "MCCB",
+        "steps": 2
+      },
+      {
+        "machine": "UPS",
+        "part": "UPS OP",
+        "steps": 2
+      }
+    ],
+    "fault_001_fallback_steps": 0
+  },
+  "per_fault": [
+    {
+      "fault_id": "aag_003",
+      "steps": [
+        2
+      ],
+      "fallback_part": "Spine"
+    },
+    {
+      "fault_id": "aag_005",
+      "steps": [
+        1,
+        2,
+        5,
+        7,
+        8
+      ],
+      "fallback_part": "Spine"
+    },
+    {
+      "fault_id": "aag_015",
+      "steps": [
+        2
+      ],
+      "fallback_part": "Spine"
+    },
+    {
+      "fault_id": "aag_017",
+      "steps": [
+        1,
+        2,
+        5,
+        7,
+        8
+      ],
+      "fallback_part": "Spine"
+    },
+    {
+      "fault_id": "adpg_004",
+      "steps": [
+        3,
+        6,
+        7
+      ],
+      "fallback_part": "Humidity indicator"
+    },
+    {
+      "fault_id": "adpg_005",
+      "steps": [
+        3,
+        6,
+        7
+      ],
+      "fallback_part": "fan module"
+    },
+    {
+      "fault_id": "adpg_014",
+      "steps": [
+        3,
+        6,
+        7
+      ],
+      "fallback_part": "Humidity indicator"
+    },
+    {
+      "fault_id": "adpg_015",
+      "steps": [
+        3,
+        6,
+        7
+      ],
+      "fallback_part": "fan module"
+    },
+    {
+      "fault_id": "ec_005",
+      "steps": [
+        1,
+        2
+      ],
+      "fallback_part": "Monitor"
+    },
+    {
+      "fault_id": "ec_015",
+      "steps": [
+        1,
+        2
+      ],
+      "fallback_part": "Monitor"
+    },
+    {
+      "fault_id": "pau_010",
+      "steps": [
+        2
+      ],
+      "fallback_part": "MCCB"
+    },
+    {
+      "fault_id": "pau_021",
+      "steps": [
+        2
+      ],
+      "fallback_part": "MCCB"
+    },
+    {
+      "fault_id": "pcr_004",
+      "steps": [
+        1,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        12,
+        13,
+        15,
+        16,
+        17
+      ],
+      "fallback_part": "RXU"
+    },
+    {
+      "fault_id": "pcr_005",
+      "steps": [
+        1,
+        3,
+        6,
+        7,
+        9,
+        12,
+        14,
+        15,
+        16
+      ],
+      "fallback_part": "SICU"
+    },
+    {
+      "fault_id": "pcr_009",
+      "steps": [
+        1,
+        2
+      ],
+      "fallback_part": "SCG"
+    },
+    {
+      "fault_id": "pcr_011",
+      "steps": [
+        2
+      ],
+      "fallback_part": "SCG"
+    },
+    {
+      "fault_id": "pcr_012",
+      "steps": [
+        2
+      ],
+      "fallback_part": "SCG"
+    },
+    {
+      "fault_id": "pcr_013",
+      "steps": [
+        2
+      ],
+      "fallback_part": "SCG"
+    },
+    {
+      "fault_id": "pcr_014",
+      "steps": [
+        2
+      ],
+      "fallback_part": "SCG"
+    },
+    {
+      "fault_id": "pcr_015",
+      "steps": [
+        2
+      ],
+      "fallback_part": "SCG"
+    },
+    {
+      "fault_id": "pcr_016",
+      "steps": [
+        1,
+        2
+      ],
+      "fallback_part": "RPG"
+    },
+    {
+      "fault_id": "pcr_017",
+      "steps": [
+        2
+      ],
+      "fallback_part": "SCG"
+    },
+    {
+      "fault_id": "pcr_018",
+      "steps": [
+        2
+      ],
+      "fallback_part": "SCG"
+    },
+    {
+      "fault_id": "pcr_019",
+      "steps": [
+        2
+      ],
+      "fallback_part": "SCG"
+    },
+    {
+      "fault_id": "pcr_020",
+      "steps": [
+        2
+      ],
+      "fallback_part": "SCG"
+    },
+    {
+      "fault_id": "pcr_021",
+      "steps": [
+        2
+      ],
+      "fallback_part": "SCG"
+    },
+    {
+      "fault_id": "pcr_022",
+      "steps": [
+        2
+      ],
+      "fallback_part": "SCG"
+    },
+    {
+      "fault_id": "pcr_026",
+      "steps": [
+        1,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        12,
+        13,
+        15,
+        16,
+        17
+      ],
+      "fallback_part": "RXU"
+    },
+    {
+      "fault_id": "pcr_027",
+      "steps": [
+        1,
+        3,
+        6,
+        7,
+        9,
+        12,
+        14,
+        15,
+        16
+      ],
+      "fallback_part": "SICU"
+    },
+    {
+      "fault_id": "pcr_031",
+      "steps": [
+        1,
+        2
+      ],
+      "fallback_part": "SCG"
+    },
+    {
+      "fault_id": "pcr_033",
+      "steps": [
+        2
+      ],
+      "fallback_part": "SCG"
+    },
+    {
+      "fault_id": "pcr_034",
+      "steps": [
+        2
+      ],
+      "fallback_part": "SCG"
+    },
+    {
+      "fault_id": "pcr_035",
+      "steps": [
+        2
+      ],
+      "fallback_part": "SCG"
+    },
+    {
+      "fault_id": "pcr_036",
+      "steps": [
+        2
+      ],
+      "fallback_part": "SCG"
+    },
+    {
+      "fault_id": "pcr_037",
+      "steps": [
+        2
+      ],
+      "fallback_part": "SCG"
+    },
+    {
+      "fault_id": "pcr_038",
+      "steps": [
+        1,
+        2
+      ],
+      "fallback_part": "RPG"
+    },
+    {
+      "fault_id": "pcr_039",
+      "steps": [
+        2
+      ],
+      "fallback_part": "SCG"
+    },
+    {
+      "fault_id": "pcr_040",
+      "steps": [
+        2
+      ],
+      "fallback_part": "SCG"
+    },
+    {
+      "fault_id": "pcr_041",
+      "steps": [
+        2
+      ],
+      "fallback_part": "SCG"
+    },
+    {
+      "fault_id": "pcr_042",
+      "steps": [
+        2
+      ],
+      "fallback_part": "SCG"
+    },
+    {
+      "fault_id": "pcr_043",
+      "steps": [
+        2
+      ],
+      "fallback_part": "SCG"
+    },
+    {
+      "fault_id": "pcr_044",
+      "steps": [
+        2
+      ],
+      "fallback_part": "SCG"
+    },
+    {
+      "fault_id": "ups_007",
+      "steps": [
+        2
+      ],
+      "fallback_part": "UPS OP"
+    },
+    {
+      "fault_id": "ups_016",
+      "steps": [
+        2
+      ],
+      "fallback_part": "UPS OP"
+    }
+  ],
+  "steps": [
+    {
+      "fault_id": "aag_003",
+      "fault_name": "Spine Locking System Mechanism Inspection",
+      "related_alarm": "Spine Locking System Mechanism Inspection",
+      "step_number": 2,
+      "instruction": "Next, visually examine all mechanism elements of the locking system to check they are in good condition without oxidation or damage.",
+      "default_machine": "AAG",
+      "fallback_part": "Spine",
+      "fallback_source_term": "Spine",
+      "emitted": {
+        "machine": "AAG",
+        "part": "Spine",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "Spine",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "AAG loaded; Spine outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "aag_005",
+      "fault_name": "Inspection of Spine Lights",
+      "related_alarm": "Inspection of Spine Lights",
+      "step_number": 1,
+      "instruction": "First, stop antenna usage.",
+      "default_machine": "AAG",
+      "fallback_part": "Spine",
+      "fallback_source_term": "Spine",
+      "emitted": {
+        "machine": "AAG",
+        "part": "Spine",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "Spine",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "AAG loaded; Spine outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "aag_005",
+      "fault_name": "Inspection of Spine Lights",
+      "related_alarm": "Inspection of Spine Lights",
+      "step_number": 2,
+      "instruction": "Next, remove interlock key.",
+      "default_machine": "AAG",
+      "fallback_part": "Spine",
+      "fallback_source_term": "Spine",
+      "emitted": {
+        "machine": "AAG",
+        "part": "Spine",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "Spine",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "AAG loaded; Spine outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "aag_005",
+      "fault_name": "Inspection of Spine Lights",
+      "related_alarm": "Inspection of Spine Lights",
+      "step_number": 5,
+      "instruction": "Next, set breakers to OFF.",
+      "default_machine": "AAG",
+      "fallback_part": "Spine",
+      "fallback_source_term": "Spine",
+      "emitted": {
+        "machine": "AAG",
+        "part": "Spine",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "Spine",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "AAG loaded; Spine outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "aag_005",
+      "fault_name": "Inspection of Spine Lights",
+      "related_alarm": "Inspection of Spine Lights",
+      "step_number": 7,
+      "instruction": "Next, if a light is defective, replace it.",
+      "default_machine": "AAG",
+      "fallback_part": "Spine",
+      "fallback_source_term": "Spine",
+      "emitted": {
+        "machine": "AAG",
+        "part": "Spine",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "Spine",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "AAG loaded; Spine outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "aag_005",
+      "fault_name": "Inspection of Spine Lights",
+      "related_alarm": "Inspection of Spine Lights",
+      "step_number": 8,
+      "instruction": "Finally, restore breakers to ON.",
+      "default_machine": "AAG",
+      "fallback_part": "Spine",
+      "fallback_source_term": "Spine",
+      "emitted": {
+        "machine": "AAG",
+        "part": "Spine",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "Spine",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "AAG loaded; Spine outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "adpg_004",
+      "fault_name": "Humidity Indicator Replacement",
+      "related_alarm": "Humidity Indicator Replacement",
+      "step_number": 3,
+      "instruction": "Next, remove compressor (if required for access).",
+      "default_machine": "ADPG",
+      "fallback_part": "Humidity indicator",
+      "fallback_source_term": "Humidity indicator",
+      "emitted": {
+        "machine": "ADPG",
+        "part": "Humidity indicator",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "Humidity indicator",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "ADPG loaded; Humidity indicator outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "adpg_004",
+      "fault_name": "Humidity Indicator Replacement",
+      "related_alarm": "Humidity Indicator Replacement",
+      "step_number": 6,
+      "instruction": "Next, re-install compressor if removed.",
+      "default_machine": "ADPG",
+      "fallback_part": "Humidity indicator",
+      "fallback_source_term": "Humidity indicator",
+      "emitted": {
+        "machine": "ADPG",
+        "part": "Humidity indicator",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "Humidity indicator",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "ADPG loaded; Humidity indicator outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "adpg_004",
+      "fault_name": "Humidity Indicator Replacement",
+      "related_alarm": "Humidity Indicator Replacement",
+      "step_number": 7,
+      "instruction": "Next, perform leakage test.",
+      "default_machine": "ADPG",
+      "fallback_part": "Humidity indicator",
+      "fallback_source_term": "Humidity indicator",
+      "emitted": {
+        "machine": "ADPG",
+        "part": "Humidity indicator",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "Humidity indicator",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "ADPG loaded; Humidity indicator outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "adpg_005",
+      "fault_name": "Fan Module Replacement",
+      "related_alarm": "Fan Module Replacement",
+      "step_number": 3,
+      "instruction": "Next, disconnect earth connection.",
+      "default_machine": "ADPG",
+      "fallback_part": "fan module",
+      "fallback_source_term": "fan module",
+      "emitted": {
+        "machine": "ADPG",
+        "part": "fan module",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "fan module",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "ADPG loaded; fan module outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "adpg_005",
+      "fault_name": "Fan Module Replacement",
+      "related_alarm": "Fan Module Replacement",
+      "step_number": 6,
+      "instruction": "Next, reconnect wire harness and earth connection.",
+      "default_machine": "ADPG",
+      "fallback_part": "fan module",
+      "fallback_source_term": "fan module",
+      "emitted": {
+        "machine": "ADPG",
+        "part": "fan module",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "fan module",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "ADPG loaded; fan module outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "adpg_005",
+      "fault_name": "Fan Module Replacement",
+      "related_alarm": "Fan Module Replacement",
+      "step_number": 7,
+      "instruction": "Next, fasten six screws.",
+      "default_machine": "ADPG",
+      "fallback_part": "fan module",
+      "fallback_source_term": "fan module",
+      "emitted": {
+        "machine": "ADPG",
+        "part": "fan module",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "fan module",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "ADPG loaded; fan module outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "ec_005",
+      "fault_name": "No Monitor Display (BITE: Boot Error)",
+      "related_alarm": "No Monitor Display (BITE: Boot Error)",
+      "step_number": 1,
+      "instruction": "First, re-Insert the Graphics Card.",
+      "default_machine": "EC",
+      "fallback_part": "Monitor",
+      "fallback_source_term": "Monitor",
+      "emitted": {
+        "machine": "EC",
+        "part": "Monitor",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "Monitor",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "EC loaded; Monitor outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "ec_005",
+      "fault_name": "No Monitor Display (BITE: Boot Error)",
+      "related_alarm": "No Monitor Display (BITE: Boot Error)",
+      "step_number": 2,
+      "instruction": "Finally, replace the Graphics Card.",
+      "default_machine": "EC",
+      "fallback_part": "Monitor",
+      "fallback_source_term": "Monitor",
+      "emitted": {
+        "machine": "EC",
+        "part": "Monitor",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "Monitor",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "EC loaded; Monitor outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pau_010",
+      "fault_name": "PAU I / II Tripping (Main MCCB Trips)",
+      "related_alarm": "PAU I / II Tripping (Main MCCB Trips)",
+      "step_number": 2,
+      "instruction": "Next, if earth leakage relay operates, identify reason. If mal-operating, replace relay.",
+      "default_machine": "PAU",
+      "fallback_part": "MCCB",
+      "fallback_source_term": "MCCB",
+      "emitted": {
+        "machine": "PAU",
+        "part": "MCCB",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "MCCB",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PAU loaded; MCCB outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_004",
+      "fault_name": "Receiver Unit (RXU) Replacement",
+      "related_alarm": "Receiver Unit (RXU) Replacement",
+      "step_number": 1,
+      "instruction": "First, stop Antenna, Remove Key.",
+      "default_machine": "PCR",
+      "fallback_part": "RXU",
+      "fallback_source_term": "RXU",
+      "emitted": {
+        "machine": "PCR",
+        "part": "RXU",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "RXU",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; RXU outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_004",
+      "fault_name": "Receiver Unit (RXU) Replacement",
+      "related_alarm": "Receiver Unit (RXU) Replacement",
+      "step_number": 3,
+      "instruction": "Next, disconnect Power.",
+      "default_machine": "PCR",
+      "fallback_part": "RXU",
+      "fallback_source_term": "RXU",
+      "emitted": {
+        "machine": "PCR",
+        "part": "RXU",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "RXU",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; RXU outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_004",
+      "fault_name": "Receiver Unit (RXU) Replacement",
+      "related_alarm": "Receiver Unit (RXU) Replacement",
+      "step_number": 5,
+      "instruction": "Next, remove upper cap.",
+      "default_machine": "PCR",
+      "fallback_part": "RXU",
+      "fallback_source_term": "RXU",
+      "emitted": {
+        "machine": "PCR",
+        "part": "RXU",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "RXU",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; RXU outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_004",
+      "fault_name": "Receiver Unit (RXU) Replacement",
+      "related_alarm": "Receiver Unit (RXU) Replacement",
+      "step_number": 6,
+      "instruction": "Next, inspect EMI gasket.",
+      "default_machine": "PCR",
+      "fallback_part": "RXU",
+      "fallback_source_term": "RXU",
+      "emitted": {
+        "machine": "PCR",
+        "part": "RXU",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "RXU",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; RXU outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_004",
+      "fault_name": "Receiver Unit (RXU) Replacement",
+      "related_alarm": "Receiver Unit (RXU) Replacement",
+      "step_number": 7,
+      "instruction": "Next, perform SDD (Diagnostic).",
+      "default_machine": "PCR",
+      "fallback_part": "RXU",
+      "fallback_source_term": "RXU",
+      "emitted": {
+        "machine": "PCR",
+        "part": "RXU",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "RXU",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; RXU outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_004",
+      "fault_name": "Receiver Unit (RXU) Replacement",
+      "related_alarm": "Receiver Unit (RXU) Replacement",
+      "step_number": 8,
+      "instruction": "Next, disconnect SMA connectors (J1, J3, J11, J12, J13, J7, J8).",
+      "default_machine": "PCR",
+      "fallback_part": "RXU",
+      "fallback_source_term": "RXU",
+      "emitted": {
+        "machine": "PCR",
+        "part": "RXU",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "RXU",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; RXU outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_004",
+      "fault_name": "Receiver Unit (RXU) Replacement",
+      "related_alarm": "Receiver Unit (RXU) Replacement",
+      "step_number": 9,
+      "instruction": "Next, loosen 2 screws.",
+      "default_machine": "PCR",
+      "fallback_part": "RXU",
+      "fallback_source_term": "RXU",
+      "emitted": {
+        "machine": "PCR",
+        "part": "RXU",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "RXU",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; RXU outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_004",
+      "fault_name": "Receiver Unit (RXU) Replacement",
+      "related_alarm": "Receiver Unit (RXU) Replacement",
+      "step_number": 12,
+      "instruction": "Next, tighten screws.",
+      "default_machine": "PCR",
+      "fallback_part": "RXU",
+      "fallback_source_term": "RXU",
+      "emitted": {
+        "machine": "PCR",
+        "part": "RXU",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "RXU",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; RXU outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_004",
+      "fault_name": "Receiver Unit (RXU) Replacement",
+      "related_alarm": "Receiver Unit (RXU) Replacement",
+      "step_number": 13,
+      "instruction": "Next, reconnect SMA connectors (1NM).",
+      "default_machine": "PCR",
+      "fallback_part": "RXU",
+      "fallback_source_term": "RXU",
+      "emitted": {
+        "machine": "PCR",
+        "part": "RXU",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "RXU",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; RXU outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_004",
+      "fault_name": "Receiver Unit (RXU) Replacement",
+      "related_alarm": "Receiver Unit (RXU) Replacement",
+      "step_number": 15,
+      "instruction": "Next, power ON.",
+      "default_machine": "PCR",
+      "fallback_part": "RXU",
+      "fallback_source_term": "RXU",
+      "emitted": {
+        "machine": "PCR",
+        "part": "RXU",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "RXU",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; RXU outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_004",
+      "fault_name": "Receiver Unit (RXU) Replacement",
+      "related_alarm": "Receiver Unit (RXU) Replacement",
+      "step_number": 16,
+      "instruction": "Next, start Rotation.",
+      "default_machine": "PCR",
+      "fallback_part": "RXU",
+      "fallback_source_term": "RXU",
+      "emitted": {
+        "machine": "PCR",
+        "part": "RXU",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "RXU",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; RXU outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_004",
+      "fault_name": "Receiver Unit (RXU) Replacement",
+      "related_alarm": "Receiver Unit (RXU) Replacement",
+      "step_number": 17,
+      "instruction": "Finally, check failure display.",
+      "default_machine": "PCR",
+      "fallback_part": "RXU",
+      "fallback_source_term": "RXU",
+      "emitted": {
+        "machine": "PCR",
+        "part": "RXU",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "RXU",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; RXU outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_005",
+      "fault_name": "Synchronism and Interface Control Unit (SICU) Replacement",
+      "related_alarm": "Synchronism and Interface Control Unit (SICU) Replacement",
+      "step_number": 1,
+      "instruction": "First, stop Antenna, Remove Key.",
+      "default_machine": "PCR",
+      "fallback_part": "SICU",
+      "fallback_source_term": "SICU",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SICU",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SICU",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SICU outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_005",
+      "fault_name": "Synchronism and Interface Control Unit (SICU) Replacement",
+      "related_alarm": "Synchronism and Interface Control Unit (SICU) Replacement",
+      "step_number": 3,
+      "instruction": "Next, disconnect Power.",
+      "default_machine": "PCR",
+      "fallback_part": "SICU",
+      "fallback_source_term": "SICU",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SICU",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SICU",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SICU outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_005",
+      "fault_name": "Synchronism and Interface Control Unit (SICU) Replacement",
+      "related_alarm": "Synchronism and Interface Control Unit (SICU) Replacement",
+      "step_number": 6,
+      "instruction": "Next, remove upper cap.",
+      "default_machine": "PCR",
+      "fallback_part": "SICU",
+      "fallback_source_term": "SICU",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SICU",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SICU",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SICU outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_005",
+      "fault_name": "Synchronism and Interface Control Unit (SICU) Replacement",
+      "related_alarm": "Synchronism and Interface Control Unit (SICU) Replacement",
+      "step_number": 7,
+      "instruction": "Next, inspect EMI gasket.",
+      "default_machine": "PCR",
+      "fallback_part": "SICU",
+      "fallback_source_term": "SICU",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SICU",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SICU",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SICU outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_005",
+      "fault_name": "Synchronism and Interface Control Unit (SICU) Replacement",
+      "related_alarm": "Synchronism and Interface Control Unit (SICU) Replacement",
+      "step_number": 9,
+      "instruction": "Next, loosen 2 screws.",
+      "default_machine": "PCR",
+      "fallback_part": "SICU",
+      "fallback_source_term": "SICU",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SICU",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SICU",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SICU outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_005",
+      "fault_name": "Synchronism and Interface Control Unit (SICU) Replacement",
+      "related_alarm": "Synchronism and Interface Control Unit (SICU) Replacement",
+      "step_number": 12,
+      "instruction": "Next, tighten screws.",
+      "default_machine": "PCR",
+      "fallback_part": "SICU",
+      "fallback_source_term": "SICU",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SICU",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SICU",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SICU outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_005",
+      "fault_name": "Synchronism and Interface Control Unit (SICU) Replacement",
+      "related_alarm": "Synchronism and Interface Control Unit (SICU) Replacement",
+      "step_number": 14,
+      "instruction": "Next, power ON.",
+      "default_machine": "PCR",
+      "fallback_part": "SICU",
+      "fallback_source_term": "SICU",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SICU",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SICU",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SICU outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_005",
+      "fault_name": "Synchronism and Interface Control Unit (SICU) Replacement",
+      "related_alarm": "Synchronism and Interface Control Unit (SICU) Replacement",
+      "step_number": 15,
+      "instruction": "Next, check ACT/SI2 Green LEDs.",
+      "default_machine": "PCR",
+      "fallback_part": "SICU",
+      "fallback_source_term": "SICU",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SICU",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SICU",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SICU outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_005",
+      "fault_name": "Synchronism and Interface Control Unit (SICU) Replacement",
+      "related_alarm": "Synchronism and Interface Control Unit (SICU) Replacement",
+      "step_number": 16,
+      "instruction": "Finally, start Rotation.",
+      "default_machine": "PCR",
+      "fallback_part": "SICU",
+      "fallback_source_term": "SICU",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SICU",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SICU",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SICU outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_009",
+      "fault_name": "SCG DSC FIFO Failure (BITE Critical)",
+      "related_alarm": "SCG DSC FIFO Failure (BITE Critical)",
+      "step_number": 1,
+      "instruction": "First, clean and re-insert GPB and DSC.",
+      "default_machine": "PCR",
+      "fallback_part": "SCG",
+      "fallback_source_term": "SCG",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SCG",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SCG",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SCG outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_009",
+      "fault_name": "SCG DSC FIFO Failure (BITE Critical)",
+      "related_alarm": "SCG DSC FIFO Failure (BITE Critical)",
+      "step_number": 2,
+      "instruction": "Finally, replace cards if faulty.",
+      "default_machine": "PCR",
+      "fallback_part": "SCG",
+      "fallback_source_term": "SCG",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SCG",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SCG",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SCG outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_011",
+      "fault_name": "SCG IFAU Power Supply Failure (BITE Critical)",
+      "related_alarm": "SCG IFAU Power Supply Failure (BITE Critical)",
+      "step_number": 2,
+      "instruction": "Finally, replace cards if faulty.",
+      "default_machine": "PCR",
+      "fallback_part": "SCG",
+      "fallback_source_term": "SCG",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SCG",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SCG",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SCG outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_012",
+      "fault_name": "SCG FUCU Power Supply Failure (BITE Critical)",
+      "related_alarm": "SCG FUCU Power Supply Failure (BITE Critical)",
+      "step_number": 2,
+      "instruction": "Finally, replace cards if faulty.",
+      "default_machine": "PCR",
+      "fallback_part": "SCG",
+      "fallback_source_term": "SCG",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SCG",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SCG",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SCG outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_013",
+      "fault_name": "SCG RFOU Power Supply Failure (BITE Critical)",
+      "related_alarm": "SCG RFOU Power Supply Failure (BITE Critical)",
+      "step_number": 2,
+      "instruction": "Finally, replace cards if faulty.",
+      "default_machine": "PCR",
+      "fallback_part": "SCG",
+      "fallback_source_term": "SCG",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SCG",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SCG",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SCG outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_014",
+      "fault_name": "SCG LOSU Power Supply Failure (BITE Critical)",
+      "related_alarm": "SCG LOSU Power Supply Failure (BITE Critical)",
+      "step_number": 2,
+      "instruction": "Finally, replace cards if faulty.",
+      "default_machine": "PCR",
+      "fallback_part": "SCG",
+      "fallback_source_term": "SCG",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SCG",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SCG",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SCG outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_015",
+      "fault_name": "SCG Power Supply Failure (BITE Critical)",
+      "related_alarm": "SCG Power Supply Failure (BITE Critical)",
+      "step_number": 2,
+      "instruction": "Finally, replace cards if faulty.",
+      "default_machine": "PCR",
+      "fallback_part": "SCG",
+      "fallback_source_term": "SCG",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SCG",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SCG",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SCG outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_016",
+      "fault_name": "RPG Power Supply Failure (BITE Critical)",
+      "related_alarm": "RPG Power Supply Failure (BITE Critical)",
+      "step_number": 1,
+      "instruction": "First, clean and re-insert RCU, RSGSA, and GPB.",
+      "default_machine": "PCR",
+      "fallback_part": "RPG",
+      "fallback_source_term": "RPG",
+      "emitted": {
+        "machine": "PCR",
+        "part": "RPG",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "RPG",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; RPG outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_016",
+      "fault_name": "RPG Power Supply Failure (BITE Critical)",
+      "related_alarm": "RPG Power Supply Failure (BITE Critical)",
+      "step_number": 2,
+      "instruction": "Finally, replace cards if faulty.",
+      "default_machine": "PCR",
+      "fallback_part": "RPG",
+      "fallback_source_term": "RPG",
+      "emitted": {
+        "machine": "PCR",
+        "part": "RPG",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "RPG",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; RPG outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_017",
+      "fault_name": "SCG IFAU Comm Failure (BITE Critical)",
+      "related_alarm": "SCG IFAU Comm Failure (BITE Critical)",
+      "step_number": 2,
+      "instruction": "Finally, replace cards if faulty.",
+      "default_machine": "PCR",
+      "fallback_part": "SCG",
+      "fallback_source_term": "SCG",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SCG",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SCG",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SCG outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_018",
+      "fault_name": "SCG FUCU Comm Failure (BITE Critical)",
+      "related_alarm": "SCG FUCU Comm Failure (BITE Critical)",
+      "step_number": 2,
+      "instruction": "Finally, replace cards if faulty.",
+      "default_machine": "PCR",
+      "fallback_part": "SCG",
+      "fallback_source_term": "SCG",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SCG",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SCG",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SCG outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_019",
+      "fault_name": "SCG RFOU Comm Failure (BITE Critical)",
+      "related_alarm": "SCG RFOU Comm Failure (BITE Critical)",
+      "step_number": 2,
+      "instruction": "Finally, replace cards if faulty.",
+      "default_machine": "PCR",
+      "fallback_part": "SCG",
+      "fallback_source_term": "SCG",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SCG",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SCG",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SCG outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_020",
+      "fault_name": "SCG LOSU Comm Failure (BITE Critical)",
+      "related_alarm": "SCG LOSU Comm Failure (BITE Critical)",
+      "step_number": 2,
+      "instruction": "Finally, replace cards if faulty.",
+      "default_machine": "PCR",
+      "fallback_part": "SCG",
+      "fallback_source_term": "SCG",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SCG",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SCG",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SCG outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_021",
+      "fault_name": "SCG ECBU RPG Serial Comm Failure (BITE Critical)",
+      "related_alarm": "SCG ECBU RPG Serial Comm Failure (BITE Critical)",
+      "step_number": 2,
+      "instruction": "Finally, replace cards if faulty.",
+      "default_machine": "PCR",
+      "fallback_part": "SCG",
+      "fallback_source_term": "SCG",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SCG",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SCG",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SCG outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_022",
+      "fault_name": "SCG LJF Reception Failure (BITE Critical)",
+      "related_alarm": "SCG LJF Reception Failure (BITE Critical)",
+      "step_number": 2,
+      "instruction": "Finally, replace cards if faulty.",
+      "default_machine": "PCR",
+      "fallback_part": "SCG",
+      "fallback_source_term": "SCG",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SCG",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SCG",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SCG outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "ups_007",
+      "fault_name": "UPS Output Not Available (UPS O/p LED OFF)",
+      "related_alarm": "UPS Output Not Available (UPS O/p LED OFF)",
+      "step_number": 2,
+      "instruction": "Finally, bypass UPS to continue operation (without backup).",
+      "default_machine": "UPS",
+      "fallback_part": "UPS OP",
+      "fallback_source_term": "UPS OP",
+      "emitted": {
+        "machine": "UPS",
+        "part": "UPS OP",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "UPS OP",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "UPS loaded; UPS OP outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "aag_015",
+      "fault_name": "Spine Locking System Mechanism Inspection",
+      "related_alarm": "Spine Locking System Mechanism Inspection",
+      "step_number": 2,
+      "instruction": "Next, visually examine all mechanism elements of the locking system to check they are in good condition without oxidation or damage.",
+      "default_machine": "AAG",
+      "fallback_part": "Spine",
+      "fallback_source_term": "Spine",
+      "emitted": {
+        "machine": "AAG",
+        "part": "Spine",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "Spine",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "AAG loaded; Spine outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "aag_017",
+      "fault_name": "Inspection of Spine Lights",
+      "related_alarm": "Inspection of Spine Lights",
+      "step_number": 1,
+      "instruction": "First, stop antenna usage.",
+      "default_machine": "AAG",
+      "fallback_part": "Spine",
+      "fallback_source_term": "Spine",
+      "emitted": {
+        "machine": "AAG",
+        "part": "Spine",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "Spine",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "AAG loaded; Spine outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "aag_017",
+      "fault_name": "Inspection of Spine Lights",
+      "related_alarm": "Inspection of Spine Lights",
+      "step_number": 2,
+      "instruction": "Next, remove interlock key.",
+      "default_machine": "AAG",
+      "fallback_part": "Spine",
+      "fallback_source_term": "Spine",
+      "emitted": {
+        "machine": "AAG",
+        "part": "Spine",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "Spine",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "AAG loaded; Spine outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "aag_017",
+      "fault_name": "Inspection of Spine Lights",
+      "related_alarm": "Inspection of Spine Lights",
+      "step_number": 5,
+      "instruction": "Next, set breakers to OFF.",
+      "default_machine": "AAG",
+      "fallback_part": "Spine",
+      "fallback_source_term": "Spine",
+      "emitted": {
+        "machine": "AAG",
+        "part": "Spine",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "Spine",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "AAG loaded; Spine outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "aag_017",
+      "fault_name": "Inspection of Spine Lights",
+      "related_alarm": "Inspection of Spine Lights",
+      "step_number": 7,
+      "instruction": "Next, if a light is defective, replace it.",
+      "default_machine": "AAG",
+      "fallback_part": "Spine",
+      "fallback_source_term": "Spine",
+      "emitted": {
+        "machine": "AAG",
+        "part": "Spine",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "Spine",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "AAG loaded; Spine outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "aag_017",
+      "fault_name": "Inspection of Spine Lights",
+      "related_alarm": "Inspection of Spine Lights",
+      "step_number": 8,
+      "instruction": "Finally, restore breakers to ON.",
+      "default_machine": "AAG",
+      "fallback_part": "Spine",
+      "fallback_source_term": "Spine",
+      "emitted": {
+        "machine": "AAG",
+        "part": "Spine",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "Spine",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "AAG loaded; Spine outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "adpg_014",
+      "fault_name": "Humidity Indicator Replacement",
+      "related_alarm": "Humidity Indicator Replacement",
+      "step_number": 3,
+      "instruction": "Next, remove compressor (if required for access).",
+      "default_machine": "ADPG",
+      "fallback_part": "Humidity indicator",
+      "fallback_source_term": "Humidity indicator",
+      "emitted": {
+        "machine": "ADPG",
+        "part": "Humidity indicator",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "Humidity indicator",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "ADPG loaded; Humidity indicator outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "adpg_014",
+      "fault_name": "Humidity Indicator Replacement",
+      "related_alarm": "Humidity Indicator Replacement",
+      "step_number": 6,
+      "instruction": "Next, re-install compressor if removed.",
+      "default_machine": "ADPG",
+      "fallback_part": "Humidity indicator",
+      "fallback_source_term": "Humidity indicator",
+      "emitted": {
+        "machine": "ADPG",
+        "part": "Humidity indicator",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "Humidity indicator",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "ADPG loaded; Humidity indicator outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "adpg_014",
+      "fault_name": "Humidity Indicator Replacement",
+      "related_alarm": "Humidity Indicator Replacement",
+      "step_number": 7,
+      "instruction": "Next, perform leakage test.",
+      "default_machine": "ADPG",
+      "fallback_part": "Humidity indicator",
+      "fallback_source_term": "Humidity indicator",
+      "emitted": {
+        "machine": "ADPG",
+        "part": "Humidity indicator",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "Humidity indicator",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "ADPG loaded; Humidity indicator outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "adpg_015",
+      "fault_name": "Fan Module Replacement",
+      "related_alarm": "Fan Module Replacement",
+      "step_number": 3,
+      "instruction": "Next, disconnect earth connection.",
+      "default_machine": "ADPG",
+      "fallback_part": "fan module",
+      "fallback_source_term": "fan module",
+      "emitted": {
+        "machine": "ADPG",
+        "part": "fan module",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "fan module",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "ADPG loaded; fan module outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "adpg_015",
+      "fault_name": "Fan Module Replacement",
+      "related_alarm": "Fan Module Replacement",
+      "step_number": 6,
+      "instruction": "Next, reconnect wire harness and earth connection.",
+      "default_machine": "ADPG",
+      "fallback_part": "fan module",
+      "fallback_source_term": "fan module",
+      "emitted": {
+        "machine": "ADPG",
+        "part": "fan module",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "fan module",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "ADPG loaded; fan module outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "adpg_015",
+      "fault_name": "Fan Module Replacement",
+      "related_alarm": "Fan Module Replacement",
+      "step_number": 7,
+      "instruction": "Next, fasten six screws.",
+      "default_machine": "ADPG",
+      "fallback_part": "fan module",
+      "fallback_source_term": "fan module",
+      "emitted": {
+        "machine": "ADPG",
+        "part": "fan module",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "fan module",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "ADPG loaded; fan module outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "ec_015",
+      "fault_name": "No Monitor Display (BITE: Boot Error)",
+      "related_alarm": "No Monitor Display (BITE: Boot Error)",
+      "step_number": 1,
+      "instruction": "First, re-Insert the Graphics Card.",
+      "default_machine": "EC",
+      "fallback_part": "Monitor",
+      "fallback_source_term": "Monitor",
+      "emitted": {
+        "machine": "EC",
+        "part": "Monitor",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "Monitor",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "EC loaded; Monitor outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "ec_015",
+      "fault_name": "No Monitor Display (BITE: Boot Error)",
+      "related_alarm": "No Monitor Display (BITE: Boot Error)",
+      "step_number": 2,
+      "instruction": "Finally, replace the Graphics Card.",
+      "default_machine": "EC",
+      "fallback_part": "Monitor",
+      "fallback_source_term": "Monitor",
+      "emitted": {
+        "machine": "EC",
+        "part": "Monitor",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "Monitor",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "EC loaded; Monitor outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pau_021",
+      "fault_name": "PAU I / II Tripping (Main MCCB Trips)",
+      "related_alarm": "PAU I / II Tripping (Main MCCB Trips)",
+      "step_number": 2,
+      "instruction": "Next, if earth leakage relay operates, identify reason. If mal-operating, replace relay.",
+      "default_machine": "PAU",
+      "fallback_part": "MCCB",
+      "fallback_source_term": "MCCB",
+      "emitted": {
+        "machine": "PAU",
+        "part": "MCCB",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "MCCB",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PAU loaded; MCCB outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_026",
+      "fault_name": "Receiver Unit (RXU) Replacement",
+      "related_alarm": "Receiver Unit (RXU) Replacement",
+      "step_number": 1,
+      "instruction": "First, stop Antenna, Remove Key.",
+      "default_machine": "PCR",
+      "fallback_part": "RXU",
+      "fallback_source_term": "RXU",
+      "emitted": {
+        "machine": "PCR",
+        "part": "RXU",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "RXU",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; RXU outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_026",
+      "fault_name": "Receiver Unit (RXU) Replacement",
+      "related_alarm": "Receiver Unit (RXU) Replacement",
+      "step_number": 3,
+      "instruction": "Next, disconnect Power.",
+      "default_machine": "PCR",
+      "fallback_part": "RXU",
+      "fallback_source_term": "RXU",
+      "emitted": {
+        "machine": "PCR",
+        "part": "RXU",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "RXU",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; RXU outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_026",
+      "fault_name": "Receiver Unit (RXU) Replacement",
+      "related_alarm": "Receiver Unit (RXU) Replacement",
+      "step_number": 5,
+      "instruction": "Next, remove upper cap.",
+      "default_machine": "PCR",
+      "fallback_part": "RXU",
+      "fallback_source_term": "RXU",
+      "emitted": {
+        "machine": "PCR",
+        "part": "RXU",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "RXU",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; RXU outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_026",
+      "fault_name": "Receiver Unit (RXU) Replacement",
+      "related_alarm": "Receiver Unit (RXU) Replacement",
+      "step_number": 6,
+      "instruction": "Next, inspect EMI gasket.",
+      "default_machine": "PCR",
+      "fallback_part": "RXU",
+      "fallback_source_term": "RXU",
+      "emitted": {
+        "machine": "PCR",
+        "part": "RXU",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "RXU",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; RXU outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_026",
+      "fault_name": "Receiver Unit (RXU) Replacement",
+      "related_alarm": "Receiver Unit (RXU) Replacement",
+      "step_number": 7,
+      "instruction": "Next, perform SDD (Diagnostic).",
+      "default_machine": "PCR",
+      "fallback_part": "RXU",
+      "fallback_source_term": "RXU",
+      "emitted": {
+        "machine": "PCR",
+        "part": "RXU",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "RXU",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; RXU outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_026",
+      "fault_name": "Receiver Unit (RXU) Replacement",
+      "related_alarm": "Receiver Unit (RXU) Replacement",
+      "step_number": 8,
+      "instruction": "Next, disconnect SMA connectors (J1, J3, J11, J12, J13, J7, J8).",
+      "default_machine": "PCR",
+      "fallback_part": "RXU",
+      "fallback_source_term": "RXU",
+      "emitted": {
+        "machine": "PCR",
+        "part": "RXU",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "RXU",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; RXU outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_026",
+      "fault_name": "Receiver Unit (RXU) Replacement",
+      "related_alarm": "Receiver Unit (RXU) Replacement",
+      "step_number": 9,
+      "instruction": "Next, loosen 2 screws.",
+      "default_machine": "PCR",
+      "fallback_part": "RXU",
+      "fallback_source_term": "RXU",
+      "emitted": {
+        "machine": "PCR",
+        "part": "RXU",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "RXU",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; RXU outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_026",
+      "fault_name": "Receiver Unit (RXU) Replacement",
+      "related_alarm": "Receiver Unit (RXU) Replacement",
+      "step_number": 12,
+      "instruction": "Next, tighten screws.",
+      "default_machine": "PCR",
+      "fallback_part": "RXU",
+      "fallback_source_term": "RXU",
+      "emitted": {
+        "machine": "PCR",
+        "part": "RXU",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "RXU",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; RXU outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_026",
+      "fault_name": "Receiver Unit (RXU) Replacement",
+      "related_alarm": "Receiver Unit (RXU) Replacement",
+      "step_number": 13,
+      "instruction": "Next, reconnect SMA connectors (1NM).",
+      "default_machine": "PCR",
+      "fallback_part": "RXU",
+      "fallback_source_term": "RXU",
+      "emitted": {
+        "machine": "PCR",
+        "part": "RXU",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "RXU",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; RXU outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_026",
+      "fault_name": "Receiver Unit (RXU) Replacement",
+      "related_alarm": "Receiver Unit (RXU) Replacement",
+      "step_number": 15,
+      "instruction": "Next, power ON.",
+      "default_machine": "PCR",
+      "fallback_part": "RXU",
+      "fallback_source_term": "RXU",
+      "emitted": {
+        "machine": "PCR",
+        "part": "RXU",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "RXU",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; RXU outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_026",
+      "fault_name": "Receiver Unit (RXU) Replacement",
+      "related_alarm": "Receiver Unit (RXU) Replacement",
+      "step_number": 16,
+      "instruction": "Next, start Rotation.",
+      "default_machine": "PCR",
+      "fallback_part": "RXU",
+      "fallback_source_term": "RXU",
+      "emitted": {
+        "machine": "PCR",
+        "part": "RXU",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "RXU",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; RXU outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_026",
+      "fault_name": "Receiver Unit (RXU) Replacement",
+      "related_alarm": "Receiver Unit (RXU) Replacement",
+      "step_number": 17,
+      "instruction": "Finally, check failure display.",
+      "default_machine": "PCR",
+      "fallback_part": "RXU",
+      "fallback_source_term": "RXU",
+      "emitted": {
+        "machine": "PCR",
+        "part": "RXU",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "RXU",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; RXU outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_027",
+      "fault_name": "Synchronism and Interface Control Unit (SICU) Replacement",
+      "related_alarm": "Synchronism and Interface Control Unit (SICU) Replacement",
+      "step_number": 1,
+      "instruction": "First, stop Antenna, Remove Key.",
+      "default_machine": "PCR",
+      "fallback_part": "SICU",
+      "fallback_source_term": "SICU",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SICU",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SICU",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SICU outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_027",
+      "fault_name": "Synchronism and Interface Control Unit (SICU) Replacement",
+      "related_alarm": "Synchronism and Interface Control Unit (SICU) Replacement",
+      "step_number": 3,
+      "instruction": "Next, disconnect Power.",
+      "default_machine": "PCR",
+      "fallback_part": "SICU",
+      "fallback_source_term": "SICU",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SICU",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SICU",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SICU outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_027",
+      "fault_name": "Synchronism and Interface Control Unit (SICU) Replacement",
+      "related_alarm": "Synchronism and Interface Control Unit (SICU) Replacement",
+      "step_number": 6,
+      "instruction": "Next, remove upper cap.",
+      "default_machine": "PCR",
+      "fallback_part": "SICU",
+      "fallback_source_term": "SICU",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SICU",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SICU",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SICU outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_027",
+      "fault_name": "Synchronism and Interface Control Unit (SICU) Replacement",
+      "related_alarm": "Synchronism and Interface Control Unit (SICU) Replacement",
+      "step_number": 7,
+      "instruction": "Next, inspect EMI gasket.",
+      "default_machine": "PCR",
+      "fallback_part": "SICU",
+      "fallback_source_term": "SICU",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SICU",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SICU",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SICU outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_027",
+      "fault_name": "Synchronism and Interface Control Unit (SICU) Replacement",
+      "related_alarm": "Synchronism and Interface Control Unit (SICU) Replacement",
+      "step_number": 9,
+      "instruction": "Next, loosen 2 screws.",
+      "default_machine": "PCR",
+      "fallback_part": "SICU",
+      "fallback_source_term": "SICU",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SICU",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SICU",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SICU outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_027",
+      "fault_name": "Synchronism and Interface Control Unit (SICU) Replacement",
+      "related_alarm": "Synchronism and Interface Control Unit (SICU) Replacement",
+      "step_number": 12,
+      "instruction": "Next, tighten screws.",
+      "default_machine": "PCR",
+      "fallback_part": "SICU",
+      "fallback_source_term": "SICU",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SICU",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SICU",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SICU outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_027",
+      "fault_name": "Synchronism and Interface Control Unit (SICU) Replacement",
+      "related_alarm": "Synchronism and Interface Control Unit (SICU) Replacement",
+      "step_number": 14,
+      "instruction": "Next, power ON.",
+      "default_machine": "PCR",
+      "fallback_part": "SICU",
+      "fallback_source_term": "SICU",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SICU",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SICU",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SICU outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_027",
+      "fault_name": "Synchronism and Interface Control Unit (SICU) Replacement",
+      "related_alarm": "Synchronism and Interface Control Unit (SICU) Replacement",
+      "step_number": 15,
+      "instruction": "Next, check ACT/SI2 Green LEDs.",
+      "default_machine": "PCR",
+      "fallback_part": "SICU",
+      "fallback_source_term": "SICU",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SICU",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SICU",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SICU outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_027",
+      "fault_name": "Synchronism and Interface Control Unit (SICU) Replacement",
+      "related_alarm": "Synchronism and Interface Control Unit (SICU) Replacement",
+      "step_number": 16,
+      "instruction": "Finally, start Rotation.",
+      "default_machine": "PCR",
+      "fallback_part": "SICU",
+      "fallback_source_term": "SICU",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SICU",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SICU",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SICU outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_031",
+      "fault_name": "SCG DSC FIFO Failure (BITE Critical)",
+      "related_alarm": "SCG DSC FIFO Failure (BITE Critical)",
+      "step_number": 1,
+      "instruction": "First, clean and re-insert GPB and DSC.",
+      "default_machine": "PCR",
+      "fallback_part": "SCG",
+      "fallback_source_term": "SCG",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SCG",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SCG",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SCG outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_031",
+      "fault_name": "SCG DSC FIFO Failure (BITE Critical)",
+      "related_alarm": "SCG DSC FIFO Failure (BITE Critical)",
+      "step_number": 2,
+      "instruction": "Finally, replace cards if faulty.",
+      "default_machine": "PCR",
+      "fallback_part": "SCG",
+      "fallback_source_term": "SCG",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SCG",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SCG",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SCG outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_033",
+      "fault_name": "SCG IFAU Power Supply Failure (BITE Critical)",
+      "related_alarm": "SCG IFAU Power Supply Failure (BITE Critical)",
+      "step_number": 2,
+      "instruction": "Finally, replace cards if faulty.",
+      "default_machine": "PCR",
+      "fallback_part": "SCG",
+      "fallback_source_term": "SCG",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SCG",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SCG",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SCG outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_034",
+      "fault_name": "SCG FUCU Power Supply Failure (BITE Critical)",
+      "related_alarm": "SCG FUCU Power Supply Failure (BITE Critical)",
+      "step_number": 2,
+      "instruction": "Finally, replace cards if faulty.",
+      "default_machine": "PCR",
+      "fallback_part": "SCG",
+      "fallback_source_term": "SCG",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SCG",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SCG",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SCG outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_035",
+      "fault_name": "SCG RFOU Power Supply Failure (BITE Critical)",
+      "related_alarm": "SCG RFOU Power Supply Failure (BITE Critical)",
+      "step_number": 2,
+      "instruction": "Finally, replace cards if faulty.",
+      "default_machine": "PCR",
+      "fallback_part": "SCG",
+      "fallback_source_term": "SCG",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SCG",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SCG",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SCG outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_036",
+      "fault_name": "SCG LOSU Power Supply Failure (BITE Critical)",
+      "related_alarm": "SCG LOSU Power Supply Failure (BITE Critical)",
+      "step_number": 2,
+      "instruction": "Finally, replace cards if faulty.",
+      "default_machine": "PCR",
+      "fallback_part": "SCG",
+      "fallback_source_term": "SCG",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SCG",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SCG",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SCG outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_037",
+      "fault_name": "SCG Power Supply Failure (BITE Critical)",
+      "related_alarm": "SCG Power Supply Failure (BITE Critical)",
+      "step_number": 2,
+      "instruction": "Finally, replace cards if faulty.",
+      "default_machine": "PCR",
+      "fallback_part": "SCG",
+      "fallback_source_term": "SCG",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SCG",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SCG",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SCG outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_038",
+      "fault_name": "RPG Power Supply Failure (BITE Critical)",
+      "related_alarm": "RPG Power Supply Failure (BITE Critical)",
+      "step_number": 1,
+      "instruction": "First, clean and re-insert RCU, RSGSA, and GPB.",
+      "default_machine": "PCR",
+      "fallback_part": "RPG",
+      "fallback_source_term": "RPG",
+      "emitted": {
+        "machine": "PCR",
+        "part": "RPG",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "RPG",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; RPG outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_038",
+      "fault_name": "RPG Power Supply Failure (BITE Critical)",
+      "related_alarm": "RPG Power Supply Failure (BITE Critical)",
+      "step_number": 2,
+      "instruction": "Finally, replace cards if faulty.",
+      "default_machine": "PCR",
+      "fallback_part": "RPG",
+      "fallback_source_term": "RPG",
+      "emitted": {
+        "machine": "PCR",
+        "part": "RPG",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "RPG",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; RPG outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_039",
+      "fault_name": "SCG IFAU Comm Failure (BITE Critical)",
+      "related_alarm": "SCG IFAU Comm Failure (BITE Critical)",
+      "step_number": 2,
+      "instruction": "Finally, replace cards if faulty.",
+      "default_machine": "PCR",
+      "fallback_part": "SCG",
+      "fallback_source_term": "SCG",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SCG",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SCG",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SCG outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_040",
+      "fault_name": "SCG FUCU Comm Failure (BITE Critical)",
+      "related_alarm": "SCG FUCU Comm Failure (BITE Critical)",
+      "step_number": 2,
+      "instruction": "Finally, replace cards if faulty.",
+      "default_machine": "PCR",
+      "fallback_part": "SCG",
+      "fallback_source_term": "SCG",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SCG",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SCG",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SCG outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_041",
+      "fault_name": "SCG RFOU Comm Failure (BITE Critical)",
+      "related_alarm": "SCG RFOU Comm Failure (BITE Critical)",
+      "step_number": 2,
+      "instruction": "Finally, replace cards if faulty.",
+      "default_machine": "PCR",
+      "fallback_part": "SCG",
+      "fallback_source_term": "SCG",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SCG",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SCG",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SCG outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_042",
+      "fault_name": "SCG LOSU Comm Failure (BITE Critical)",
+      "related_alarm": "SCG LOSU Comm Failure (BITE Critical)",
+      "step_number": 2,
+      "instruction": "Finally, replace cards if faulty.",
+      "default_machine": "PCR",
+      "fallback_part": "SCG",
+      "fallback_source_term": "SCG",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SCG",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SCG",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SCG outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_043",
+      "fault_name": "SCG ECBU RPG Serial Comm Failure (BITE Critical)",
+      "related_alarm": "SCG ECBU RPG Serial Comm Failure (BITE Critical)",
+      "step_number": 2,
+      "instruction": "Finally, replace cards if faulty.",
+      "default_machine": "PCR",
+      "fallback_part": "SCG",
+      "fallback_source_term": "SCG",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SCG",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SCG",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SCG outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "pcr_044",
+      "fault_name": "SCG LJF Reception Failure (BITE Critical)",
+      "related_alarm": "SCG LJF Reception Failure (BITE Critical)",
+      "step_number": 2,
+      "instruction": "Finally, replace cards if faulty.",
+      "default_machine": "PCR",
+      "fallback_part": "SCG",
+      "fallback_source_term": "SCG",
+      "emitted": {
+        "machine": "PCR",
+        "part": "SCG",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "SCG",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "PCR loaded; SCG outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    },
+    {
+      "fault_id": "ups_016",
+      "fault_name": "UPS Output Not Available (UPS O/p LED OFF)",
+      "related_alarm": "UPS Output Not Available (UPS O/p LED OFF)",
+      "step_number": 2,
+      "instruction": "Finally, bypass UPS to continue operation (without backup).",
+      "default_machine": "UPS",
+      "fallback_part": "UPS OP",
+      "fallback_source_term": "UPS OP",
+      "emitted": {
+        "machine": "UPS",
+        "part": "UPS OP",
+        "action": "",
+        "catalog_match": "machine_part",
+        "parts": [
+          {
+            "part": "UPS OP",
+            "action": "",
+            "catalog_match": "machine_part"
+          }
+        ]
+      },
+      "animation_possible": false,
+      "action_source": "",
+      "current_unity_result": "UPS loaded; UPS OP outlined as the step target (no animation)",
+      "proposed_provenance": "fault_context",
+      "proposed_result": "SubsystemOnly, no highlight claim, no animation (pending decision D4)"
+    }
+  ]
+}

@@ -1,0 +1,2777 @@
+{
+  "schema_version": 2,
+  "subsystems": [
+    {
+      "id": "AAG",
+      "legacy_name": "AAG",
+      "display_name": "AAG",
+      "addressable_key": "Navika.Machine.aag",
+      "components": [
+        {
+          "id": "AAG.ANTENNA_GROUP",
+          "id_status": "legacy_derived",
+          "legacy_name": "Antenna group",
+          "display_name": "Antenna group",
+          "aliases": [
+            "AAG"
+          ],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "start",
+              "aliases": []
+            },
+            {
+              "name": "stop",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "AAG.SLB",
+          "id_status": "legacy_derived",
+          "legacy_name": "SLB",
+          "display_name": "SLB",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "AAG.SPINE",
+          "id_status": "legacy_derived",
+          "legacy_name": "Spine",
+          "display_name": "Spine",
+          "aliases": [
+            "Spine Platform"
+          ],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "AAG.DOOR",
+          "id_status": "legacy_derived",
+          "legacy_name": "Door",
+          "display_name": "Door",
+          "aliases": [
+            "Spine Door"
+          ],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "AAG.IFF",
+          "id_status": "legacy_derived",
+          "legacy_name": "IFF",
+          "display_name": "IFF",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "AAG.RJSRJ",
+          "id_status": "legacy_derived",
+          "legacy_name": "RJSRJ",
+          "display_name": "RJSRJ",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "AAG.PEDESTAL",
+          "id_status": "legacy_derived",
+          "legacy_name": "Pedestal",
+          "display_name": "Pedestal",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "AAG.PEDESTAL_MOTOR",
+          "id_status": "legacy_derived",
+          "legacy_name": "Pedestal motor",
+          "display_name": "Pedestal motor",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        }
+      ]
+    },
+    {
+      "id": "ADPG",
+      "legacy_name": "ADPG",
+      "display_name": "ADPG",
+      "addressable_key": "Navika.Machine.adpg",
+      "components": [
+        {
+          "id": "ADPG.SWITCH",
+          "id_status": "legacy_derived",
+          "legacy_name": "Switch",
+          "display_name": "Switch",
+          "aliases": [
+            "SK3",
+            "Circuit breaker"
+          ],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "on",
+              "aliases": [
+                "I"
+              ]
+            },
+            {
+              "name": "off",
+              "aliases": [
+                "O"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ADPG.OUTLET_DRIED_AIR",
+          "id_status": "legacy_derived",
+          "legacy_name": "Outlet dried air",
+          "display_name": "Outlet dried air",
+          "aliases": [
+            "Hose",
+            "Hoses",
+            "Housing"
+          ],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "ADPG.SHUT_OFF_VALVES",
+          "id_status": "legacy_derived",
+          "legacy_name": "Shut-off valves",
+          "display_name": "Shut-off valves",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "connect",
+              "aliases": [
+                "install",
+                "open"
+              ]
+            },
+            {
+              "name": "disconnect",
+              "aliases": [
+                "remove",
+                "close"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ADPG.HUMIDITY_INDICATOR",
+          "id_status": "legacy_derived",
+          "legacy_name": "Humidity indicator",
+          "display_name": "Humidity indicator",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "ADPG.DIGITAL_READ_OUT",
+          "id_status": "legacy_derived",
+          "legacy_name": "Digital read-out",
+          "display_name": "Digital read-out",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "ADPG.INLET_AIR",
+          "id_status": "legacy_derived",
+          "legacy_name": "Inlet air",
+          "display_name": "Inlet air",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "ADPG.ETHERNET_RJ45",
+          "id_status": "legacy_derived",
+          "legacy_name": "Ethernet RJ45",
+          "display_name": "Ethernet RJ45",
+          "aliases": [
+            "Ethernet"
+          ],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "ADPG.COVER",
+          "id_status": "legacy_derived",
+          "legacy_name": "Cover",
+          "display_name": "Cover",
+          "aliases": [
+            "front cover",
+            "front cover panel"
+          ],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "remove",
+              "aliases": []
+            },
+            {
+              "name": "Close",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "ADPG.FAN",
+          "id_status": "legacy_derived",
+          "legacy_name": "Fan",
+          "display_name": "Fan",
+          "aliases": [
+            "fan electrical"
+          ],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "ADPG.FAN_MODULE",
+          "id_status": "legacy_derived",
+          "legacy_name": "fan module",
+          "display_name": "fan module",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "remove",
+              "aliases": []
+            },
+            {
+              "name": "install",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "ADPG.C1",
+          "id_status": "legacy_derived",
+          "legacy_name": "C1",
+          "display_name": "C1",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "connect",
+              "aliases": [
+                "install",
+                "open"
+              ]
+            },
+            {
+              "name": "disconnect",
+              "aliases": [
+                "remove",
+                "close"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ADPG.C2",
+          "id_status": "legacy_derived",
+          "legacy_name": "C2",
+          "display_name": "C2",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "connect",
+              "aliases": [
+                "install",
+                "open"
+              ]
+            },
+            {
+              "name": "disconnect",
+              "aliases": [
+                "remove",
+                "close"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ADPG.C3",
+          "id_status": "legacy_derived",
+          "legacy_name": "C3",
+          "display_name": "C3",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "connect",
+              "aliases": [
+                "install",
+                "open"
+              ]
+            },
+            {
+              "name": "disconnect",
+              "aliases": [
+                "remove",
+                "close"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ADPG.GASKET",
+          "id_status": "legacy_derived",
+          "legacy_name": "Gasket",
+          "display_name": "Gasket",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "ADPG.MAINS_CONNECTOR",
+          "id_status": "legacy_derived",
+          "legacy_name": "Mains Connector",
+          "display_name": "Mains Connector",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        }
+      ]
+    },
+    {
+      "id": "CPR",
+      "legacy_name": "CPR",
+      "display_name": "CPR",
+      "addressable_key": "Navika.Machine.cpr",
+      "components": [
+        {
+          "id": "CPR.SUPPLY_CIRCUIT_BREAKERS",
+          "id_status": "legacy_derived",
+          "legacy_name": "Supply Circuit Breakers",
+          "display_name": "Supply Circuit Breakers",
+          "aliases": [
+            "Circuit Breakers",
+            "Breakers"
+          ],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "off",
+              "aliases": []
+            },
+            {
+              "name": "on",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "CPR.CB1",
+          "id_status": "legacy_derived",
+          "legacy_name": "CB1",
+          "display_name": "CB1",
+          "aliases": [
+            "UPS"
+          ],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "off",
+              "aliases": []
+            },
+            {
+              "name": "on",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "CPR.CB2",
+          "id_status": "legacy_derived",
+          "legacy_name": "CB2",
+          "display_name": "CB2",
+          "aliases": [
+            "SWR"
+          ],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "off",
+              "aliases": []
+            },
+            {
+              "name": "on",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "CPR.CB3",
+          "id_status": "legacy_derived",
+          "legacy_name": "CB3",
+          "display_name": "CB3",
+          "aliases": [
+            "PRU"
+          ],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "off",
+              "aliases": []
+            },
+            {
+              "name": "on",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "CPR.CB4",
+          "id_status": "legacy_derived",
+          "legacy_name": "CB4",
+          "display_name": "CB4",
+          "aliases": [
+            "AUX"
+          ],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "off",
+              "aliases": []
+            },
+            {
+              "name": "on",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "CPR.UPS_ASSEMBLY",
+          "id_status": "legacy_derived",
+          "legacy_name": "UPS Assembly",
+          "display_name": "UPS Assembly",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "open",
+              "aliases": []
+            },
+            {
+              "name": "close",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "CPR.PROCESS_UNIT",
+          "id_status": "legacy_derived",
+          "legacy_name": "Process Unit",
+          "display_name": "Process Unit",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "open",
+              "aliases": []
+            },
+            {
+              "name": "close",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "CPR.DISPLAY_AND_KEYBOARD",
+          "id_status": "legacy_derived",
+          "legacy_name": "Display and Keyboard",
+          "display_name": "Display and Keyboard",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "open",
+              "aliases": []
+            },
+            {
+              "name": "close",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "CPR.CONNECTORS",
+          "id_status": "legacy_derived",
+          "legacy_name": "Connectors",
+          "display_name": "Connectors",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "CPR.DS_1",
+          "id_status": "legacy_derived",
+          "legacy_name": "DS 1",
+          "display_name": "DS 1",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        }
+      ]
+    },
+    {
+      "id": "EC",
+      "legacy_name": "EC",
+      "display_name": "EC",
+      "addressable_key": "Navika.Machine.ec",
+      "components": [
+        {
+          "id": "EC.MONITOR",
+          "id_status": "legacy_derived",
+          "legacy_name": "Monitor",
+          "display_name": "Monitor",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "EC.KEYBOARD",
+          "id_status": "legacy_derived",
+          "legacy_name": "Keyboard",
+          "display_name": "Keyboard",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "EC.EC_3",
+          "id_status": "legacy_derived",
+          "legacy_name": "EC-3",
+          "display_name": "EC-3",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "open",
+              "aliases": []
+            },
+            {
+              "name": "close",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "EC.DRAWER_1",
+          "id_status": "legacy_derived",
+          "legacy_name": "Drawer-1",
+          "display_name": "Drawer-1",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "open",
+              "aliases": []
+            },
+            {
+              "name": "close",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "EC.DRAWER_2",
+          "id_status": "legacy_derived",
+          "legacy_name": "Drawer-2",
+          "display_name": "Drawer-2",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "open",
+              "aliases": []
+            },
+            {
+              "name": "close",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "EC.MFC",
+          "id_status": "legacy_derived",
+          "legacy_name": "MFC",
+          "display_name": "MFC",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "open",
+              "aliases": []
+            },
+            {
+              "name": "close",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "EC.NIU",
+          "id_status": "legacy_derived",
+          "legacy_name": "NIU",
+          "display_name": "NIU",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "open",
+              "aliases": []
+            },
+            {
+              "name": "close",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "EC.SHOCK_MOUNT",
+          "id_status": "legacy_derived",
+          "legacy_name": "Shock Mount",
+          "display_name": "Shock Mount",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "EC.FRONT_DOOR",
+          "id_status": "legacy_derived",
+          "legacy_name": "Front Door",
+          "display_name": "Front Door",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "open",
+              "aliases": []
+            },
+            {
+              "name": "close",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "EC.REAR_DOOR",
+          "id_status": "legacy_derived",
+          "legacy_name": "Rear Door",
+          "display_name": "Rear Door",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "open",
+              "aliases": []
+            },
+            {
+              "name": "close",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "EC.MAIN_PANEL",
+          "id_status": "legacy_derived",
+          "legacy_name": "Main Panel",
+          "display_name": "Main Panel",
+          "aliases": [
+            "mains",
+            "ach",
+            "pwr",
+            "unit",
+            "heater"
+          ],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        }
+      ]
+    },
+    {
+      "id": "EDR",
+      "legacy_name": "EDR",
+      "display_name": "EDR",
+      "addressable_key": "Navika.Machine.edr",
+      "components": [
+        {
+          "id": "EDR.CONNECTORS",
+          "id_status": "legacy_derived",
+          "legacy_name": "Connectors",
+          "display_name": "Connectors",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "EDR.J8",
+          "id_status": "legacy_derived",
+          "legacy_name": "j8",
+          "display_name": "j8",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "EDR.J14",
+          "id_status": "legacy_derived",
+          "legacy_name": "j14",
+          "display_name": "j14",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "EDR.J9",
+          "id_status": "legacy_derived",
+          "legacy_name": "j9",
+          "display_name": "j9",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "EDR.J16",
+          "id_status": "legacy_derived",
+          "legacy_name": "j16",
+          "display_name": "j16",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "EDR.J7",
+          "id_status": "legacy_derived",
+          "legacy_name": "j7",
+          "display_name": "j7",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "EDR.J10",
+          "id_status": "collision",
+          "legacy_name": "j10",
+          "display_name": "j10",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "EDR.J3",
+          "id_status": "legacy_derived",
+          "legacy_name": "j3",
+          "display_name": "j3",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "EDR.J4",
+          "id_status": "legacy_derived",
+          "legacy_name": "j4",
+          "display_name": "j4",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "EDR.J5",
+          "id_status": "collision",
+          "legacy_name": "j5",
+          "display_name": "j5",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "EDR.J10",
+          "id_status": "collision",
+          "legacy_name": "j10",
+          "display_name": "j10",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "EDR.J13",
+          "id_status": "legacy_derived",
+          "legacy_name": "j13",
+          "display_name": "j13",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "EDR.J5",
+          "id_status": "collision",
+          "legacy_name": "j5",
+          "display_name": "j5",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "EDR.J15",
+          "id_status": "legacy_derived",
+          "legacy_name": "j15",
+          "display_name": "j15",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "EDR.J2",
+          "id_status": "legacy_derived",
+          "legacy_name": "j2",
+          "display_name": "j2",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "EDR.J11",
+          "id_status": "legacy_derived",
+          "legacy_name": "j11",
+          "display_name": "j11",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "EDR.J1",
+          "id_status": "legacy_derived",
+          "legacy_name": "j1",
+          "display_name": "j1",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "EDR.EMERGENCY_SWITCH",
+          "id_status": "legacy_derived",
+          "legacy_name": "Emergency Switch",
+          "display_name": "Emergency Switch",
+          "aliases": [
+            "EMG"
+          ],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "on",
+              "aliases": []
+            },
+            {
+              "name": "off",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "EDR.CANOPY",
+          "id_status": "legacy_derived",
+          "legacy_name": "Canopy",
+          "display_name": "Canopy",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "EDR.SHOCK_MOUNT",
+          "id_status": "legacy_derived",
+          "legacy_name": "Shock Mount",
+          "display_name": "Shock Mount",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "EDR.RCCB",
+          "id_status": "legacy_derived",
+          "legacy_name": "RCCB",
+          "display_name": "RCCB",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "on",
+              "aliases": []
+            },
+            {
+              "name": "off",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "EDR.MULTIFUNCTION_METER",
+          "id_status": "legacy_derived",
+          "legacy_name": "Multifunction meter",
+          "display_name": "Multifunction meter",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "EDR.ROTARY_SWITCH",
+          "id_status": "legacy_derived",
+          "legacy_name": "Rotary Switch",
+          "display_name": "Rotary Switch",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "off",
+              "aliases": []
+            },
+            {
+              "name": "on",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "EDR.LED_INDICATOR",
+          "id_status": "legacy_derived",
+          "legacy_name": "LED Indicator",
+          "display_name": "LED Indicator",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "EDR.RELAY",
+          "id_status": "legacy_derived",
+          "legacy_name": "Relay",
+          "display_name": "Relay",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "EDR.MCB",
+          "id_status": "legacy_derived",
+          "legacy_name": "MCB",
+          "display_name": "MCB",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "on",
+              "aliases": []
+            },
+            {
+              "name": "off",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "EDR.FAN",
+          "id_status": "legacy_derived",
+          "legacy_name": "Fan",
+          "display_name": "Fan",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "EDR.FRONT_COVER",
+          "id_status": "legacy_derived",
+          "legacy_name": "Front Cover",
+          "display_name": "Front Cover",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "close",
+              "aliases": []
+            },
+            {
+              "name": "open",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "EDR.DPM",
+          "id_status": "legacy_derived",
+          "legacy_name": "DPM",
+          "display_name": "DPM",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "on",
+              "aliases": []
+            },
+            {
+              "name": "off",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "EDR.ACH",
+          "id_status": "legacy_derived",
+          "legacy_name": "ACH",
+          "display_name": "ACH",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "on",
+              "aliases": []
+            },
+            {
+              "name": "off",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "EDR.STANDBY",
+          "id_status": "legacy_derived",
+          "legacy_name": "STANDBY",
+          "display_name": "STANDBY",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "off",
+              "aliases": []
+            },
+            {
+              "name": "on",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "EDR.BATTLE_SHORT",
+          "id_status": "legacy_derived",
+          "legacy_name": "BATTLE SHORT",
+          "display_name": "BATTLE SHORT",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "off",
+              "aliases": []
+            },
+            {
+              "name": "on",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "EDR.UPS_PWR_IN",
+          "id_status": "legacy_derived",
+          "legacy_name": "UPS PWR IN",
+          "display_name": "UPS PWR IN",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "on",
+              "aliases": []
+            },
+            {
+              "name": "off",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "EDR.CPR_PWR_OUT",
+          "id_status": "legacy_derived",
+          "legacy_name": "CPR PWR OUT",
+          "display_name": "CPR PWR OUT",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "on",
+              "aliases": []
+            },
+            {
+              "name": "off",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "EDR.PCR_PWR_OUT",
+          "id_status": "legacy_derived",
+          "legacy_name": "PCR PWR OUT",
+          "display_name": "PCR PWR OUT",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "on",
+              "aliases": []
+            },
+            {
+              "name": "off",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "EDR.EC_VB_PWR_OUT",
+          "id_status": "legacy_derived",
+          "legacy_name": "EC & VB PWR OUT",
+          "display_name": "EC & VB PWR OUT",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "on",
+              "aliases": []
+            },
+            {
+              "name": "off",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "EDR.ENV_PWR_OUT",
+          "id_status": "legacy_derived",
+          "legacy_name": "ENV PWR OUT",
+          "display_name": "ENV PWR OUT",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "on",
+              "aliases": []
+            },
+            {
+              "name": "off",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "EDR.ACH_PWR",
+          "id_status": "legacy_derived",
+          "legacy_name": "ACH PWR",
+          "display_name": "ACH PWR",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "on",
+              "aliases": []
+            },
+            {
+              "name": "off",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "EDR.EDR_ON",
+          "id_status": "legacy_derived",
+          "legacy_name": "EDR on",
+          "display_name": "EDR on",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "on",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "EDR.EDR_OFF",
+          "id_status": "legacy_derived",
+          "legacy_name": "EDR off",
+          "display_name": "EDR off",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "on",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "EDR.FIRE_ALARAM",
+          "id_status": "legacy_derived",
+          "legacy_name": "Fire Alaram",
+          "display_name": "Fire Alaram",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "EDR.AAG_POWER",
+          "id_status": "legacy_derived",
+          "legacy_name": "AAG Power",
+          "display_name": "AAG Power",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "on",
+              "aliases": []
+            },
+            {
+              "name": "off",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "EDR.TCU_POWER_3",
+          "id_status": "legacy_derived",
+          "legacy_name": "TCU Power 3Φ",
+          "display_name": "TCU Power 3Φ",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "on",
+              "aliases": []
+            },
+            {
+              "name": "off",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "EDR.TCU_POWER_1",
+          "id_status": "legacy_derived",
+          "legacy_name": "TCU Power 1Φ",
+          "display_name": "TCU Power 1Φ",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "on",
+              "aliases": []
+            },
+            {
+              "name": "off",
+              "aliases": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EMCU",
+      "legacy_name": "EMCU",
+      "display_name": "EMCU",
+      "addressable_key": "Navika.Machine.emcu",
+      "components": [
+        {
+          "id": "EMCU.CHASSIS_EMCU",
+          "id_status": "legacy_derived",
+          "legacy_name": "Chassis EMCU",
+          "display_name": "Chassis EMCU",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "EMCU.POWER_SUPPLY",
+          "id_status": "legacy_derived",
+          "legacy_name": "Power Supply",
+          "display_name": "Power Supply",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "EMCU.MCB",
+          "id_status": "legacy_derived",
+          "legacy_name": "MCB",
+          "display_name": "MCB",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "on",
+              "aliases": []
+            },
+            {
+              "name": "off",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "EMCU.PLC_EMCU",
+          "id_status": "legacy_derived",
+          "legacy_name": "PLC EMCU",
+          "display_name": "PLC EMCU",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "EMCU.HYGROMETER",
+          "id_status": "legacy_derived",
+          "legacy_name": "Hygrometer",
+          "display_name": "Hygrometer",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "EMCU.HEATER",
+          "id_status": "legacy_derived",
+          "legacy_name": "Heater",
+          "display_name": "Heater",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "EMCU.CONNECTION_MODULE",
+          "id_status": "legacy_derived",
+          "legacy_name": "Connection Module",
+          "display_name": "Connection Module",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "EMCU.DOOR",
+          "id_status": "legacy_derived",
+          "legacy_name": "Door",
+          "display_name": "Door",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "open",
+              "aliases": []
+            },
+            {
+              "name": "close",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "EMCU.CB1",
+          "id_status": "legacy_derived",
+          "legacy_name": "CB1",
+          "display_name": "CB1",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "on",
+              "aliases": []
+            },
+            {
+              "name": "off",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "EMCU.CB2",
+          "id_status": "legacy_derived",
+          "legacy_name": "CB2",
+          "display_name": "CB2",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "on",
+              "aliases": []
+            },
+            {
+              "name": "off",
+              "aliases": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PAU",
+      "legacy_name": "PAU",
+      "display_name": "PAU",
+      "addressable_key": "Navika.Machine.pau",
+      "components": [
+        {
+          "id": "PAU.TOP_COVER",
+          "id_status": "legacy_derived",
+          "legacy_name": "Top Cover",
+          "display_name": "Top Cover",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "PAU.RUBBER_GASKET",
+          "id_status": "legacy_derived",
+          "legacy_name": "Rubber Gasket",
+          "display_name": "Rubber Gasket",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "PAU.INDICATION_LAMP",
+          "id_status": "legacy_derived",
+          "legacy_name": "Indication lamp",
+          "display_name": "Indication lamp",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "PAU.MCCB",
+          "id_status": "legacy_derived",
+          "legacy_name": "MCCB",
+          "display_name": "MCCB",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "off",
+              "aliases": []
+            },
+            {
+              "name": "tripped",
+              "aliases": []
+            },
+            {
+              "name": "on",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "PAU.TERMINAL_BLOCK",
+          "id_status": "legacy_derived",
+          "legacy_name": "Terminal Block",
+          "display_name": "Terminal Block",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "PAU.MCB",
+          "id_status": "legacy_derived",
+          "legacy_name": "MCB",
+          "display_name": "MCB",
+          "aliases": [
+            "MCB1"
+          ],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "off",
+              "aliases": []
+            },
+            {
+              "name": "on",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "PAU.FAN",
+          "id_status": "legacy_derived",
+          "legacy_name": "Fan",
+          "display_name": "Fan",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "PAU.EARTHING_BOLT",
+          "id_status": "legacy_derived",
+          "legacy_name": "Earthing bolt",
+          "display_name": "Earthing bolt",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "PAU.EARTH_LEAKAGE_REALY",
+          "id_status": "legacy_derived",
+          "legacy_name": "Earth Leakage Realy",
+          "display_name": "Earth Leakage Realy",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "PAU.BASE_CHANNEL",
+          "id_status": "legacy_derived",
+          "legacy_name": "base channel",
+          "display_name": "base channel",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "PAU.CBCT",
+          "id_status": "legacy_derived",
+          "legacy_name": "CBCT",
+          "display_name": "CBCT",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "PAU.SHOCK",
+          "id_status": "legacy_derived",
+          "legacy_name": "Shock",
+          "display_name": "Shock",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "PAU.CABLES",
+          "id_status": "legacy_derived",
+          "legacy_name": "Cables",
+          "display_name": "Cables",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        }
+      ]
+    },
+    {
+      "id": "PCR",
+      "legacy_name": "PCR",
+      "display_name": "PCR",
+      "addressable_key": "Navika.Machine.pcr",
+      "components": [
+        {
+          "id": "PCR.TCU",
+          "id_status": "legacy_derived",
+          "legacy_name": "TCU",
+          "display_name": "TCU",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "remove",
+              "aliases": []
+            },
+            {
+              "name": "reinsert",
+              "aliases": []
+            },
+            {
+              "name": "install",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "PCR.SCG",
+          "id_status": "legacy_derived",
+          "legacy_name": "SCG",
+          "display_name": "SCG",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "open",
+              "aliases": []
+            },
+            {
+              "name": "close",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "PCR.IFAU",
+          "id_status": "legacy_derived",
+          "legacy_name": "IFAU",
+          "display_name": "IFAU",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "remove",
+              "aliases": []
+            },
+            {
+              "name": "reinsert",
+              "aliases": []
+            },
+            {
+              "name": "install",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "PCR.FUCC",
+          "id_status": "legacy_derived",
+          "legacy_name": "FUCC",
+          "display_name": "FUCC",
+          "aliases": [
+            "FUCU"
+          ],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "remove",
+              "aliases": []
+            },
+            {
+              "name": "reinsert",
+              "aliases": []
+            },
+            {
+              "name": "install",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "PCR.RFOU",
+          "id_status": "legacy_derived",
+          "legacy_name": "RFOU",
+          "display_name": "RFOU",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "remove",
+              "aliases": []
+            },
+            {
+              "name": "reinsert",
+              "aliases": []
+            },
+            {
+              "name": "install",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "PCR.LOSU",
+          "id_status": "legacy_derived",
+          "legacy_name": "LOSU",
+          "display_name": "LOSU",
+          "aliases": [
+            "Local Oscillator Unit"
+          ],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "remove",
+              "aliases": []
+            },
+            {
+              "name": "reinsert",
+              "aliases": []
+            },
+            {
+              "name": "install",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "PCR.ECBU",
+          "id_status": "legacy_derived",
+          "legacy_name": "ECBU",
+          "display_name": "ECBU",
+          "aliases": [
+            "Equipment Control and BITE Unit"
+          ],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "remove",
+              "aliases": []
+            },
+            {
+              "name": "reinsert",
+              "aliases": []
+            },
+            {
+              "name": "install",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "PCR.SICU",
+          "id_status": "legacy_derived",
+          "legacy_name": "SICU",
+          "display_name": "SICU",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "remove",
+              "aliases": []
+            },
+            {
+              "name": "reinsert",
+              "aliases": []
+            },
+            {
+              "name": "install",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "PCR.GCBU",
+          "id_status": "legacy_derived",
+          "legacy_name": "GCBU",
+          "display_name": "GCBU",
+          "aliases": [
+            "SVME"
+          ],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "remove",
+              "aliases": []
+            },
+            {
+              "name": "reinsert",
+              "aliases": []
+            },
+            {
+              "name": "install",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "PCR.FSU",
+          "id_status": "legacy_derived",
+          "legacy_name": "FSU",
+          "display_name": "FSU",
+          "aliases": [
+            "Frequency Synthesizer Unit"
+          ],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "remove",
+              "aliases": []
+            },
+            {
+              "name": "reinsert",
+              "aliases": []
+            },
+            {
+              "name": "install",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "PCR.PMC",
+          "id_status": "legacy_derived",
+          "legacy_name": "PMC",
+          "display_name": "PMC",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "remove",
+              "aliases": []
+            },
+            {
+              "name": "reinsert",
+              "aliases": []
+            },
+            {
+              "name": "install",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "PCR.RPG",
+          "id_status": "legacy_derived",
+          "legacy_name": "RPG",
+          "display_name": "RPG",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "open",
+              "aliases": []
+            },
+            {
+              "name": "close",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "PCR.RXU",
+          "id_status": "legacy_derived",
+          "legacy_name": "RXU",
+          "display_name": "RXU",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "remove",
+              "aliases": []
+            },
+            {
+              "name": "reinsert",
+              "aliases": []
+            },
+            {
+              "name": "install",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "PCR.LODU",
+          "id_status": "legacy_derived",
+          "legacy_name": "LODU",
+          "display_name": "LODU",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "remove",
+              "aliases": []
+            },
+            {
+              "name": "reinsert",
+              "aliases": []
+            },
+            {
+              "name": "install",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "PCR.STCU",
+          "id_status": "legacy_derived",
+          "legacy_name": "STCU",
+          "display_name": "STCU",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "remove",
+              "aliases": []
+            },
+            {
+              "name": "reinsert",
+              "aliases": []
+            },
+            {
+              "name": "install",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "PCR.CIRCUITE_BREAKERS",
+          "id_status": "legacy_derived",
+          "legacy_name": "Circuite Breakers",
+          "display_name": "Circuite Breakers",
+          "aliases": [
+            "Breakers",
+            "Suppy Circuite Breakers"
+          ],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "on",
+              "aliases": []
+            },
+            {
+              "name": "off",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "PCR.CB1",
+          "id_status": "legacy_derived",
+          "legacy_name": "CB1",
+          "display_name": "CB1",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "on",
+              "aliases": []
+            },
+            {
+              "name": "off",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "PCR.CB2",
+          "id_status": "legacy_derived",
+          "legacy_name": "CB2",
+          "display_name": "CB2",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "on",
+              "aliases": []
+            },
+            {
+              "name": "off",
+              "aliases": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TCU",
+      "legacy_name": "TCU",
+      "display_name": "TCU",
+      "addressable_key": "Navika.Machine.tcu",
+      "components": [
+        {
+          "id": "TCU.INTERLOCK_KEY",
+          "id_status": "legacy_derived",
+          "legacy_name": "Interlock Key",
+          "display_name": "Interlock Key",
+          "aliases": [
+            "K1"
+          ],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "install",
+              "aliases": []
+            },
+            {
+              "name": "remove",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "TCU.MOTOR_1_HOUR",
+          "id_status": "legacy_derived",
+          "legacy_name": "Motor 1 Hour",
+          "display_name": "Motor 1 Hour",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "TCU.MOTOR_1_CURRENT",
+          "id_status": "legacy_derived",
+          "legacy_name": "Motor 1 Current",
+          "display_name": "Motor 1 Current",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "TCU.MOTOR_2_HOUR",
+          "id_status": "legacy_derived",
+          "legacy_name": "Motor 2 Hour",
+          "display_name": "Motor 2 Hour",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "TCU.MOTOR_2_CURRENT",
+          "id_status": "legacy_derived",
+          "legacy_name": "Motor 2 Current",
+          "display_name": "Motor 2 Current",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "TCU.MASTER_DRIVER_ASSEMBLY",
+          "id_status": "legacy_derived",
+          "legacy_name": "Master Driver Assembly",
+          "display_name": "Master Driver Assembly",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "TCU.SLAVE_DRIVER_ASSEMBLY",
+          "id_status": "legacy_derived",
+          "legacy_name": "Slave Driver Assembly",
+          "display_name": "Slave Driver Assembly",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "TCU.CIRCUITE_BREAKERS",
+          "id_status": "legacy_derived",
+          "legacy_name": "Circuite Breakers",
+          "display_name": "Circuite Breakers",
+          "aliases": [
+            "Breakers"
+          ],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "on",
+              "aliases": []
+            },
+            {
+              "name": "off",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "TCU.CB1",
+          "id_status": "legacy_derived",
+          "legacy_name": "CB1",
+          "display_name": "CB1",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "off",
+              "aliases": []
+            },
+            {
+              "name": "on",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "TCU.CB2",
+          "id_status": "legacy_derived",
+          "legacy_name": "CB2",
+          "display_name": "CB2",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "off",
+              "aliases": []
+            },
+            {
+              "name": "on",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "TCU.CB3",
+          "id_status": "legacy_derived",
+          "legacy_name": "CB3",
+          "display_name": "CB3",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "off",
+              "aliases": []
+            },
+            {
+              "name": "on",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "TCU.CB4",
+          "id_status": "legacy_derived",
+          "legacy_name": "CB4",
+          "display_name": "CB4",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "off",
+              "aliases": []
+            },
+            {
+              "name": "on",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "TCU.DS5",
+          "id_status": "legacy_derived",
+          "legacy_name": "DS5",
+          "display_name": "DS5",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        }
+      ]
+    },
+    {
+      "id": "UPS",
+      "legacy_name": "UPS",
+      "display_name": "UPS",
+      "addressable_key": "Navika.Machine.ups",
+      "components": [
+        {
+          "id": "UPS.WIRED_CABINET_UTILITY_RACK",
+          "id_status": "legacy_derived",
+          "legacy_name": "Wired Cabinet Utility Rack",
+          "display_name": "Wired Cabinet Utility Rack",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "UPS.POWER_DISTRIBUTION_TRAY",
+          "id_status": "legacy_derived",
+          "legacy_name": "Power Distribution Tray",
+          "display_name": "Power Distribution Tray",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "ach",
+              "aliases": []
+            },
+            {
+              "name": "off",
+              "aliases": []
+            },
+            {
+              "name": "mains",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "UPS.ONLINE_UPS",
+          "id_status": "legacy_derived",
+          "legacy_name": "Online UPS",
+          "display_name": "Online UPS",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "UPS.BATTERY_BANKS",
+          "id_status": "legacy_derived",
+          "legacy_name": "Battery Banks",
+          "display_name": "Battery Banks",
+          "aliases": [
+            "cb"
+          ],
+          "visual": "exact",
+          "has_target": false,
+          "steps": [
+            {
+              "name": "on",
+              "aliases": []
+            },
+            {
+              "name": "off",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "UPS.BATTERY_BANK_1",
+          "id_status": "legacy_derived",
+          "legacy_name": "Battery Bank-1",
+          "display_name": "Battery Bank-1",
+          "aliases": [
+            "cb"
+          ],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "on",
+              "aliases": []
+            },
+            {
+              "name": "off",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "UPS.BATTERY_BANK_2",
+          "id_status": "legacy_derived",
+          "legacy_name": "Battery Bank-2",
+          "display_name": "Battery Bank-2",
+          "aliases": [
+            "cb"
+          ],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "on",
+              "aliases": []
+            },
+            {
+              "name": "off",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "UPS.CHANGEOVER_SWITCH_PANEL",
+          "id_status": "legacy_derived",
+          "legacy_name": "Changeover Switch Panel",
+          "display_name": "Changeover Switch Panel",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "on",
+              "aliases": []
+            },
+            {
+              "name": "off",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "UPS.ISOLATION_TRANSFORMER",
+          "id_status": "legacy_derived",
+          "legacy_name": "Isolation Transformer",
+          "display_name": "Isolation Transformer",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "UPS.SHOCK_MOUNT",
+          "id_status": "legacy_derived",
+          "legacy_name": "Shock Mount",
+          "display_name": "Shock Mount",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "UPS.EXTERNAL_INTERFACE_PANEL",
+          "id_status": "legacy_derived",
+          "legacy_name": "External Interface Panel",
+          "display_name": "External Interface Panel",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "UPS.MOD_RECORD_LABEL",
+          "id_status": "legacy_derived",
+          "legacy_name": "MoD Record Label",
+          "display_name": "MoD Record Label",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "UPS.J1",
+          "id_status": "legacy_derived",
+          "legacy_name": "j1",
+          "display_name": "j1",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "UPS.J2",
+          "id_status": "legacy_derived",
+          "legacy_name": "j2",
+          "display_name": "j2",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "UPS.UPS_OUT",
+          "id_status": "legacy_derived",
+          "legacy_name": "UPS - OUT",
+          "display_name": "UPS - OUT",
+          "aliases": [
+            "EPS OUT",
+            "OUT"
+          ],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "UPS.J5",
+          "id_status": "legacy_derived",
+          "legacy_name": "j5",
+          "display_name": "j5",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "UPS.J3",
+          "id_status": "legacy_derived",
+          "legacy_name": "j3",
+          "display_name": "j3",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "UPS.J7",
+          "id_status": "legacy_derived",
+          "legacy_name": "j7",
+          "display_name": "j7",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "UPS.EPO",
+          "id_status": "legacy_derived",
+          "legacy_name": "EPO",
+          "display_name": "EPO",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "UPS.MAINS_2_PH",
+          "id_status": "legacy_derived",
+          "legacy_name": "Mains (2 PH)",
+          "display_name": "Mains (2 PH)",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "UPS.ACH",
+          "id_status": "legacy_derived",
+          "legacy_name": "ACH",
+          "display_name": "ACH",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "UPS.UPS_OP",
+          "id_status": "legacy_derived",
+          "legacy_name": "UPS OP",
+          "display_name": "UPS OP",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "UPS.HEATER",
+          "id_status": "legacy_derived",
+          "legacy_name": "Heater",
+          "display_name": "Heater",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "UPS.UPS_PWR",
+          "id_status": "legacy_derived",
+          "legacy_name": "UPS PWR",
+          "display_name": "UPS PWR",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "on",
+              "aliases": []
+            },
+            {
+              "name": "off",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "UPS.UPS_PWR_SPARE",
+          "id_status": "legacy_derived",
+          "legacy_name": "UPS PWR SPARE",
+          "display_name": "UPS PWR SPARE",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "on",
+              "aliases": []
+            },
+            {
+              "name": "off",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "UPS.ACH_PWR",
+          "id_status": "legacy_derived",
+          "legacy_name": "ACH PWR",
+          "display_name": "ACH PWR",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "on",
+              "aliases": []
+            },
+            {
+              "name": "off",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "UPS.IT_OUT",
+          "id_status": "legacy_derived",
+          "legacy_name": "IT OUT",
+          "display_name": "IT OUT",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "on",
+              "aliases": []
+            },
+            {
+              "name": "off",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "UPS.IT_MAINS",
+          "id_status": "legacy_derived",
+          "legacy_name": "IT MAINS",
+          "display_name": "IT MAINS",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "on",
+              "aliases": []
+            },
+            {
+              "name": "off",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "UPS.UPS_IP",
+          "id_status": "legacy_derived",
+          "legacy_name": "UPS IP",
+          "display_name": "UPS IP",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "on",
+              "aliases": []
+            },
+            {
+              "name": "off",
+              "aliases": []
+            }
+          ]
+        },
+        {
+          "id": "UPS.IT_UPS_OP",
+          "id_status": "legacy_derived",
+          "legacy_name": "IT-UPS OP",
+          "display_name": "IT-UPS OP",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": [
+            {
+              "name": "on",
+              "aliases": []
+            },
+            {
+              "name": "off",
+              "aliases": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DAVC",
+      "legacy_name": "DAVC",
+      "display_name": "DAVC",
+      "addressable_key": "Navika.Machine.davc",
+      "components": [
+        {
+          "id": "DAVC.VIDEO",
+          "id_status": "legacy_derived",
+          "legacy_name": "VIDEO",
+          "display_name": "VIDEO",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "DAVC.SYNC",
+          "id_status": "legacy_derived",
+          "legacy_name": "SYNC",
+          "display_name": "SYNC",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "DAVC.ACP",
+          "id_status": "legacy_derived",
+          "legacy_name": "ACP",
+          "display_name": "ACP",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "DAVC.ARP",
+          "id_status": "legacy_derived",
+          "legacy_name": "ARP",
+          "display_name": "ARP",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "DAVC.ETHERNET_PORT",
+          "id_status": "legacy_derived",
+          "legacy_name": "ETHERNET PORT",
+          "display_name": "ETHERNET PORT",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        },
+        {
+          "id": "DAVC.POWER_INPUT",
+          "id_status": "legacy_derived",
+          "legacy_name": "POWER INPUT",
+          "display_name": "POWER INPUT",
+          "aliases": [],
+          "visual": "exact",
+          "has_target": true,
+          "steps": []
+        }
+      ]
+    }
+  ],
+  "catalog_version": "8c29f7c0c58a3fa76c1fbd9ee1817eca0bebf20a11e22179a81ed146ccb9be77",
+  "generated_utc": "2026-10-12T09:48:49.3211654Z"
+}

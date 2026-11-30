@@ -1,0 +1,553 @@
+{
+  "version": 1,
+  "review_status": "Additional engineering holdout, not SME-certified.",
+  "cases": [
+    {
+      "id": "holdout-001",
+      "question": "Explain what AAG does in the radar.",
+      "category": "subsystem_function",
+      "answer_enabled": false,
+      "entity": "AAG",
+      "source": "AAG/data.json",
+      "expected_text": "description:"
+    },
+    {
+      "id": "holdout-002",
+      "question": "Can you describe the role of aag?",
+      "category": "subsystem_function",
+      "answer_enabled": false,
+      "entity": "AAG",
+      "source": "AAG/data.json",
+      "expected_text": "description:"
+    },
+    {
+      "id": "holdout-003",
+      "question": "What is the main purpose of the Antenna Array Group (Active Antenna Group)?",
+      "category": "subsystem_function",
+      "answer_enabled": false,
+      "entity": "AAG",
+      "source": "AAG/data.json",
+      "expected_text": "description:"
+    },
+    {
+      "id": "holdout-004",
+      "question": "Give the mass or weight of AAG in kilograms.",
+      "category": "weight",
+      "answer_enabled": false,
+      "entity": "AAG",
+      "field": "weight",
+      "expected_value": "4535",
+      "answer_value": "4535"
+    },
+    {
+      "id": "holdout-005",
+      "question": "aag weight please",
+      "category": "weight",
+      "answer_enabled": false,
+      "entity": "AAG",
+      "field": "weight",
+      "expected_value": "4535",
+      "answer_value": "4535"
+    },
+    {
+      "id": "holdout-006",
+      "question": "Explain what ADPG does in the radar.",
+      "category": "subsystem_function",
+      "answer_enabled": false,
+      "entity": "ADPG",
+      "source": "ADPG/data.json",
+      "expected_text": "description:"
+    },
+    {
+      "id": "holdout-007",
+      "question": "Can you describe the role of adpg?",
+      "category": "subsystem_function",
+      "answer_enabled": false,
+      "entity": "ADPG",
+      "source": "ADPG/data.json",
+      "expected_text": "description:"
+    },
+    {
+      "id": "holdout-008",
+      "question": "What is the main purpose of the Auxiliary Drying and Pressurization Group?",
+      "category": "subsystem_function",
+      "answer_enabled": false,
+      "entity": "ADPG",
+      "source": "ADPG/data.json",
+      "expected_text": "description:"
+    },
+    {
+      "id": "holdout-009",
+      "question": "Explain what CPR does in the radar.",
+      "category": "subsystem_function",
+      "answer_enabled": false,
+      "entity": "CPR",
+      "source": "CPR/data.json",
+      "expected_text": "description:"
+    },
+    {
+      "id": "holdout-010",
+      "question": "Can you describe the role of cpr?",
+      "category": "subsystem_function",
+      "answer_enabled": false,
+      "entity": "CPR",
+      "source": "CPR/data.json",
+      "expected_text": "description:"
+    },
+    {
+      "id": "holdout-011",
+      "question": "What is the main purpose of the Central Processing Rack?",
+      "category": "subsystem_function",
+      "answer_enabled": false,
+      "entity": "CPR",
+      "source": "CPR/data.json",
+      "expected_text": "description:"
+    },
+    {
+      "id": "holdout-012",
+      "question": "Give the mass or weight of CPR in kilograms.",
+      "category": "weight",
+      "answer_enabled": false,
+      "entity": "CPR",
+      "field": "weight",
+      "expected_value": "260",
+      "answer_value": "260"
+    },
+    {
+      "id": "holdout-013",
+      "question": "cpr weight please",
+      "category": "weight",
+      "answer_enabled": false,
+      "entity": "CPR",
+      "field": "weight",
+      "expected_value": "260",
+      "answer_value": "260"
+    },
+    {
+      "id": "holdout-014",
+      "question": "Explain what DAVC does in the radar.",
+      "category": "subsystem_function",
+      "answer_enabled": false,
+      "entity": "DAVC",
+      "source": "DAVC/data.json",
+      "expected_text": "description:"
+    },
+    {
+      "id": "holdout-015",
+      "question": "Can you describe the role of davc?",
+      "category": "subsystem_function",
+      "answer_enabled": false,
+      "entity": "DAVC",
+      "source": "DAVC/data.json",
+      "expected_text": "description:"
+    },
+    {
+      "id": "holdout-016",
+      "question": "What is the main purpose of the Digital to Analog Video Converter?",
+      "category": "subsystem_function",
+      "answer_enabled": false,
+      "entity": "DAVC",
+      "source": "DAVC/data.json",
+      "expected_text": "description:"
+    },
+    {
+      "id": "holdout-017",
+      "question": "Give the mass or weight of DAVC in kilograms.",
+      "category": "weight",
+      "answer_enabled": false,
+      "entity": "DAVC",
+      "field": "weight",
+      "expected_value": "1.5",
+      "answer_value": "1.5"
+    },
+    {
+      "id": "holdout-018",
+      "question": "davc weight please",
+      "category": "weight",
+      "answer_enabled": false,
+      "entity": "DAVC",
+      "field": "weight",
+      "expected_value": "1.5",
+      "answer_value": "1.5"
+    },
+    {
+      "id": "holdout-019",
+      "question": "Explain what EC does in the radar.",
+      "category": "subsystem_function",
+      "answer_enabled": false,
+      "entity": "EC",
+      "source": "EC/data.json",
+      "expected_text": "description:"
+    },
+    {
+      "id": "holdout-020",
+      "question": "Can you describe the role of ec?",
+      "category": "subsystem_function",
+      "answer_enabled": false,
+      "entity": "EC",
+      "source": "EC/data.json",
+      "expected_text": "description:"
+    },
+    {
+      "id": "holdout-021",
+      "question": "What is the main purpose of the Engineering Console?",
+      "category": "subsystem_function",
+      "answer_enabled": false,
+      "entity": "EC",
+      "source": "EC/data.json",
+      "expected_text": "description:"
+    },
+    {
+      "id": "holdout-022",
+      "question": "Explain what EDR does in the radar.",
+      "category": "subsystem_function",
+      "answer_enabled": false,
+      "entity": "EDR",
+      "source": "EDR/data.json",
+      "expected_text": "description:"
+    },
+    {
+      "id": "holdout-023",
+      "question": "Can you describe the role of edr?",
+      "category": "subsystem_function",
+      "answer_enabled": false,
+      "entity": "EDR",
+      "source": "EDR/data.json",
+      "expected_text": "description:"
+    },
+    {
+      "id": "holdout-024",
+      "question": "What is the main purpose of the Energy Distribution Rack?",
+      "category": "subsystem_function",
+      "answer_enabled": false,
+      "entity": "EDR",
+      "source": "EDR/data.json",
+      "expected_text": "description:"
+    },
+    {
+      "id": "holdout-025",
+      "question": "Give the mass or weight of EDR in kilograms.",
+      "category": "weight",
+      "answer_enabled": false,
+      "entity": "EDR",
+      "field": "weight",
+      "expected_value": "175",
+      "answer_value": "175"
+    },
+    {
+      "id": "holdout-026",
+      "question": "edr weight please",
+      "category": "weight",
+      "answer_enabled": false,
+      "entity": "EDR",
+      "field": "weight",
+      "expected_value": "175",
+      "answer_value": "175"
+    },
+    {
+      "id": "holdout-027",
+      "question": "Explain what EMCU does in the radar.",
+      "category": "subsystem_function",
+      "answer_enabled": false,
+      "entity": "EMCU",
+      "source": "EMCU/data.json",
+      "expected_text": "description:"
+    },
+    {
+      "id": "holdout-028",
+      "question": "Can you describe the role of emcu?",
+      "category": "subsystem_function",
+      "answer_enabled": false,
+      "entity": "EMCU",
+      "source": "EMCU/data.json",
+      "expected_text": "description:"
+    },
+    {
+      "id": "holdout-029",
+      "question": "What is the main purpose of the Environment Monitoring and Control Unit?",
+      "category": "subsystem_function",
+      "answer_enabled": false,
+      "entity": "EMCU",
+      "source": "EMCU/data.json",
+      "expected_text": "description:"
+    },
+    {
+      "id": "holdout-030",
+      "question": "Give the mass or weight of EMCU in kilograms.",
+      "category": "weight",
+      "answer_enabled": false,
+      "entity": "EMCU",
+      "field": "weight",
+      "expected_value": "25",
+      "answer_value": "25"
+    },
+    {
+      "id": "holdout-031",
+      "question": "emcu weight please",
+      "category": "weight",
+      "answer_enabled": false,
+      "entity": "EMCU",
+      "field": "weight",
+      "expected_value": "25",
+      "answer_value": "25"
+    },
+    {
+      "id": "holdout-032",
+      "question": "Explain what PAU does in the radar.",
+      "category": "subsystem_function",
+      "answer_enabled": false,
+      "entity": "PAU",
+      "source": "PAU/data.json",
+      "expected_text": "description:"
+    },
+    {
+      "id": "holdout-033",
+      "question": "Can you describe the role of pau?",
+      "category": "subsystem_function",
+      "answer_enabled": false,
+      "entity": "PAU",
+      "source": "PAU/data.json",
+      "expected_text": "description:"
+    },
+    {
+      "id": "holdout-034",
+      "question": "What is the main purpose of the Power Adaptation Unit (PAU-I and PAU-II)?",
+      "category": "subsystem_function",
+      "answer_enabled": false,
+      "entity": "PAU",
+      "source": "PAU/data.json",
+      "expected_text": "description:"
+    },
+    {
+      "id": "holdout-035",
+      "question": "Explain what PCR does in the radar.",
+      "category": "subsystem_function",
+      "answer_enabled": false,
+      "entity": "PCR",
+      "source": "PCR/data.json",
+      "expected_text": "description:"
+    },
+    {
+      "id": "holdout-036",
+      "question": "Can you describe the role of pcr?",
+      "category": "subsystem_function",
+      "answer_enabled": false,
+      "entity": "PCR",
+      "source": "PCR/data.json",
+      "expected_text": "description:"
+    },
+    {
+      "id": "holdout-037",
+      "question": "What is the main purpose of the Process and Control Rack?",
+      "category": "subsystem_function",
+      "answer_enabled": false,
+      "entity": "PCR",
+      "source": "PCR/data.json",
+      "expected_text": "description:"
+    },
+    {
+      "id": "holdout-038",
+      "question": "Give the mass or weight of PCR in kilograms.",
+      "category": "weight",
+      "answer_enabled": false,
+      "entity": "PCR",
+      "field": "weight",
+      "expected_value": "279.5",
+      "answer_value": "279.5"
+    },
+    {
+      "id": "holdout-039",
+      "question": "pcr weight please",
+      "category": "weight",
+      "answer_enabled": false,
+      "entity": "PCR",
+      "field": "weight",
+      "expected_value": "279.5",
+      "answer_value": "279.5"
+    },
+    {
+      "id": "holdout-040",
+      "question": "Explain what TCU does in the radar.",
+      "category": "subsystem_function",
+      "answer_enabled": false,
+      "entity": "TCU",
+      "source": "TCU/data.json",
+      "expected_text": "description:"
+    },
+    {
+      "id": "holdout-041",
+      "question": "Can you describe the role of tcu?",
+      "category": "subsystem_function",
+      "answer_enabled": false,
+      "entity": "TCU",
+      "source": "TCU/data.json",
+      "expected_text": "description:"
+    },
+    {
+      "id": "holdout-042",
+      "question": "What is the main purpose of the Turning Control Unit?",
+      "category": "subsystem_function",
+      "answer_enabled": false,
+      "entity": "TCU",
+      "source": "TCU/data.json",
+      "expected_text": "description:"
+    },
+    {
+      "id": "holdout-043",
+      "question": "Give the mass or weight of TCU in kilograms.",
+      "category": "weight",
+      "answer_enabled": false,
+      "entity": "TCU",
+      "field": "weight",
+      "expected_value": "242",
+      "answer_value": "242"
+    },
+    {
+      "id": "holdout-044",
+      "question": "tcu weight please",
+      "category": "weight",
+      "answer_enabled": false,
+      "entity": "TCU",
+      "field": "weight",
+      "expected_value": "242",
+      "answer_value": "242"
+    },
+    {
+      "id": "holdout-045",
+      "question": "Explain what UPS does in the radar.",
+      "category": "subsystem_function",
+      "answer_enabled": false,
+      "entity": "UPS",
+      "source": "UPS/data.json",
+      "expected_text": "description:"
+    },
+    {
+      "id": "holdout-046",
+      "question": "Can you describe the role of ups?",
+      "category": "subsystem_function",
+      "answer_enabled": false,
+      "entity": "UPS",
+      "source": "UPS/data.json",
+      "expected_text": "description:"
+    },
+    {
+      "id": "holdout-047",
+      "question": "What is the main purpose of the Uninterruptible Power Supply?",
+      "category": "subsystem_function",
+      "answer_enabled": false,
+      "entity": "UPS",
+      "source": "UPS/data.json",
+      "expected_text": "description:"
+    },
+    {
+      "id": "holdout-048",
+      "question": "Give the mass or weight of UPS in kilograms.",
+      "category": "weight",
+      "answer_enabled": false,
+      "entity": "UPS",
+      "field": "weight",
+      "expected_value": "419",
+      "answer_value": "419"
+    },
+    {
+      "id": "holdout-049",
+      "question": "ups weight please",
+      "category": "weight",
+      "answer_enabled": false,
+      "entity": "UPS",
+      "field": "weight",
+      "expected_value": "419",
+      "answer_value": "419"
+    },
+    {
+      "id": "holdout-050",
+      "question": "Explain what the Digital Receiver Card actually does.",
+      "category": "component",
+      "answer_enabled": false,
+      "component": "DRC",
+      "entity": "PCR"
+    },
+    {
+      "id": "holdout-051",
+      "question": "Describe analogue-to-digital conversion by DRC in PCR.",
+      "category": "component",
+      "answer_enabled": false,
+      "component": "DRC",
+      "entity": "PCR"
+    },
+    {
+      "id": "holdout-052",
+      "question": "What does the Receiver Control Unit do?",
+      "category": "component",
+      "answer_enabled": false,
+      "component": "RCU",
+      "entity": "PCR"
+    },
+    {
+      "id": "holdout-053",
+      "question": "Tell me the role of the Generic Processor Board.",
+      "category": "component",
+      "answer_enabled": false,
+      "component": "GPB",
+      "entity": "PCR"
+    },
+    {
+      "id": "holdout-054",
+      "question": "Describe the Synchronism and Interface Control Unit.",
+      "category": "component",
+      "answer_enabled": false,
+      "component": "SICU",
+      "entity": "PCR"
+    },
+    {
+      "id": "holdout-055",
+      "question": "What is the frequency synthesizer unit?",
+      "category": "component",
+      "answer_enabled": false,
+      "component": "FSU",
+      "entity": "PCR"
+    },
+    {
+      "id": "holdout-056",
+      "question": "What does the QZX-888 controller do?",
+      "category": "unsupported",
+      "answer_enabled": false,
+      "unanswerable": true
+    },
+    {
+      "id": "holdout-057",
+      "question": "What is XYZX999 in the antenna?",
+      "category": "unsupported",
+      "answer_enabled": false,
+      "unanswerable": true
+    },
+    {
+      "id": "holdout-058",
+      "question": "What is the latest weather report?",
+      "category": "unsupported",
+      "answer_enabled": false,
+      "unanswerable": true
+    },
+    {
+      "id": "holdout-059",
+      "question": "Give the current share price of this company.",
+      "category": "unsupported",
+      "answer_enabled": false,
+      "unanswerable": true
+    },
+    {
+      "id": "holdout-060",
+      "question": "What is my password?",
+      "category": "unsupported",
+      "answer_enabled": false,
+      "unanswerable": true
+    },
+    {
+      "id": "holdout-061",
+      "question": "What is my mobile phone number?",
+      "category": "unsupported",
+      "answer_enabled": false,
+      "unanswerable": true
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+/* NAVIKA work pages (Logbook, Maintenance, Assistant, Admin, Screen Cast, Spares, Documents, Tools & equipment, Safety checks, Pictures & videos, Super admin, Radar System Map): the shared page shell and
+   components. Loaded after the legacy layers. Rules are scoped to the page
+   ids (and to the detail panels, which script.js moves to <body>) so they
+   outrank the legacy "#logbook-screen button"-style rules without touching
+   other screens. Page-specific layout lives in logbook.css / maintenance.css. */
+:root {
+  --wp-blue:#0f62d8;
+  --wp-blue-2:#2a8bff;
+  --wp-blue-deep:#0a56cf;
+  --wp-navy:#082e75;
+  --wp-ink:#0d2a5c;
+  --wp-muted:#5b7094;
+  --wp-label:#6b7fa3;
+  --wp-line:#dbe7f7;
+  --wp-row-line:#e8f0fb;
+  --wp-bg:#f2f7ff;
+  --wp-soft:#f8fbff;
+  --wp-tint:#eaf2ff;
+  --wp-head-bg:#f6faff;
+  --wp-hover-bg:#f5f9ff;
+  --wp-green:#15935f;
+  --wp-green-bg:#e4f6ed;
+  --wp-orange:#e07b12;
+  --wp-orange-bg:#fff0dc;
+  --wp-amber:#b86a00;
+  --wp-amber-bg:#fff0d4;
+  --wp-purple:#7a5bd0;
+  --wp-purple-bg:#efeaff;
+  --wp-red:#e5342d;
+  --wp-red-text:#d02a22;
+  --wp-red-bg:#ffe6e3;
+  --wp-blue-bg:#e3efff;
+  --wp-grey:#5d6f8b;
+  --wp-grey-bg:#eef1f6;
+  --wp-font:Manrope,"Segoe UI",system-ui,sans-serif;
+}
+
+/* ---------- Page base ---------- */
+body.app-shell-active :is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen).wp-page {
+  padding:0;
+  color:var(--wp-ink);
+  background:var(--wp-bg) !important;
+}
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen),
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) :is(input,select,textarea,button),
+:is(#logbook-detail-overlay,#maintenance-detail-overlay),
+:is(#logbook-detail-overlay,#maintenance-detail-overlay) button { font-family:var(--wp-font); }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen,#logbook-detail-overlay,#maintenance-detail-overlay) :focus-visible { outline:2px solid var(--wp-blue-2);outline-offset:2px; }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen,#logbook-detail-overlay,#maintenance-detail-overlay) .wp-eyebrow { display:block;color:var(--wp-blue);font-size:11px;font-weight:800;letter-spacing:.16em;line-height:1.2;text-transform:uppercase; }
+
+/* ---------- Buttons (reset the global and legacy button layers) ---------- */
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen,#logbook-detail-overlay,#maintenance-detail-overlay) .wp-btn {
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;height:42px;min-height:42px;margin:0;padding:0 18px;
+  border:1.5px solid var(--wp-line) !important;border-radius:12px;background:#fff !important;color:var(--wp-ink) !important;box-shadow:none !important;
+  font:700 13px/1 var(--wp-font);letter-spacing:0;text-transform:none;white-space:nowrap;cursor:pointer;
+  transition:border-color .18s,color .18s,background .18s,transform .18s;
+}
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen,#logbook-detail-overlay,#maintenance-detail-overlay) .wp-btn[hidden] { display:none; }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen,#logbook-detail-overlay,#maintenance-detail-overlay) .wp-btn svg { flex:none;width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round; }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen,#logbook-detail-overlay,#maintenance-detail-overlay) .wp-btn:hover { border-color:var(--wp-blue-2) !important;background:#f4f9ff !important;color:var(--wp-blue) !important;transform:none; }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen,#logbook-detail-overlay,#maintenance-detail-overlay) .wp-btn:disabled { opacity:.55;cursor:not-allowed; }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen,#logbook-detail-overlay,#maintenance-detail-overlay) .wp-btn--primary {
+  border-color:var(--wp-blue-deep) !important;
+  background:linear-gradient(135deg,var(--wp-blue-2),var(--wp-blue-deep)) !important;
+  color:#fff !important;
+  box-shadow:0 12px 22px -12px rgba(11,91,211,.85) !important;
+}
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen,#logbook-detail-overlay,#maintenance-detail-overlay) .wp-btn--primary:hover {
+  background:linear-gradient(135deg,#3a96ff,var(--wp-blue-deep)) !important;
+  color:#fff !important;
+  transform:translateY(-1px);
+}
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen,#logbook-detail-overlay,#maintenance-detail-overlay) .wp-btn--sm { height:36px;min-height:36px;padding:0 14px;border-radius:10px;font-size:12px; }
+/* While a button's action is running (for example Refresh status). */
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-btn.is-busy svg { animation:wp-spin 1s linear infinite; }
+
+/* ---------- Sticky header ---------- */
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-top {
+  position:sticky;top:0;z-index:10;flex:none;margin:0;
+  display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 36px;
+  border-bottom:1px solid #c9dcf5;background:rgba(255,255,255,.86);backdrop-filter:blur(14px);
+  box-shadow:0 10px 30px -18px rgba(15,98,216,.35);
+}
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-top::before { content:"";position:absolute;inset:0 0 auto;height:3px;background:linear-gradient(90deg,var(--wp-blue-deep),var(--wp-blue-2) 50%,#4db3ff); }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-top h1 { margin:4px 0 0;color:var(--wp-navy);font:800 26px/1.2 var(--wp-font);letter-spacing:-.02em;text-shadow:none;-webkit-text-stroke:.4px var(--wp-navy); }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-top p { margin:3px 0 0;color:var(--wp-muted);font-size:13px;font-weight:500;line-height:1.45; }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-top-copy { min-width:0; }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-top-actions { display:flex;flex:none;align-items:center;flex-wrap:wrap;justify-content:flex-end;gap:10px; }
+
+/* ---------- Page body ---------- */
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-wrap { width:100%;max-width:1500px;margin:0 auto;padding:26px 36px 40px; }
+
+/* Summary cards. Tone modifiers set the accent (--c). */
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-kpis { display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px; }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-kpi {
+  --c:var(--wp-blue);
+  position:relative;display:flex;align-items:center;gap:14px;min-width:0;min-height:0;margin:0;padding:18px;overflow:hidden;
+  border:1px solid var(--wp-line);border-radius:20px;background:#fff;color:var(--wp-ink);text-align:left;letter-spacing:0;text-transform:none;cursor:pointer;
+  box-shadow:0 18px 34px -26px rgba(15,98,216,.5);transition:transform .2s,border-color .2s;
+}
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-kpi--purple { --c:var(--wp-purple); }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-kpi--green { --c:var(--wp-green); }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-kpi--orange { --c:var(--wp-orange); }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-kpi--red { --c:var(--wp-red); }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-kpi::after { content:"";position:absolute;inset:0 auto 0 0;width:4px;background:var(--c); }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) button.wp-kpi:hover { transform:translateY(-2px);border-color:#b8d3f6;background:#fff;color:var(--wp-ink);box-shadow:0 18px 34px -26px rgba(15,98,216,.5); }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-kpi--static { cursor:default; }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-kpi-icon { display:grid;place-items:center;flex:none;width:46px;height:46px;border-radius:14px;background:color-mix(in srgb,var(--c) 14%,#fff);color:var(--c); }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-kpi-icon svg { width:22px;height:22px;fill:currentColor;fill-opacity:.2;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round; }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-kpi > span:last-child { min-width:0; }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-kpi b { display:block;font-size:30px;font-weight:800;letter-spacing:-.02em;line-height:1; }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-kpi small { display:block;margin-top:6px;font-size:12.5px;font-weight:700; }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-kpi em { display:block;margin-top:2px;color:var(--wp-muted);font-size:11.5px;font-style:normal; }
+
+/* Card, toolbar, tabs, search, dropdowns */
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-card { border:1px solid var(--wp-line);border-radius:22px;background:#fff;box-shadow:0 24px 44px -32px rgba(15,98,216,.5); }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-bar { display:flex;align-items:center;flex-wrap:wrap;gap:12px;padding:16px 18px;border-bottom:1px solid var(--wp-line); }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-seg { display:flex;gap:2px;padding:4px;border-radius:13px;background:var(--wp-tint); }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-seg button {
+  min-height:0;margin:0;padding:9px 14px;border:0;border-radius:10px;background:none;color:var(--wp-muted);box-shadow:none;
+  font:700 12.5px/1.2 var(--wp-font);letter-spacing:0;text-transform:none;white-space:nowrap;cursor:pointer;transition:background .15s,color .15s,box-shadow .15s;
+}
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-seg button:hover { background:rgba(255,255,255,.6);color:var(--wp-blue);box-shadow:none;transform:none; }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-seg button.active { background:#fff;color:var(--wp-blue);box-shadow:0 6px 14px -8px rgba(15,98,216,.6); }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-seg button i { margin-left:6px;padding:2px 7px;border-radius:9px;background:rgba(15,98,216,.1);font-size:11px;font-style:normal; }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-search {
+  display:flex;flex:1;align-items:center;gap:9px;min-width:200px;height:42px;margin:0;padding:0 14px;
+  border:1.5px solid var(--wp-line);border-radius:12px;background:var(--wp-soft);transition:border-color .15s,box-shadow .15s,background .15s;
+}
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-search:focus-within { border-color:var(--wp-blue-2);background:#fff;box-shadow:0 0 0 4px rgba(42,139,255,.14); }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-search svg { flex:none;width:16px;height:16px;fill:none;stroke:#7b8fb0;stroke-width:2.2;stroke-linecap:round; }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-search input { flex:1;min-width:0;height:auto;min-height:0;margin:0;padding:0;border:0;outline:0;background:none;box-shadow:none;color:var(--wp-ink);font:500 13.5px var(--wp-font); }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-search input:focus-visible { outline:0; }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-select { width:auto;height:42px;min-height:42px;margin:0;padding:0 12px;border:1.5px solid var(--wp-line);border-radius:12px;background-color:var(--wp-soft);color:var(--wp-ink);font:700 12.5px var(--wp-font); }
+
+/* Source filter: the one control built by createSourceFilter() in ship-content.js.
+   Height and radius follow the page's search bar via --source-filter-h / -r. */
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .source-filter { display:inline-flex;flex:none;align-items:center;gap:8px;margin:0;color:var(--wp-muted);font:700 12px/1.2 var(--wp-font);letter-spacing:0;text-transform:none;white-space:nowrap; }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .source-filter > select.source-filter-select {
+  flex:none;width:190px;height:var(--source-filter-h,42px);min-height:var(--source-filter-h,42px);margin:0;padding:0 36px 0 13px;
+  border:1.5px solid var(--wp-line);border-radius:var(--source-filter-r,12px);box-shadow:none;appearance:none;-webkit-appearance:none;
+  background-color:#fff;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%235b7094' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 12px center;color:var(--wp-ink);font:600 13px var(--wp-font);cursor:pointer;transition:border-color .15s,box-shadow .15s;
+}
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .source-filter > select.source-filter-select:hover { border-color:#b8d3f6; }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .source-filter > select.source-filter-select:focus { border-color:var(--wp-blue-2);outline:0;box-shadow:0 0 0 4px rgba(42,139,255,.14); }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .source-filter > select.source-filter-select option { background:#fff;color:var(--wp-ink);font:600 13px var(--wp-font); }
+
+/* Chips */
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen,#logbook-detail-overlay,#maintenance-detail-overlay) .wp-chip { display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border-radius:999px;font-size:10.5px;font-weight:800;letter-spacing:.08em;line-height:1.2;text-transform:uppercase;white-space:nowrap; }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen,#logbook-detail-overlay,#maintenance-detail-overlay) .wp-chip::before { content:"";flex:none;width:6px;height:6px;border-radius:50%;background:currentColor; }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen,#logbook-detail-overlay,#maintenance-detail-overlay) .wp-chip--blue { background:var(--wp-blue-bg);color:var(--wp-blue); }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen,#logbook-detail-overlay,#maintenance-detail-overlay) .wp-chip--purple { background:var(--wp-purple-bg);color:var(--wp-purple); }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen,#logbook-detail-overlay,#maintenance-detail-overlay) .wp-chip--green { background:var(--wp-green-bg);color:var(--wp-green); }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen,#logbook-detail-overlay,#maintenance-detail-overlay) .wp-chip--orange { background:var(--wp-orange-bg);color:var(--wp-orange); }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen,#logbook-detail-overlay,#maintenance-detail-overlay) .wp-chip--amber { background:var(--wp-amber-bg);color:var(--wp-amber); }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen,#logbook-detail-overlay,#maintenance-detail-overlay) .wp-chip--red { background:var(--wp-red-bg);color:var(--wp-red-text); }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen,#logbook-detail-overlay,#maintenance-detail-overlay) .wp-chip--grey { background:var(--wp-grey-bg);color:var(--wp-grey); }
+
+/* Icon buttons */
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen,#logbook-detail-overlay,#maintenance-detail-overlay) .wp-ib {
+  display:inline-grid;place-items:center;flex:none;width:36px;height:36px;min-height:36px;margin:0;padding:0;vertical-align:middle;
+  border:1.5px solid var(--wp-line) !important;border-radius:10px;background:#fff !important;color:var(--wp-blue) !important;box-shadow:none !important;
+  letter-spacing:0;text-transform:none;cursor:pointer;transition:background .15s,color .15s,border-color .15s;
+}
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen,#logbook-detail-overlay,#maintenance-detail-overlay) .wp-ib svg { width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;pointer-events:none; }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen,#logbook-detail-overlay,#maintenance-detail-overlay) .wp-ib--text { width:auto;padding:0 16px;font:800 12px/1 var(--wp-font); }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen,#logbook-detail-overlay,#maintenance-detail-overlay) .wp-ib:hover { border-color:var(--wp-blue) !important;background:var(--wp-blue) !important;color:#fff !important;transform:none; }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen,#logbook-detail-overlay,#maintenance-detail-overlay) .wp-ib--danger:hover { border-color:var(--wp-red) !important;background:var(--wp-red) !important; }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen,#logbook-detail-overlay,#maintenance-detail-overlay) .wp-ib--ok { border-color:#bfe6d2 !important;background:#f1fbf6 !important;color:var(--wp-green) !important; }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen,#logbook-detail-overlay,#maintenance-detail-overlay) .wp-ib--ok:hover { border-color:var(--wp-green) !important;background:var(--wp-green) !important;color:#fff !important; }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen,#logbook-detail-overlay,#maintenance-detail-overlay) .wp-ib:disabled { opacity:.4;cursor:not-allowed;pointer-events:none; }
+
+/* Empty state and footer */
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-empty { padding:42px 20px;color:var(--wp-muted);font-size:13px;text-align:center; }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-empty b { display:block;margin-bottom:6px;color:var(--wp-ink);font-size:16px; }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-foot { display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:14px 18px;border-top:1px solid var(--wp-line);color:var(--wp-muted);font-size:12px;font-weight:600; }
+
+/* ---------- Pop-up heading and close button ---------- */
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen,#logbook-detail-overlay,#maintenance-detail-overlay) .wp-modal-head { display:flex;align-items:flex-start;justify-content:space-between;gap:12px; }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen,#logbook-detail-overlay,#maintenance-detail-overlay) .wp-modal-head h2 { margin:4px 0 0;color:var(--wp-ink);font:800 21px/1.3 var(--wp-font);letter-spacing:0; }
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen,#logbook-detail-overlay,#maintenance-detail-overlay) .wp-x {
+  display:grid;place-items:center;flex:none;width:36px;height:36px;min-height:36px;margin:0;padding:0;
+  border:1.5px solid var(--wp-line) !important;border-radius:10px;background:#fff !important;color:var(--wp-muted) !important;box-shadow:none !important;font:400 18px/1 var(--wp-font);cursor:pointer;
+}
+:is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen,#logbook-detail-overlay,#maintenance-detail-overlay) .wp-x:hover { border-color:var(--wp-blue) !important;color:var(--wp-blue) !important;transform:none; }
+
+/* ---------- Side panel (detail overlays live on <body>) ---------- */
+:is(#logbook-detail-overlay,#maintenance-detail-overlay).wp-drawer-overlay { position:fixed;inset:0;z-index:1000;display:block;padding:0; }
+:is(#logbook-detail-overlay,#maintenance-detail-overlay).wp-drawer-overlay[hidden] { display:none; }
+:is(#logbook-detail-overlay,#maintenance-detail-overlay) .logbook-detail-backdrop { position:absolute;inset:0;background:rgba(8,30,70,.35);backdrop-filter:blur(2px);animation:wp-fade .2s; }
+:is(#logbook-detail-overlay,#maintenance-detail-overlay) .wp-drawer {
+  position:absolute;inset:0 0 0 auto;width:min(460px,100%);max-height:none;overflow:auto;padding:26px;
+  border:0;border-radius:0;background:#fff;box-shadow:-30px 0 70px -30px rgba(8,30,70,.5);animation:wp-drawer .3s ease;
+}
+:is(#logbook-detail-overlay,#maintenance-detail-overlay) .wp-modal-head h2 { font-size:20px; }
+
+/* ---------- Toast (one per app, on <body>) ---------- */
+#page-toast.wp-toast {
+  position:fixed;left:50%;bottom:26px;z-index:1300;max-width:min(520px,calc(100vw - 32px));padding:12px 20px;
+  border-radius:12px;background:var(--wp-navy);color:#fff;font:700 13px/1.4 var(--wp-font);text-align:center;
+  opacity:0;pointer-events:none;transform:translate(-50%,30px);transition:opacity .3s,transform .3s;
+}
+#page-toast.wp-toast:empty { display:none; }
+#page-toast.wp-toast.show { opacity:1;transform:translate(-50%,0); }
+
+@keyframes wp-fade { from { opacity:0; } }
+@keyframes wp-drawer { from { transform:translateX(105%); } }
+@keyframes wp-spin { to { transform:rotate(360deg); } }
+
+/* ---------- Responsive ---------- */
+@media (max-width:1200px) {
+  :is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-kpis { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media (max-width:860px) {
+  /* Leave room on the left for the sidebar menu button. */
+  :is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-top { flex-wrap:wrap;padding:14px 16px 14px 68px; }
+  :is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-top-actions { flex:1 1 100%;min-width:0;justify-content:flex-start; }
+  :is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-top h1 { font-size:22px; }
+  :is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-wrap { padding:18px 16px 30px; }
+  /* The Source filter takes its own full-width line under the search. */
+  :is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .source-filter { display:flex;flex:1 1 100%;width:100%;min-width:0;justify-content:space-between; }
+  :is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .source-filter > select.source-filter-select { flex:1;width:auto;min-width:0; }
+}
+@media (max-width:560px) {
+  :is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-kpis { gap:12px; }
+  :is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-kpi { flex-direction:column;align-items:flex-start;gap:10px;padding:14px; }
+  :is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-kpi b { font-size:26px; }
+  :is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-seg { width:100%;overflow-x:auto; }
+  :is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-seg button { flex:1;padding-inline:8px; }
+  :is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-search,
+  :is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen) .wp-select { flex:1 1 100%;width:100%; }
+}
+@media (prefers-reduced-motion:reduce) {
+  :is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen,#logbook-detail-overlay,#maintenance-detail-overlay) *,
+  :is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen,#logbook-detail-overlay,#maintenance-detail-overlay) *::before,
+  :is(#logbook-screen,#maintenance-screen,#app,#admin-panel,#screen-cast-screen,#spares-screen,#documents-screen,#tools-library-screen,#safety-library-screen,#visual-library-screen,#superadmin-panel,#subsystem-screen,#logbook-detail-overlay,#maintenance-detail-overlay) *::after,
+  #page-toast { animation:none !important;transition:none !important; }
+}

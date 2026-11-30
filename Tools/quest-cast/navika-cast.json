@@ -1,0 +1,10 @@
+{
+    "package":  "com.navika.cast",
+    "flavor":  "cast",
+    "version_code":  1,
+    "version_name":  "0.1.0",
+    "sha256":  "306c8e0db8d9654f596efac0deaa49287d13a09351573bd71d4a453a7848968b",
+    "protocol":  "NCP/1",
+    "signing":  "debug",
+    "built_at":  "2026-10-07T11:13:09Z"
+}

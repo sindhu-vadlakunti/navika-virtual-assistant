@@ -1,0 +1,120 @@
+[
+  {
+    "text": "ng\nthe corresponding commands to the internal radiofrequency hardware modules\nof the PCR, according to the parameters of the current operational mode. From\nthe Software point of view, this is accomplished by interfacing with the Digital\nSynthesis Unit (DSU) and the rest of the HW modules (IFAU, LOSU, FUCU, and\nRFOU).\nd) Embedded with the waveform generation function, the SW-PCR is also\nresponsible for programming the generation of the synchronization and timing\nsignals by the SICU.\ne) SR detection channels:\n3D ASR TM PI V1 RESTRICTED 109\nE C M R\nL\nC\nJ\nC\no\nF\no\nR F S i g n a l\nn t r o l M e s s a g\nS y n c h r o n i s m\nF r e q u e n c y C o\nS t a t e /B IT E ,\nS u p e r v is io n ,\nn f ig u r a t io n F ile\nR a w D a t a\nA C P o w e r\nd\ns\ne\ne\nD I S\nR\nS\nC\nH\nPT OR\nP\nC\nP\nO\nWI\nB\nG\nG\nR\nS\nEU\nT\nRT\nO R",
+    "metadata": {
+      "unit_type": "page",
+      "unit_number": 141,
+      "folder": "PDFS",
+      "source_file": "Technical Manual Part I_Vol 1_ASR#6.pdf",
+      "slide_title": "",
+      "doc_type": "pdf",
+      "extraction_method": "text"
+    }
+  },
+  {
+    "text": "RESTRICTED\n3.2.2.4.1 Synchronization and Control Process (SCP)\nThe Synchronization and Control Process (SCP) manages SR operation, control, monitoring,\nalong with processing and data report. In addition, it gathers several functions which are\nsynchronously executed. The various features are:\na) Configuration Control and Monitoring of Subsystems: The important activities\nare:\ni. Dual Rotation Control Unit (DRCU): The SCP interfaces with this unit to\ncommand the antenna to start / stop rotation according to the local /\nremote operator commands and the rotation rate related to the currently\nactive operating mode. Monitoring and BIT information is also collected\nby the SCP and integrated with the rest of the system status information.\nii. Auxiliary Sensors within the Radar: These sensors provide information on\nthe environmental conditions (temperature, humidity, etc.).\niii. Auxiliary Safety Interlocks: The SCP also monitors the state of safety and\nadditional interlocks (rotation interlock, stand-by, battleshort, temperature\nprotection, power supply, etc.)\nb) Management of SR Operating Parameters: The SR will receive the\ncorresponding control commands from the external entities using NIU\ndepending on the radar control mode. These commands are sent to the PCR\n(SCP) through the CPR, the subsystem responsible for managing the control\nmodes and integrating local and remote-control commands.",
+    "metadata": {
+      "folder": "PDFS",
+      "slide_title": "",
+      "doc_type": "pdf",
+      "extraction_method": "text",
+      "unit_number": 144,
+      "unit_type": "page",
+      "source_file": "Technical Manual Part I_Vol 1_ASR#6.pdf"
+    }
+  },
+  {
+    "text": "are sent to the PCR\n(SCP) through the CPR, the subsystem responsible for managing the control\nmodes and integrating local and remote-control commands. The SCP will\nconsider different parameters affecting radar operation and subsystem control\nand configuration:\ni. SR Operating Modes\nii. SR Operating Frequency Modes\niii. SR Radiation On/Off\niv. SR EMCON\nThe operating modes mainly determines the transmission beam sequence.\nc) Management of Signal Synthesis Functions: The execution of the signal\nsynthesis is performed and controlled by the Digital Synthesis Unit (DSU)\nintegrated within the PCR. However, this board needs to be programmed with\nthe parameters that specify the kind of waveform to be generated (frequency,\nmodulation, pulse length, timing, etc.). This information is synchronously\nprovided by the SCP, according to the currently applicable operating mode\nparameters.\n112 RESTRICTED 3D ASR TM PI V1",
+    "metadata": {
+      "unit_type": "page",
+      "folder": "PDFS",
+      "unit_number": 144,
+      "slide_title": "",
+      "extraction_method": "text",
+      "doc_type": "pdf",
+      "source_file": "Technical Manual Part I_Vol 1_ASR#6.pdf"
+    }
+  },
+  {
+    "text": "RESTRICTED\nCHAPTER VII\nEnvironment Monitoring and Control Unit\n7\n7.1 Environment Monitoring and Control Unit\nRefer Table 7-1 for line replaceable unit of EMCU assembly\u2019s part list.\nTable 7-1: Environment Monitoring and Control Unit\nFig No.\nSl. Assemble / Sub- Manufacture\u2019s of Page\nFind No. Qty.\nNo. assembly Part No. Volume No\n2\n(1) (2) (3) (4) (5) (6) (7)\na. CHASIS EMCU 109100004408 MP1 1 Fig 7-1 39\nb. DRCU GROUND HUB 3 200100019211 MP2 1 Fig 7-1 39\nDRCU GROUND\nc. 109400009129 MP3 1 Fig 7-1 39\nTHREADED ROD\nIDENTIFICATION\nd. 384300003825 MP4 1 Fig 7-1 39\nLABEL\nINTERIOR\ne. REINFORCEMENT RAL 200100019396 MP5 2 Fig 7-1 39\n7037\nEXTERIOR\nf. REINFORCEMENT RAL 200100019397 MP6 2 Fig 7-1 39\n7037\nSHOCK ABSORBER\ng. 200100019398 MP7 2 Fig 7-1 39\nPLATE RAL 7037\nh. PLC EMCU 104100003884 A1 1 Fig 7-1 39\nINT MAGNETOTER 2P H2 (CB1,\nj. 456600000209 2 Fig 7-1 39\n6A CURVA C IC60H CB2)\nk. CABLE COMM.1 PLC 102100009259 W1 1 Fig 7-1 39\nl. CABLE COMM.2 PLC 102100009260 W2 1 Fig 7-1 39\n3D-ASR_TM PIV V1 RESTRICTED 19",
+    "metadata": {
+      "source_file": "Technical Manual_Part IV_Vol 1_ASR#6.pdf",
+      "doc_type": "pdf",
+      "unit_type": "page",
+      "folder": "PDFS",
+      "unit_number": 51,
+      "extraction_method": "text",
+      "slide_title": ""
+    }
+  },
+  {
+    "text": "OVERVIEW OF BELOW DECK EQUIPMENTS\nSynchronization and Control Process (SCP)\n\nManages SR operation, control, monitoring, along with processing and data report.\n\nConfiguration Control and Monitoring of Subsystems:\n\tDual Rotation Control Unit (DRCU)\n\tAuxiliary Sensors within the Radar\n\tAuxiliary Safety Interlocks\nUNCLASSIFIED\n53",
+    "metadata": {
+      "unit_number": 53,
+      "slide_title": "OVERVIEW OF BELOW DECK EQUIPMENTS",
+      "doc_type": "pptx",
+      "source_file": "DAY 2 SESSION 1 & SESSION 2 -  TECHNICAL DESCRIPTION OF BELOW DECK EQPTS.pptx",
+      "unit_type": "slide",
+      "folder": "PPTS",
+      "extraction_method": "text"
+    }
+  },
+  {
+    "text": "OVERVIEW OF BELOW DECK EQUIPMENTS\nManagement of SR Operating Parameters:\n\nThe SCP will consider different parameters affecting radar operation and subsystem control and configuration:\n i. SR Operating Modes\n\tii. SR Operating Frequency Modes\n\tiii. SR Radiation On/Off\n\tiv. SR EMCON\n\nManagement of Signal Synthesis Functions:\n\nThe execution of the signal synthesis is performed and controlled by the Digital Synthesis Unit (DSU) integrated within the PCR\nUNCLASSIFIED\n54",
+    "metadata": {
+      "extraction_method": "text",
+      "unit_type": "slide",
+      "folder": "PPTS",
+      "slide_title": "OVERVIEW OF BELOW DECK EQUIPMENTS",
+      "source_file": "DAY 2 SESSION 1 & SESSION 2 -  TECHNICAL DESCRIPTION OF BELOW DECK EQPTS.pptx",
+      "unit_number": 54,
+      "doc_type": "pptx"
+    }
+  },
+  {
+    "text": "OVERVIEW OF BELOW DECK EQUIPMENTS\nSynchronization and Control Process (SCP)\n\nManages SR operation, control, monitoring, along with processing and data report.\n\nConfiguration Control and Monitoring of Subsystems:\n\tDual Rotation Control Unit (DRCU)\n\tAuxiliary Sensors within the Radar\n\tAuxiliary Safety Interlocks\nUNCLASSIFIED\n53",
+    "metadata": {
+      "slide_title": "OVERVIEW OF BELOW DECK EQUIPMENTS",
+      "extraction_method": "text",
+      "unit_type": "slide",
+      "folder": "PPTS",
+      "source_file": "DAY 2 SESSION 1 AND 2  -  TECHNICAL DESCRIPTION OF BELOW DECK EQPTS.pptx",
+      "unit_number": 53,
+      "doc_type": "pptx"
+    }
+  },
+  {
+    "text": "OVERVIEW OF BELOW DECK EQUIPMENTS\nManagement of SR Operating Parameters:\n\nThe SCP will consider different parameters affecting radar operation and subsystem control and configuration:\n i. SR Operating Modes\n\tii. SR Operating Frequency Modes\n\tiii. SR Radiation On/Off\n\tiv. SR EMCON\n\nManagement of Signal Synthesis Functions:\n\nThe execution of the signal synthesis is performed and controlled by the Digital Synthesis Unit (DSU) integrated within the PCR\nUNCLASSIFIED\n54",
+    "metadata": {
+      "extraction_method": "text",
+      "slide_title": "OVERVIEW OF BELOW DECK EQUIPMENTS",
+      "unit_type": "slide",
+      "unit_number": 54,
+      "source_file": "DAY 2 SESSION 1 AND 2  -  TECHNICAL DESCRIPTION OF BELOW DECK EQPTS.pptx",
+      "doc_type": "pptx",
+      "folder": "PPTS"
+    }
+  },
+  {
+    "text": "major_units: SCG (Signal Generation Unit), RPG (Radar Processing Group), GPB (Generic Processor Boards), RCU (Receiver Control Unit), RXU (Receiver Unit), SICU (Synchronism and Interface Control Unit), RSGSA (Radar Signal Generation Power Supply Unit), RFOU (Radio Frequency Output Unit), DSU (Digital Synthesis Unit)",
+    "metadata": {
+      "doc_type": "subsystem_data",
+      "folder": "subsystems",
+      "source_file": "C:\\Users\\tharu\\Downloads\\3d_asr_agent_rag\\Processed_Dataset\\PCR\\data.json",
+      "subsystem": "PCR",
+      "unit_number": "PCR",
+      "unit_type": "specification"
+    }
+  },
+  {
+    "text": "rf_path_details:\n  path: DSU -> RFOU -> SDR (AAG) -> Antenna\n  monitoring: Test signals can be routed to Test Front-End (Antenna) or RPG for calibration.",
+    "metadata": {
+      "subsystem": "PCR",
+      "doc_type": "subsystem_data",
+      "source_file": "C:\\Users\\tharu\\Downloads\\3d_asr_agent_rag\\Processed_Dataset\\PCR\\data.json",
+      "unit_number": "PCR",
+      "unit_type": "specification",
+      "folder": "subsystems"
+    }
+  }
+]

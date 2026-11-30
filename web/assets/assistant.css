@@ -1,0 +1,436 @@
+/* NAVIKA Assistant page. The header, buttons and colours come from
+   work-pages.css; this file holds the conversation, answer cards, composer
+   and history panel. Loaded last and scoped to #app (and the history dialog)
+   so it outranks the earlier Assistant layers without touching other pages.
+   The conversation still scrolls with the document; the header stays pinned
+   and the composer stays fixed at the bottom. */
+body.app-shell-active #app {
+  --assistant-col:900px;
+  --assistant-gutter:clamp(24px,3vw,36px);
+  --assistant-composer-bottom:20px;
+  padding:0 0 calc(var(--assistant-composer-height,110px) + var(--assistant-composer-bottom) + 24px);
+  color:var(--wp-ink);
+  background:radial-gradient(60% 40% at 50% 0,#e4efff,transparent),var(--wp-bg);
+  font-family:var(--wp-font);
+}
+
+/* ---------- Header (pinned while the conversation scrolls) ---------- */
+body.app-shell-active #app .assistant-page-header.wp-top {
+  position:sticky;top:0;z-index:20;align-items:center;gap:16px;
+  max-width:none;width:auto;margin:0;padding:16px 36px;
+  border:0;border-bottom:1px solid #c9dcf5;border-radius:0;background:#fff;
+  box-shadow:0 10px 30px -18px rgba(15,98,216,.35);
+}
+body.app-shell-active #app .assistant-page-header h1 { margin:4px 0 0;color:var(--wp-navy);font:800 26px/1.2 var(--wp-font);letter-spacing:-.02em; }
+body.app-shell-active #app .assistant-page-header p { margin:3px 0 0;color:var(--wp-muted);font-size:13px;font-weight:500;line-height:1.45; }
+body.app-shell-active #app .assistant-brandline { display:flex;align-items:center;flex-wrap:wrap;gap:8px; }
+body.app-shell-active #app .assistant-brandline .wp-eyebrow { display:inline-flex;align-items:center;gap:8px; }
+body.app-shell-active #app .assistant-brandline .wp-eyebrow i { width:8px;height:8px;border-radius:50%;background:#26b873;box-shadow:0 0 0 4px rgba(38,184,115,.18); }
+body.app-shell-active #app .assistant-health { color:var(--wp-muted);font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase; }
+body.app-shell-active #app .assistant-header-actions .wp-btn > span { display:inline; }
+
+/* ---------- Conversation column ---------- */
+body.app-shell-active #app .assistant-layout { max-width:none;width:100%;margin:0;padding:0 var(--assistant-gutter); }
+body.app-shell-active #app .assistant-workspace { max-width:var(--assistant-col);width:100%;margin:0 auto; }
+body.app-shell-active #app .assistant-workspace #chat-log { display:flex;flex-direction:column;gap:22px;padding:26px 0 10px; }
+body.app-shell-active #app.assistant-has-messages #chat-log { padding-left:0;padding-right:0; }
+body.app-shell-active #app.assistant-has-messages .assistant-conversation-title { margin:22px 0 0;color:var(--wp-muted);font-size:12px;font-weight:700; }
+
+/* Welcome */
+body.app-shell-active #app .assistant-welcome { display:grid;justify-items:center;width:100%;margin:0 auto;padding:34px 0 4px;text-align:center;background:none; }
+body.app-shell-active #app .assistant-welcome-mark { width:92px;height:92px;margin:0;border:0;border-radius:28px;background:#fff;box-shadow:0 24px 50px -20px rgba(15,98,216,.55),0 0 0 8px rgba(42,139,255,.1); }
+body.app-shell-active #app .assistant-welcome-mark::before { display:none; }
+body.app-shell-active #app .assistant-welcome-mark img { width:60px;height:60px;border-radius:0; }
+body.app-shell-active #app .assistant-welcome > .assistant-eyebrow { display:block;margin-top:20px;color:var(--wp-blue);font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase; }
+body.app-shell-active #app .assistant-welcome h2 { margin:8px 0 0;color:var(--wp-ink);font:800 clamp(38px,5vw,54px)/1.1 var(--wp-font);letter-spacing:-.04em; }
+body.app-shell-active #app .assistant-welcome > p { max-width:none;margin:10px 0 0;color:var(--wp-muted);font-size:16px; }
+body.app-shell-active #app .assistant-quick-prompts { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;width:100%;max-width:780px;margin:30px 0 0; }
+body.app-shell-active #app .assistant-quick-prompts button {
+  display:grid;grid-template-columns:44px minmax(0,1fr);grid-template-rows:auto auto;column-gap:14px;align-content:start;align-items:start;
+  min-height:0;margin:0;padding:18px;border:1px solid var(--wp-line);border-radius:20px;background:#fff;color:var(--wp-ink);
+  text-align:left;letter-spacing:0;text-transform:none;box-shadow:none;cursor:pointer;transition:transform .2s,border-color .2s,box-shadow .2s;
+}
+/* An odd last card sits centred under the others. */
+body.app-shell-active #app .assistant-quick-prompts button:last-child:nth-child(odd) { grid-column:1/-1;justify-self:center;width:calc(50% - 7px); }
+body.app-shell-active #app .assistant-quick-prompts button:hover { transform:translateY(-2px);border-color:#b8d3f6;background:#fff;box-shadow:0 18px 34px -22px rgba(15,98,216,.55); }
+body.app-shell-active #app .assistant-prompt-icon { grid-row:1/3;box-sizing:border-box;width:44px;height:44px;margin:0;padding:11px;border-radius:13px;background:linear-gradient(135deg,#e4f0ff,#cfe3ff);color:var(--wp-blue);fill:currentColor;fill-opacity:.2;stroke-width:1.9; }
+body.app-shell-active #app .assistant-prompt-arrow { display:none; }
+body.app-shell-active #app .assistant-quick-prompts button b { color:var(--wp-ink);font-size:14.5px;font-weight:700;line-height:1.35; }
+body.app-shell-active #app .assistant-quick-prompts button span { margin-top:4px;color:var(--wp-muted);font-size:12.5px;font-weight:500;line-height:1.45; }
+body.app-shell-active #app .assistant-quick-prompts button:hover b { color:var(--wp-ink); }
+body.app-shell-active #app .assistant-quick-prompts button:hover span { color:var(--wp-muted); }
+
+/* ---------- Messages ---------- */
+body.app-shell-active #app .msg { max-width:none;margin:0;padding:0;border:0;background:none;box-shadow:none;color:var(--wp-ink);font:500 14px/1.6 var(--wp-font); }
+/* Bot replies are markup (plain answers already turn line breaks into <br>), so
+   whitespace between tags must not render as blank lines. */
+body.app-shell-active #app .assistant-workspace .msg.bot { white-space:normal; }
+body.app-shell-active #app .assistant-workspace .msg.user {
+  align-self:flex-end;max-width:min(70%,620px);padding:16px 20px;border-radius:22px 22px 6px 22px;
+  background:linear-gradient(135deg,var(--wp-blue-2),var(--wp-blue-deep));font-size:15px;font-weight:700;line-height:1.5;
+  box-shadow:0 18px 30px -18px rgba(11,91,211,.8);
+}
+body.app-shell-active #app .assistant-workspace .msg.bot {
+  position:relative;align-self:stretch;max-width:none;margin-left:48px;padding:24px;
+  border:1px solid var(--wp-line);border-radius:24px;background:#fff;box-shadow:0 26px 50px -34px rgba(15,98,216,.55);
+}
+/* The "N" avatar sits in its own column to the left of every reply. */
+body.app-shell-active #app .assistant-workspace .msg.bot::before {
+  content:"N";position:absolute;inset:0 auto auto -48px;display:grid;place-items:center;width:36px;height:36px;margin:0;padding:0;
+  border:0;border-radius:12px;background:linear-gradient(135deg,var(--wp-blue-2),var(--wp-blue-deep));color:#fff;
+  font:800 14px/1 var(--wp-font);box-shadow:0 8px 16px -8px rgba(11,91,211,.8);
+}
+body.app-shell-active #app .msg .assistant-message-time { display:block;margin-top:10px;color:#8a9bb8;font-size:11px;font-weight:600;opacity:1; }
+body.app-shell-active #app .assistant-workspace .msg.user .assistant-message-time { margin-top:8px;color:rgba(255,255,255,.78) !important;text-align:right; }
+body.app-shell-active #app .assistant-workspace .msg.bot.assistant-thinking { display:flex;align-items:center;gap:12px;align-self:flex-start;width:max-content;max-width:100%;padding:16px 20px;border-radius:18px;color:var(--wp-muted);font-weight:600;box-shadow:none; }
+body.app-shell-active #app .assistant-thinking-dots { display:flex;gap:5px; }
+body.app-shell-active #app .assistant-thinking-dots i { width:8px;height:8px;border-radius:50%;background:#8fb4ee;animation:assistant-dot 1s infinite; }
+body.app-shell-active #app .assistant-thinking-dots i:nth-child(2) { animation-delay:.15s; }
+body.app-shell-active #app .assistant-thinking-dots i:nth-child(3) { animation-delay:.3s; }
+@keyframes assistant-dot { 50% { transform:translateY(-5px);background:var(--wp-blue); } }
+body.app-shell-active #app .assistant-workspace .msg.bot.error { color:#c0392b;font-weight:700; }
+
+/* ---------- Answer card ---------- */
+/* Earlier layers set white-space:pre-line on replies; inside structured cards
+   that turns markup line breaks into blank lines, so reset it here. */
+body.app-shell-active #app .work-answer-card,
+body.app-shell-active #app .fixed-fault-display { display:block;margin:0;padding:0;border:0;background:none;box-shadow:none;white-space:normal; }
+body.app-shell-active #app .work-answer-card h3,
+body.app-shell-active #app .fixed-fault-display h3 { margin:6px 0 0;color:var(--wp-ink);font:800 21px/1.25 var(--wp-font);letter-spacing:-.015em; }
+body.app-shell-active #app .work-answer-summary,
+body.app-shell-active #app .work-answer-card > p { margin:8px 0 0;color:var(--wp-muted);font-size:13.5px;line-height:1.6; }
+body.app-shell-active #app .assistant-block-head { display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:0 0 12px; }
+body.app-shell-active #app .assistant-block-head b { color:var(--wp-ink);font-size:15.5px;font-weight:800;letter-spacing:0;text-transform:none; }
+body.app-shell-active #app .assistant-block-head small { color:var(--wp-muted);font-size:12px;font-weight:700; }
+
+/* Safety checks */
+body.app-shell-active #app .work-answer-safety { margin:20px 0 0;padding:16px 18px;border:1.5px solid #f3dca4;border-radius:18px;background:#fff8e8;box-shadow:none; }
+body.app-shell-active #app .work-answer-safety .assistant-block-head { margin-bottom:8px; }
+body.app-shell-active #app .work-answer-safety .assistant-block-head b { color:#8a5a00; }
+body.app-shell-active #app .work-answer-safety .assistant-block-head small { color:#a97a1f; }
+body.app-shell-active #app .work-answer-safety ul { display:grid;gap:9px;margin:0;padding:0;list-style:none; }
+body.app-shell-active #app .work-answer-safety li { display:flex;align-items:flex-start;gap:10px;color:#6b4a07;font-size:14px;font-weight:600;line-height:1.55; }
+body.app-shell-active #app .work-answer-safety li svg { flex:none;width:18px;height:18px;margin-top:2px;fill:#f6c453;fill-opacity:.5;stroke:#b87500;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round; }
+
+/* Procedure steps: ALWAYS one vertical column, one step per row. The list has
+   its own class (no shared "steps" name), forces block layout and resets any
+   grid, multi-column or flex setting another stylesheet could apply. */
+body.app-shell-active #app .assistant-procedure-block { margin:24px 0 0; }
+body.app-shell-active #app ol.assistant-procedure-list {
+  display:block !important;grid-template-columns:none !important;columns:auto !important;column-count:auto !important;flex-direction:column !important;
+  float:none !important;width:auto !important;margin:0;padding:4px 24px;list-style:none;counter-reset:none;white-space:normal;
+  border:1px solid var(--wp-line);border-radius:20px;background:#fbfdff;
+}
+/* Each step is one full-width row: number on the left, text on the right. */
+body.app-shell-active #app ol.assistant-procedure-list > li.assistant-procedure-step {
+  display:grid !important;grid-template-columns:36px minmax(0,1fr);align-items:start;gap:18px;
+  float:none !important;clear:both;width:auto !important;max-width:none !important;margin:0;padding:18px 0;border:0;border-top:1px solid #e4eefb;border-radius:0;background:none;box-shadow:none;
+}
+body.app-shell-active #app ol.assistant-procedure-list > li.assistant-procedure-step:first-child { border-top:0; }
+body.app-shell-active #app .assistant-procedure-number { display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--wp-blue-2),var(--wp-blue-deep));color:#fff;font-size:15px;font-weight:800;box-shadow:0 8px 14px -8px rgba(11,91,211,.8); }
+body.app-shell-active #app .assistant-procedure-text { min-width:0; }
+body.app-shell-active #app .assistant-procedure-text b { display:block;color:var(--wp-ink);font-size:17px;font-weight:600;line-height:1.6;overflow-wrap:anywhere; }
+body.app-shell-active #app .assistant-procedure-text p { margin:6px 0 0;color:#4f648a;font-size:14px;line-height:1.65; }
+
+/* Tools */
+body.app-shell-active #app .work-answer-tools { margin:24px 0 0;padding:0;border:0;background:none; }
+body.app-shell-active #app .assistant-tool-cards { display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px; }
+body.app-shell-active #app .work-answer-tools button.assistant-tool-card {
+  display:flex;align-items:center;gap:14px;width:100%;height:auto;min-height:0;margin:0;padding:10px;
+  border:1px solid var(--wp-line);border-radius:16px;background:#f8fbff;color:var(--wp-ink);box-shadow:none;
+  font:inherit;letter-spacing:0;text-align:left;text-transform:none;cursor:pointer;transition:border-color .15s,background .15s;
+}
+body.app-shell-active #app .work-answer-tools button.assistant-tool-card:hover { border-color:#a9c8f3;background:#f1f7ff;color:var(--wp-ink);transform:none; }
+body.app-shell-active #app .assistant-tool-icon { display:grid;place-items:center;flex:none;width:56px;height:56px;border-radius:13px;background:#e6f0ff;color:var(--wp-blue); }
+body.app-shell-active #app .assistant-tool-icon svg { width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round; }
+body.app-shell-active #app .assistant-tool-card b { color:var(--wp-ink);font-size:14px;font-weight:700;line-height:1.4;letter-spacing:0;text-transform:none; }
+
+/* Checks, escalation, fixed-fault notices */
+body.app-shell-active #app .work-answer-checks,
+body.app-shell-active #app .work-answer-escalation,
+body.app-shell-active #app .fixed-fault-notices { margin:20px 0 0;padding:16px 18px;border:1px solid var(--wp-line);border-radius:18px;background:#f8fbff;box-shadow:none; }
+body.app-shell-active #app .work-answer-checks { border-color:#bfe6d2;background:#f1fbf6; }
+body.app-shell-active #app .work-answer-checks .assistant-block-head,
+body.app-shell-active #app .work-answer-escalation .assistant-block-head { margin-bottom:8px; }
+body.app-shell-active #app .work-answer-checks ul { display:grid;gap:6px;margin:0;padding-left:20px;color:#245c43;font-size:14px;line-height:1.55; }
+body.app-shell-active #app .work-answer-escalation p,
+body.app-shell-active #app .fixed-fault-notices p { margin:0;color:#4f648a;font-size:14px;line-height:1.55; }
+
+/* Sources */
+body.app-shell-active #app .work-answer-sources { display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:16px 0 0;padding:0;border:0;color:var(--wp-muted);font-size:12px;font-weight:600; }
+body.app-shell-active #app .work-answer-sources em { padding:5px 11px;border:1px solid var(--wp-line);border-radius:999px;background:#fff;color:var(--wp-ink);font-size:11.5px;font-style:normal; }
+
+/* Related videos */
+body.app-shell-active #app .assistant-related-videos { margin:24px 0 0;padding:0;border:0;background:none; }
+body.app-shell-active #app .related-videos-heading { display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:0 0 12px; }
+body.app-shell-active #app .related-videos-heading > span { color:var(--wp-ink);font-size:15.5px;font-weight:800;letter-spacing:0;text-transform:none; }
+body.app-shell-active #app .related-videos-heading > small { color:var(--wp-muted);font-size:12px;font-weight:700;letter-spacing:0;text-transform:none; }
+body.app-shell-active #app .related-videos-list { display:grid;gap:10px; }
+body.app-shell-active #app .assistant-video-card { display:grid;grid-template-columns:112px minmax(0,1fr) auto;align-items:center;gap:16px;padding:12px;border:1px solid var(--wp-line);border-radius:16px;background:#f8fbff;box-shadow:none; }
+body.app-shell-active #app .assistant-video-card > img { width:112px;height:auto;aspect-ratio:16/10;border-radius:12px;object-fit:cover;background:linear-gradient(135deg,#0d2a5c,var(--wp-blue-2)); }
+body.app-shell-active #app .assistant-video-info strong { display:block;color:var(--wp-ink);font-size:14px;font-weight:700;line-height:1.35; }
+body.app-shell-active #app .assistant-video-card .video-watch-button {
+  height:40px;min-height:40px;margin:0;padding:0 16px;border:1.5px solid var(--wp-blue-deep);border-radius:12px;
+  background:linear-gradient(135deg,var(--wp-blue-2),var(--wp-blue-deep));color:#fff;font:700 13px/1 var(--wp-font);letter-spacing:0;text-transform:none;white-space:nowrap;
+  box-shadow:0 12px 22px -12px rgba(11,91,211,.85);
+}
+body.app-shell-active #app .assistant-video-card .video-watch-button:hover { transform:translateY(-1px);color:#fff;background:linear-gradient(135deg,#3a96ff,var(--wp-blue-deep)); }
+
+/* ---------- Reply actions: Listen | ... | Send to Visual Guide | Record work ---------- */
+/* An earlier layer (professional.css, "Assistant response actions") forces
+   these buttons with !important, so the overrides here must be !important
+   too; they win on specificity. */
+body.app-shell-active #app .msg.bot .message-actions { display:flex !important;align-items:center !important;flex-wrap:wrap !important;gap:10px !important;margin:20px 0 0 !important;padding:18px 0 0 !important;border:0 !important;border-top:1px solid var(--wp-line) !important;background:none !important; }
+body.app-shell-active #app .msg.bot .message-action-group { display:flex !important;align-items:center !important;flex-wrap:wrap !important;gap:8px !important;margin:0 !important;padding:0 !important;border:0 !important;background:none !important; }
+body.app-shell-active #app .msg.bot .clarification-action { order:0 !important;flex-basis:100% !important; }
+body.app-shell-active #app .msg.bot .read-aloud-row { order:1 !important; }
+body.app-shell-active #app .msg.bot .visual-guide-action { order:2 !important;margin-left:auto !important; }
+body.app-shell-active #app .msg.bot .work-record-action { order:3 !important;margin-left:auto !important; }
+body.app-shell-active #app .msg.bot .message-actions:has(.visual-guide-action) .work-record-action { margin-left:0 !important; }
+body.app-shell-active #app .msg.bot .message-actions > .read-aloud-btn { order:1 !important; }
+body.app-shell-active #app .msg.bot .message-action-group button,
+body.app-shell-active #app .msg.bot .message-actions > .read-aloud-btn { display:inline-flex !important;align-items:center !important;gap:8px !important;height:44px !important;min-height:44px !important;margin:0 !important;padding:0 18px !important;border:1.5px solid var(--wp-line) !important;border-radius:12px !important;background:#fff !important;color:var(--wp-ink) !important;box-shadow:none !important;font:700 13px/1 var(--wp-font) !important;letter-spacing:0 !important;text-transform:none !important;white-space:nowrap !important;cursor:pointer !important;transition:border-color .18s,color .18s,background .18s,transform .18s !important; }
+body.app-shell-active #app .msg.bot .message-action-group button:hover,
+body.app-shell-active #app .msg.bot .message-actions > .read-aloud-btn:hover { border-color:var(--wp-blue-2) !important;background:#f4f9ff !important;color:var(--wp-blue) !important;transform:none !important;box-shadow:none !important; }
+body.app-shell-active #app .msg.bot .message-action-group button:disabled { opacity:.55 !important;cursor:not-allowed !important; }
+body.app-shell-active #app .msg.bot .message-action-group button::after { content:none !important; }
+/* Icons are drawn with the button's text colour. */
+body.app-shell-active #app .msg.bot .read-aloud-btn::before,
+body.app-shell-active #app .msg.bot .visual-guide-launch::before,
+body.app-shell-active #app .msg.bot .work-record-launch::before { content:"" !important;display:block !important;flex:none !important;width:16px !important;height:16px !important;margin:0 !important;background:currentColor !important;-webkit-mask:var(--icon) center/contain no-repeat !important;mask:var(--icon) center/contain no-repeat !important; }
+body.app-shell-active #app .msg.bot .read-aloud-btn { --icon:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M4 10v4M8 7v10M12 4v16M16 8v8M20 11v2'/%3E%3C/svg%3E"); }
+body.app-shell-active #app .msg.bot .visual-guide-launch { --icon:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 9a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3h-2.5l-1.5-2h-4l-1.5 2H6a3 3 0 0 1-3-3z'/%3E%3Ccircle cx='8.5' cy='12' r='1'/%3E%3Ccircle cx='15.5' cy='12' r='1'/%3E%3C/svg%3E"); }
+body.app-shell-active #app .msg.bot .work-record-launch { --icon:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 20h4L19 9l-4-4L4 16z'/%3E%3C/svg%3E"); }
+body.app-shell-active #app .msg.bot .message-action-group .visual-guide-launch { border-color:var(--wp-blue-deep) !important;background:linear-gradient(135deg,var(--wp-blue-2),var(--wp-blue-deep)) !important;color:#fff !important;box-shadow:0 12px 22px -12px rgba(11,91,211,.85) !important; }
+body.app-shell-active #app .msg.bot .message-action-group .visual-guide-launch:hover { background:linear-gradient(135deg,#3a96ff,var(--wp-blue-deep)) !important;color:#fff !important;transform:translateY(-1px) !important; }
+body.app-shell-active #app .assistant-oculus-tag { padding:2px 7px !important;border-radius:7px !important;background:rgba(255,255,255,.22) !important;font-size:10px !important;letter-spacing:.08em !important; }
+body.app-shell-active #app .msg.bot .message-action-group .work-record-launch { border-color:#bfe6d2 !important;background:#f1fbf6 !important;color:#0f7a4d !important; }
+body.app-shell-active #app .msg.bot .message-action-group .work-record-launch:hover { border-color:var(--wp-green) !important;background:var(--wp-green) !important;color:#fff !important; }
+body.app-shell-active #app .msg.bot .read-aloud-btn.is-waiting { border-color:var(--wp-blue-2) !important;background:var(--wp-tint) !important;color:var(--wp-blue) !important; }
+body.app-shell-active #app .msg.bot .message-action-group .clarification-choice { height:36px !important;min-height:36px !important;padding:0 14px !important;border:1px solid var(--wp-line) !important;border-radius:999px !important;color:var(--wp-blue) !important;font-size:12.5px !important; }
+body.app-shell-active #app .msg.bot .message-action-group .clarification-choice:hover { border-color:#a9c8f3 !important;background:#eef6ff !important; }
+
+/* ---------- Composer: text on top, controls below ---------- */
+body.app-shell-active #app .assistant-composer {
+  width:min(var(--assistant-col),calc(100% - var(--sidebar-width) - 2 * var(--assistant-gutter)));
+  padding:12px;border:1.5px solid var(--wp-line);border-radius:24px;background:#fff;
+  box-shadow:0 30px 60px -36px rgba(15,98,216,.6);transition:border-color .18s,box-shadow .18s;
+}
+body.app-shell-active #app .assistant-composer:focus-within { border-color:var(--wp-blue-2);box-shadow:0 0 0 4px rgba(42,139,255,.14),0 30px 60px -36px rgba(15,98,216,.6); }
+body.app-shell-active #app .assistant-composer #input-row {
+  display:grid;grid-template-columns:auto auto minmax(0,1fr) auto;grid-template-rows:auto auto;
+  grid-template-areas:"input input input input" "settings mic hint send";align-items:center;gap:4px 8px;
+}
+body.app-shell-active #app .assistant-composer #question-input {
+  grid-area:input;width:100%;height:auto;min-height:44px;margin:0;padding:8px 10px;border:0;background:none;box-shadow:none;outline:0;
+  color:var(--wp-ink);font:500 15px/1.5 var(--wp-font);
+}
+body.app-shell-active #app .assistant-composer #question-input:focus,
+body.app-shell-active #app .assistant-composer #question-input:focus-visible { border:0 !important;box-shadow:none !important;outline:0 !important; }
+body.app-shell-active #app .assistant-composer #question-input::placeholder { color:#8a9bb8; }
+body.app-shell-active #app .assistant-composer #assistant-voice-toggle,
+body.app-shell-active #app .assistant-composer #mic-btn {
+  display:inline-flex;align-items:center;gap:7px;width:auto;min-width:42px;height:42px;min-height:42px;margin:0;padding:0 12px;
+  border:1.5px solid var(--wp-line);border-radius:12px;background:#fff;color:var(--wp-blue);box-shadow:none;
+  font:800 12px/1 var(--wp-font);letter-spacing:0;text-transform:none;cursor:pointer;transition:background .15s,border-color .15s;
+}
+body.app-shell-active #app .assistant-composer #assistant-voice-toggle { grid-area:settings; }
+body.app-shell-active #app .assistant-composer #mic-btn { grid-area:mic; }
+body.app-shell-active #app .assistant-composer #assistant-voice-toggle svg,
+body.app-shell-active #app .assistant-composer #mic-btn svg { flex:none;width:18px;height:18px; }
+body.app-shell-active #app .assistant-composer #assistant-voice-toggle:hover,
+body.app-shell-active #app .assistant-composer #assistant-voice-toggle[aria-expanded="true"],
+body.app-shell-active #app .assistant-composer #mic-btn:hover { border-color:#a9c8f3;background:#eef6ff;transform:none; }
+body.app-shell-active #app .assistant-composer #mic-btn.recording { border-color:#f3b4af;background:#ffe9e7;color:var(--wp-red-text);animation:assistant-recording 1.4s infinite; }
+@keyframes assistant-recording { 50% { box-shadow:0 0 0 6px rgba(229,52,45,.15); } }
+body.app-shell-active #app .assistant-composer-hint { grid-area:hint;justify-self:end;margin-right:6px;color:#8a9bb8;font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap; }
+body.app-shell-active #app .assistant-composer #send-btn {
+  grid-area:send;width:auto;min-width:0;height:42px;min-height:42px;margin:0;padding:0 20px;border:0;border-radius:12px;
+  background:linear-gradient(135deg,var(--wp-blue-2),var(--wp-blue-deep));color:#fff;box-shadow:0 12px 22px -12px rgba(11,91,211,.85);
+  font:800 13px/1 var(--wp-font);letter-spacing:0;text-transform:none;cursor:pointer;transition:transform .18s;
+}
+body.app-shell-active #app .assistant-composer #send-btn:hover { transform:translateY(-1px);color:#fff; }
+body.app-shell-active #app .assistant-composer #send-btn:disabled { opacity:.45;transform:none; }
+/* Microphone settings open as a small panel above the composer. */
+body.app-shell-active #app .assistant-voice-settings {
+  position:absolute;left:12px;bottom:calc(100% + 10px);z-index:5;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;
+  width:min(420px,calc(100% - 24px));margin:0;padding:16px;border:1px solid var(--wp-line);border-radius:18px;background:#fff;
+  box-shadow:0 30px 60px -24px rgba(8,30,70,.5);
+}
+body.app-shell-active #app .assistant-voice-settings label { grid-column:1/-1;color:var(--wp-ink);font-size:13px;font-weight:800;letter-spacing:0;text-transform:none; }
+body.app-shell-active #app .assistant-voice-settings #mic-device-select { height:40px;border:1.5px solid var(--wp-line);border-radius:10px;background:var(--wp-soft);color:var(--wp-ink);font:600 12.5px var(--wp-font); }
+body.app-shell-active #app .assistant-voice-settings #mic-setup-btn { min-height:40px;padding:0 14px;border:1.5px solid var(--wp-line);border-radius:10px;background:#fff;color:var(--wp-blue);font:800 12px var(--wp-font);letter-spacing:0; }
+body.app-shell-active #app .assistant-composer-footer { min-height:0;margin:0;padding:6px 10px 0;border:0;color:var(--wp-muted);font-size:11.5px;font-weight:600;letter-spacing:0;text-transform:none; }
+body.app-shell-active #app .assistant-composer-footer:has(#voice-status:empty) { display:none; }
+
+/* ---------- Conversation history (side panel dialog) ---------- */
+dialog#assistant-history-drawer {
+  position:fixed;inset:0 0 0 auto;width:min(420px,100%);height:100dvh;max-width:none;max-height:none;margin:0;padding:0;
+  border:0;border-radius:0;background:#fff;color:var(--wp-ink);box-shadow:-30px 0 70px -30px rgba(8,30,70,.5);font-family:var(--wp-font);
+}
+dialog#assistant-history-drawer[open] { animation:wp-drawer .3s ease; }
+dialog#assistant-history-drawer::backdrop { background:rgba(8,30,70,.35);backdrop-filter:blur(2px); }
+dialog#assistant-history-drawer .assistant-history { height:100%;overflow:auto;padding:26px;border:0;background:none;box-shadow:none; }
+dialog#assistant-history-drawer .assistant-history-heading { display:flex;align-items:flex-start;justify-content:space-between;gap:12px; }
+dialog#assistant-history-drawer .assistant-eyebrow { color:var(--wp-blue);font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase; }
+dialog#assistant-history-drawer .assistant-history-heading h2 { margin:6px 0 0;color:var(--wp-ink);font:800 22px/1.25 var(--wp-font);letter-spacing:0;text-transform:none; }
+dialog#assistant-history-drawer #assistant-history-close,
+dialog#assistant-history-drawer #assistant-history-refresh {
+  display:grid;place-items:center;flex:none;width:36px;height:36px;min-height:36px;margin:0;padding:0;
+  border:1.5px solid var(--wp-line);border-radius:10px;background:#fff;color:var(--wp-muted);box-shadow:none;font:400 18px/1 var(--wp-font);cursor:pointer;
+}
+dialog#assistant-history-drawer #assistant-history-close:hover,
+dialog#assistant-history-drawer #assistant-history-refresh:hover { border-color:var(--wp-blue);color:var(--wp-blue);transform:none; }
+dialog#assistant-history-drawer .assistant-history-intro { margin:6px 0 0;color:var(--wp-muted);font-size:13px; }
+dialog#assistant-history-drawer .assistant-history-search-row { display:flex;gap:8px;margin:16px 0 0; }
+dialog#assistant-history-drawer #assistant-history-search { flex:1;height:42px;min-height:42px;margin:0;padding:0 14px;border:1.5px solid var(--wp-line);border-radius:12px;background:var(--wp-soft);color:var(--wp-ink);font:500 13.5px var(--wp-font); }
+dialog#assistant-history-drawer #assistant-history-search:focus { border-color:var(--wp-blue-2);background:#fff;box-shadow:0 0 0 4px rgba(42,139,255,.14);outline:0; }
+dialog#assistant-history-drawer #assistant-history-status { margin:14px 0 0;color:var(--wp-muted);font-size:12px;letter-spacing:0;text-transform:none; }
+dialog#assistant-history-drawer #assistant-history-list { display:grid;grid-auto-rows:auto;align-content:start;gap:10px;margin:16px 0 0; }
+dialog#assistant-history-drawer .assistant-history-item { min-height:0;height:auto; }
+dialog#assistant-history-drawer .assistant-history-item { display:flex;align-items:center;gap:10px;padding:0 10px 0 0;border:1px solid var(--wp-line);border-radius:14px;background:#fff;transition:border-color .15s,background .15s; }
+dialog#assistant-history-drawer .assistant-history-item:hover { border-color:#a9c8f3;background:var(--wp-hover-bg); }
+dialog#assistant-history-drawer .assistant-history-item.active { border-color:#a9c8f3;background:#eaf3ff; }
+dialog#assistant-history-drawer .assistant-history-open { display:block;flex:1;min-width:0;height:auto;min-height:0;margin:0;padding:14px 16px;border:0;background:none;box-shadow:none;color:var(--wp-ink);text-align:left;letter-spacing:0;text-transform:none;cursor:pointer; }
+dialog#assistant-history-drawer .assistant-history-open:hover { background:none;transform:none; }
+dialog#assistant-history-drawer .assistant-history-open strong { display:block;font-size:13.5px;font-weight:700;line-height:1.4;white-space:normal; }
+dialog#assistant-history-drawer .assistant-history-open time { display:block;margin-top:4px;color:var(--wp-muted);font-size:11.5px; }
+dialog#assistant-history-drawer .assistant-history-delete { display:grid;place-items:center;flex:none;width:36px;height:36px;min-height:36px;margin:0;padding:0;border:1.5px solid var(--wp-line);border-radius:10px;background:#fff;color:var(--wp-blue);box-shadow:none; }
+dialog#assistant-history-drawer .assistant-history-delete svg { width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round; }
+dialog#assistant-history-drawer .assistant-history-delete:hover { border-color:var(--wp-red);background:var(--wp-red);color:#fff;transform:none; }
+dialog#assistant-history-drawer .assistant-history-note { margin:26px 0 0;color:var(--wp-muted);font-size:12px; }
+/* Super Admin: one tab per user */
+dialog#assistant-history-drawer .assistant-history-tabs { display:flex;gap:8px;margin:14px 0 0;padding:2px 2px 6px;overflow-x:auto; }
+dialog#assistant-history-drawer .assistant-history-tabs[hidden] { display:none; }
+dialog#assistant-history-drawer .assistant-history-tab { display:inline-flex;align-items:center;gap:8px;flex:none;height:36px;min-height:36px;margin:0;padding:0 14px;border:1.5px solid var(--wp-line);border-radius:999px;background:#fff;color:var(--wp-ink);box-shadow:none;font:700 12.5px var(--wp-font);letter-spacing:0;text-transform:none;white-space:nowrap;cursor:pointer; }
+dialog#assistant-history-drawer .assistant-history-tab:hover { border-color:#a9c8f3;background:var(--wp-hover-bg);transform:none; }
+dialog#assistant-history-drawer .assistant-history-tab[aria-selected="true"] { border-color:var(--wp-blue);background:var(--wp-blue);color:#fff; }
+dialog#assistant-history-drawer .assistant-history-tab span { min-width:20px;padding:1px 7px;border-radius:999px;background:rgba(15,98,216,.1);font-size:11px;text-align:center; }
+dialog#assistant-history-drawer .assistant-history-tab[aria-selected="true"] span { background:rgba(255,255,255,.22); }
+/* Super Admin: another user's conversation, read-only */
+dialog#assistant-history-drawer .assistant-history-viewer { margin:16px 0 0; }
+dialog#assistant-history-drawer .assistant-history-viewer[hidden],
+dialog#assistant-history-drawer #assistant-history-list[hidden],
+dialog#assistant-history-drawer #assistant-history-status[hidden],
+dialog#assistant-history-drawer .assistant-history-search-row[hidden] { display:none; }
+dialog#assistant-history-drawer .assistant-history-viewer-bar { display:flex;align-items:center;justify-content:space-between;gap:10px; }
+dialog#assistant-history-drawer .assistant-history-back { display:inline-flex;align-items:center;gap:6px;height:36px;min-height:36px;margin:0;padding:0 12px 0 8px;border:1.5px solid var(--wp-line);border-radius:10px;background:#fff;color:var(--wp-ink);box-shadow:none;font:700 12.5px var(--wp-font);letter-spacing:0;text-transform:none; }
+dialog#assistant-history-drawer .assistant-history-back:hover { border-color:var(--wp-blue);color:var(--wp-blue);transform:none; }
+dialog#assistant-history-drawer .assistant-history-back svg { width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round; }
+dialog#assistant-history-drawer #assistant-history-viewer-title { margin:16px 0 0;color:var(--wp-ink);font:800 16px/1.35 var(--wp-font);letter-spacing:0;text-transform:none; }
+dialog#assistant-history-drawer #assistant-history-viewer-meta { margin:4px 0 0;color:var(--wp-muted);font-size:12px; }
+dialog#assistant-history-drawer #assistant-history-viewer-messages { display:grid;gap:10px;margin:14px 0 0; }
+dialog#assistant-history-drawer .assistant-history-msg { padding:12px 14px;border:1px solid var(--wp-line);border-radius:12px;background:#fff; }
+dialog#assistant-history-drawer .assistant-history-msg.is-question { border-color:#cfe0f7;background:#eef5ff; }
+dialog#assistant-history-drawer .assistant-history-msg b { display:block;color:var(--wp-blue);font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase; }
+dialog#assistant-history-drawer .assistant-history-msg p { margin:6px 0 0;color:var(--wp-ink);font-size:13px;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere; }
+dialog#assistant-history-drawer .assistant-history-msg time { display:block;margin-top:6px;color:var(--wp-muted);font-size:11px; }
+
+/* ---------- Responsive ---------- */
+@media (max-width:860px) {
+  body.app-shell-active #app {
+    --assistant-gutter:14px;
+    --assistant-composer-bottom:14px;
+    padding-top:0;
+  }
+  body.app-shell-active #app .assistant-page-header.wp-top { padding:14px 16px 14px 68px; }
+  body.app-shell-active #app .assistant-composer { left:50%;width:calc(100% - 2 * var(--assistant-gutter)); }
+  body.app-shell-active #app .assistant-quick-prompts { grid-template-columns:minmax(0,1fr); }
+  body.app-shell-active #app .assistant-quick-prompts button:last-child:nth-child(odd) { width:auto;justify-self:stretch; }
+  body.app-shell-active #app .assistant-workspace .msg.user { max-width:92%; }
+  body.app-shell-active #app .assistant-composer-hint { display:none; }
+  body.app-shell-active #app .assistant-video-card { grid-template-columns:90px minmax(0,1fr); }
+  body.app-shell-active #app .assistant-video-card > img { width:90px; }
+  body.app-shell-active #app .assistant-video-card .video-watch-button { grid-column:1/-1; }
+}
+@media (max-width:640px) {
+  /* Narrow screens: the reply card uses the full width; the avatar is dropped. */
+  body.app-shell-active #app .assistant-workspace .msg.bot { margin-left:0;padding:18px; }
+  body.app-shell-active #app .assistant-workspace .msg.bot::before { display:none; }
+  body.app-shell-active #app ol.assistant-procedure-list { padding:2px 16px; }
+  body.app-shell-active #app ol.assistant-procedure-list > li.assistant-procedure-step { grid-template-columns:30px minmax(0,1fr);gap:12px; }
+  body.app-shell-active #app .assistant-procedure-number { width:30px;height:30px;font-size:13px; }
+  body.app-shell-active #app .assistant-procedure-text b { font-size:15px; }
+  body.app-shell-active #app .msg.bot .visual-guide-action,
+  body.app-shell-active #app .msg.bot .work-record-action { margin-left:0 !important; }
+  body.app-shell-active #app .assistant-composer #assistant-voice-toggle span { display:none; }
+}
+@media (prefers-reduced-motion:reduce) {
+  body.app-shell-active #app *,
+  dialog#assistant-history-drawer { animation:none !important;transition:none !important; }
+}
+
+/* ---------- Answer options (videos, Visual Guide) ---------- */
+body.app-shell-active #app.assistant-hide-videos .assistant-related-videos,
+body.app-shell-active #app.assistant-hide-guide .msg.bot .visual-guide-action { display:none !important; }
+body.app-shell-active #app .assistant-voice-settings .assistant-options-group { grid-column:1/-1;padding-bottom:6px;border-bottom:1px solid #e8f0fb; }
+body.app-shell-active #app .assistant-options-group h4 { margin:0;color:var(--wp-ink);font-size:13px;font-weight:800; }
+body.app-shell-active #app .assistant-options-group p { margin:3px 0 6px;color:var(--wp-muted);font-size:11.5px; }
+body.app-shell-active #app .assistant-toggle { position:relative;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid #e8f0fb;color:var(--wp-ink);font-size:13px;font-weight:700;letter-spacing:0;text-transform:none;cursor:pointer; }
+body.app-shell-active #app .assistant-toggle input { position:absolute;width:1px;height:1px;opacity:0; }
+body.app-shell-active #app .assistant-toggle s { position:relative;flex:none;width:38px;height:22px;border-radius:12px;background:#cfdcef;transition:background .2s; }
+body.app-shell-active #app .assistant-toggle s::after { content:"";position:absolute;left:3px;top:3px;width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:0 2px 4px rgba(0,0,0,.2);transition:left .2s; }
+body.app-shell-active #app .assistant-toggle input:checked + s { background:var(--wp-blue-2); }
+body.app-shell-active #app .assistant-toggle input:checked + s::after { left:19px; }
+body.app-shell-active #app .assistant-toggle input:focus-visible + s { outline:2px solid var(--wp-blue-2);outline-offset:2px; }
+
+/* ---------- Composer: multi-line text box ---------- */
+body.app-shell-active #app .assistant-composer textarea#question-input { display:block;max-height:140px;resize:none;overflow-y:auto; }
+
+/* ---------- Follow-up questions under an answer ---------- */
+body.app-shell-active #app .assistant-followups { display:flex;flex-wrap:wrap;gap:8px;margin:-8px 0 0 48px; }
+body.app-shell-active #app .assistant-followups button {
+  height:auto;min-height:0;margin:0;padding:8px 14px;border:1px solid var(--wp-line);border-radius:999px;background:#fff;color:var(--wp-blue);box-shadow:none;
+  font:700 12.5px/1.2 var(--wp-font);letter-spacing:0;text-transform:none;cursor:pointer;transition:background .15s,border-color .15s;
+}
+body.app-shell-active #app .assistant-followups button:hover { border-color:#a9c8f3;background:#eef6ff;transform:none; }
+body.app-shell-active #app .assistant-followups button:disabled { opacity:.5;cursor:not-allowed; }
+
+/* ---------- Times sit under the bubble; typing shows just the dots ---------- */
+body.app-shell-active #app .assistant-workspace .msg.user { position:relative;margin-bottom:22px; }
+body.app-shell-active #app .assistant-workspace .msg.user .assistant-message-time { position:absolute;top:100%;right:0;margin-top:8px;color:#8a9bb8 !important;white-space:nowrap; }
+body.app-shell-active #app .assistant-workspace .msg.bot.assistant-thinking { gap:0; }
+body.app-shell-active #app .assistant-workspace .msg.bot.assistant-thinking > span:not(.assistant-thinking-dots) { position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap; }
+
+/* ---------- Visual guide ready popup ---------- */
+#visual-guide-choice-overlay.visual-guide-choice-overlay { position:fixed;inset:0;z-index:1150;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(8,30,70,.45);backdrop-filter:blur(4px); }
+#visual-guide-choice-overlay.visual-guide-choice-overlay[hidden] { display:none; }
+#visual-guide-choice-overlay .visual-guide-choice-card {
+  width:min(560px,100%);max-height:92vh;overflow:auto;margin:0;padding:28px;border:0;border-radius:26px;background:#fff;color:var(--wp-ink);
+  text-align:left;box-shadow:0 40px 90px -30px rgba(8,30,70,.7);font-family:var(--wp-font);animation:wp-fade .2s;
+}
+#visual-guide-choice-overlay .vg-head { display:flex;align-items:flex-start;justify-content:space-between;gap:12px; }
+#visual-guide-choice-overlay .vg-eyebrow { color:var(--wp-blue);font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase; }
+#visual-guide-choice-overlay .vg-x {
+  display:grid;place-items:center;flex:none;width:36px;height:36px;min-height:36px;margin:0;padding:0;
+  border:1.5px solid var(--wp-line);border-radius:10px;background:#fff;color:var(--wp-muted);box-shadow:none;font:400 18px/1 var(--wp-font);cursor:pointer;
+}
+#visual-guide-choice-overlay .vg-x:hover { border-color:var(--wp-blue);color:var(--wp-blue);background:#fff;transform:none; }
+#visual-guide-choice-overlay h2 { display:-webkit-box;margin:8px 0 0;overflow:hidden;color:var(--wp-ink);font:800 23px/1.3 var(--wp-font);letter-spacing:-.02em;text-transform:none;-webkit-line-clamp:3;-webkit-box-orient:vertical; }
+#visual-guide-choice-overlay #visual-guide-choice-status { margin:12px 0 0;color:var(--wp-muted);font-size:13.5px;line-height:1.6;letter-spacing:0;text-transform:none; }
+#visual-guide-choice-overlay .vg-device { display:flex;align-items:center;gap:10px;margin-top:16px;padding:12px 14px;border:1px solid #bfe6d2;border-radius:14px;background:#f1fbf6;color:#0f7a4d;font-size:12.5px;font-weight:700; }
+#visual-guide-choice-overlay .vg-device-dot { flex:none;width:9px;height:9px;border-radius:50%;background:#26b873; }
+#visual-guide-choice-overlay .vg-device[data-state="ready"] .vg-device-dot { animation:sidebar-pulse 2.2s infinite; }
+#visual-guide-choice-overlay .vg-device[data-state="offline"] { border-color:#f3dca4;background:#fff8e8;color:#8a5a00; }
+#visual-guide-choice-overlay .vg-device[data-state="offline"] .vg-device-dot { background:#e0a312; }
+#visual-guide-choice-overlay .vg-device[data-state="checking"] { border-color:var(--wp-line);background:var(--wp-soft);color:var(--wp-muted); }
+#visual-guide-choice-overlay .vg-device[data-state="checking"] .vg-device-dot { background:#8fb4ee; }
+#visual-guide-choice-overlay .visual-guide-choice-actions { display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px; }
+#visual-guide-choice-overlay .visual-guide-choice-actions button {
+  display:flex;align-items:center;justify-content:center;width:100%;height:48px;min-height:48px;margin:0;padding:0 16px;
+  border:1.5px solid var(--wp-line);border-radius:12px;background:#fff;color:var(--wp-ink);box-shadow:none;
+  font:700 13px/1 var(--wp-font);letter-spacing:0;text-transform:none;cursor:pointer;transition:border-color .18s,color .18s,background .18s,transform .18s;
+}
+#visual-guide-choice-overlay .visual-guide-choice-actions button:hover { border-color:var(--wp-blue-2);background:#f4f9ff;color:var(--wp-blue);transform:none; }
+#visual-guide-choice-overlay #visual-guide-send-btn { border-color:var(--wp-blue-deep);background:linear-gradient(135deg,var(--wp-blue-2),var(--wp-blue-deep));color:#fff;box-shadow:0 12px 22px -12px rgba(11,91,211,.85); }
+#visual-guide-choice-overlay #visual-guide-send-btn:hover { background:linear-gradient(135deg,#3a96ff,var(--wp-blue-deep));color:#fff;transform:translateY(-1px); }
+#visual-guide-choice-overlay #visual-guide-send-btn:disabled { opacity:.6;transform:none;cursor:not-allowed; }
+#visual-guide-choice-overlay .visual-guide-choice-cancel {
+  display:block;height:auto;min-height:0;margin:14px auto 0;padding:4px 8px;border:0;background:none;box-shadow:none;
+  color:var(--wp-muted);font:800 12px var(--wp-font);letter-spacing:.1em;text-transform:uppercase;cursor:pointer;
+}
+#visual-guide-choice-overlay .visual-guide-choice-cancel:hover { color:var(--wp-blue);background:none;transform:none; }
+@media (max-width:860px) {
+  body.app-shell-active #app .assistant-followups { margin-left:0; }
+  #visual-guide-choice-overlay .visual-guide-choice-actions { grid-template-columns:1fr; }
+}

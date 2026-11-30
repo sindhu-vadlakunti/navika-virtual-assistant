@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "subsystems": [
+    { "request_name": "Antenna Array Group (Active Antenna Group)", "code": "AAG" },
+    { "request_name": "Auxiliary Drying and Pressurization Group", "code": "ADPG" },
+    { "request_name": "Central Processing Rack", "code": "CPR" },
+    { "request_name": "Digital to Analog Video Converter", "code": "DAVC" },
+    { "request_name": "Engineering Console", "code": "EC" },
+    { "request_name": "Energy Distribution Rack", "code": "EDR" },
+    { "request_name": "Environment Monitoring and Control Unit", "code": "EMCU" },
+    { "request_name": "Power Adaptation Unit", "code": "PAU" },
+    { "request_name": "Process and Control Rack", "code": "PCR" },
+    { "request_name": "Turning Control Unit", "code": "TCU" },
+    { "request_name": "Uninterrupted Power Supply", "code": "UPS" }
+  ]
+}

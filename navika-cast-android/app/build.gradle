@@ -1,0 +1,79 @@
+plugins {
+    id 'com.android.application'
+}
+
+// Release signing key lives OUTSIDE the repo (never commit it). Location:
+//   $NAVIKA_CAST_SIGNING, or ~/.navika/signing/navika-cast.properties
+// with keys: storeFile, storePassword, keyAlias, keyPassword.
+// storeFile may be relative to the properties file. See tools/new-signing-key.ps1.
+def signingPropsFile = new File(System.getenv('NAVIKA_CAST_SIGNING') ?:
+        "${System.getProperty('user.home')}/.navika/signing/navika-cast.properties")
+def signingProps = new Properties()
+if (signingPropsFile.isFile()) {
+    signingPropsFile.withInputStream { signingProps.load(it) }
+}
+def hasReleaseKey = signingProps.getProperty('storeFile') != null
+
+android {
+    namespace 'com.navika.cast'
+    compileSdk 34
+    // Unity's bundled SDK only ships build-tools 36.0.0; pin it so AGP never tries to download.
+    buildToolsVersion '36.0.0'
+
+    defaultConfig {
+        applicationId 'com.navika.cast'
+        minSdk 32
+        targetSdk 34
+        versionCode Integer.parseInt(project.property('navikaCastVersionCode').toString())
+        versionName project.property('navikaCastVersionName').toString()
+    }
+
+    signingConfigs {
+        if (hasReleaseKey) {
+            release {
+                def store = new File(signingProps.getProperty('storeFile'))
+                storeFile store.isAbsolute() ? store : new File(signingPropsFile.parentFile, store.path)
+                storePassword signingProps.getProperty('storePassword')
+                keyAlias signingProps.getProperty('keyAlias')
+                keyPassword signingProps.getProperty('keyPassword')
+            }
+        }
+    }
+
+    flavorDimensions = ['role']
+    productFlavors {
+        // Measurement-only proof APK (Gate G1). Debug-signed, never deployed to clients.
+        probe {
+            dimension 'role'
+            applicationIdSuffix '.probe'
+            versionNameSuffix '-probe'
+        }
+        // Production headless cast service (com.navika.cast), started by the NAVIKA gateway.
+        cast {
+            dimension 'role'
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            if (hasReleaseKey) {
+                signingConfig signingConfigs.release
+            }
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    lint {
+        checkReleaseBuilds false
+        abortOnError false
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+}

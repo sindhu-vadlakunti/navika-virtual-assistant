@@ -1,0 +1,2645 @@
+{
+  "dataset": "evaluation\\dataset\\answer_quality_holdout.json",
+  "dataset_sha256": "3b43a63db9e174779e761c780e43f57511ba2ba671b089ebbcb97ff318f246fa",
+  "source_hashes": {
+    "retrieval.py": "215e2eaf3e355471b752d5693d604ee49fb1c2ebc52ba192cc9ab8c6a3fa847c",
+    "generation.py": "4a7f338c8e8e4f2093da62a5a535551852bc24dd3b125ffd44c7fe9bbf8bb07c"
+  },
+  "rows": [
+    {
+      "case": {
+        "id": "holdout-001",
+        "question": "Explain what AAG does in the radar.",
+        "category": "subsystem_function",
+        "answer_enabled": false,
+        "entity": "AAG",
+        "source": "AAG/data.json",
+        "expected_text": "description:"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.267,
+      "chunks": [
+        {
+          "text": "description: The AAG (Spine) is the main above-deck component housing the phased-array antenna, power amplifiers, beamforming electronics, and signal distribution. Includes primary radar antenna, SLB antenna, SSR/IFF antenna, 16 RFEA/S, 16 RFEA/D, 16 Power Amplifiers, pedestal, and RJSRA. Maintenance involves cleaning surfaces, RFI filters, connectors, and lubricating the pedestal and spine attachments.\nSubsystem: AAG",
+          "source_file": "AAG/data.json",
+          "_raw_source_file": "AAG/data.json",
+          "folder": "AAG",
+          "doc_type": "subsystem_data",
+          "subsystem": "AAG",
+          "unit_type": "section",
+          "unit_number": "description",
+          "section": "",
+          "distance": 0.24513041973114014,
+          "hybrid_score": 0.8904632925987244,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-002",
+        "question": "Can you describe the role of aag?",
+        "category": "subsystem_function",
+        "answer_enabled": false,
+        "entity": "AAG",
+        "source": "AAG/data.json",
+        "expected_text": "description:"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.237,
+      "chunks": [
+        {
+          "text": "description: The AAG (Spine) is the main above-deck component housing the phased-array antenna, power amplifiers, beamforming electronics, and signal distribution. Includes primary radar antenna, SLB antenna, SSR/IFF antenna, 16 RFEA/S, 16 RFEA/D, 16 Power Amplifiers, pedestal, and RJSRA. Maintenance involves cleaning surfaces, RFI filters, connectors, and lubricating the pedestal and spine attachments.\nSubsystem: AAG",
+          "source_file": "AAG/data.json",
+          "_raw_source_file": "AAG/data.json",
+          "folder": "AAG",
+          "doc_type": "subsystem_data",
+          "subsystem": "AAG",
+          "unit_type": "section",
+          "unit_number": "description",
+          "section": "",
+          "distance": 0.32197874784469604,
+          "hybrid_score": 0.7072802782058716,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-003",
+        "question": "What is the main purpose of the Antenna Array Group (Active Antenna Group)?",
+        "category": "subsystem_function",
+        "answer_enabled": false,
+        "entity": "AAG",
+        "source": "AAG/data.json",
+        "expected_text": "description:"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.254,
+      "chunks": [
+        {
+          "text": "description: The AAG (Spine) is the main above-deck component housing the phased-array antenna, power amplifiers, beamforming electronics, and signal distribution. Includes primary radar antenna, SLB antenna, SSR/IFF antenna, 16 RFEA/S, 16 RFEA/D, 16 Power Amplifiers, pedestal, and RJSRA. Maintenance involves cleaning surfaces, RFI filters, connectors, and lubricating the pedestal and spine attachments.\nSubsystem: AAG",
+          "source_file": "AAG/data.json",
+          "_raw_source_file": "AAG/data.json",
+          "folder": "AAG",
+          "doc_type": "subsystem_data",
+          "subsystem": "AAG",
+          "unit_type": "section",
+          "unit_number": "description",
+          "section": "",
+          "distance": 0.2993258237838745,
+          "hybrid_score": 0.7400355339050293,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-004",
+        "question": "Give the mass or weight of AAG in kilograms.",
+        "category": "weight",
+        "answer_enabled": false,
+        "entity": "AAG",
+        "field": "weight",
+        "expected_value": "4535",
+        "answer_value": "4535"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "field_value",
+        "top1": false
+      },
+      "retrieval_seconds": 0.089,
+      "chunks": [
+        {
+          "text": "subsystems #1:\n  subsystem: AAG\n  full_name: Active Antenna Group\n  dimensions:\n    width_mm: 5490\n    depth_mm: 5490\n    height_mm: 5066\n    swing_circle_diameter_mm: 5995\n  weight_kg: 3800\n  notes: Including SLB and IFF antennas",
+          "source_file": "system_specifications.json",
+          "_raw_source_file": "system_specifications.json",
+          "folder": "reference",
+          "doc_type": "system_specifications",
+          "subsystem": "",
+          "unit_type": "specification",
+          "unit_number": "SYSTEM",
+          "section": "",
+          "distance": 0.2996056079864502,
+          "hybrid_score": 1.101528286933899,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "weight_kg: 4535",
+          "source_file": "AAG/data.json",
+          "_raw_source_file": "C:\\Users\\tharu\\Downloads\\3d_asr_agent_rag\\Processed_Dataset\\AAG\\data.json",
+          "folder": "subsystems",
+          "doc_type": "subsystem_data",
+          "subsystem": "AAG",
+          "unit_type": "specification",
+          "unit_number": "AAG",
+          "section": "",
+          "distance": 0.27866506576538086,
+          "hybrid_score": 1.007314682006836,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-005",
+        "question": "aag weight please",
+        "category": "weight",
+        "answer_enabled": false,
+        "entity": "AAG",
+        "field": "weight",
+        "expected_value": "4535",
+        "answer_value": "4535"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "field_value",
+        "top1": false
+      },
+      "retrieval_seconds": 0.083,
+      "chunks": [
+        {
+          "text": "subsystems #1:\n  subsystem: AAG\n  full_name: Active Antenna Group\n  dimensions:\n    width_mm: 5490\n    depth_mm: 5490\n    height_mm: 5066\n    swing_circle_diameter_mm: 5995\n  weight_kg: 3800\n  notes: Including SLB and IFF antennas",
+          "source_file": "system_specifications.json",
+          "_raw_source_file": "system_specifications.json",
+          "folder": "reference",
+          "doc_type": "system_specifications",
+          "subsystem": "",
+          "unit_type": "specification",
+          "unit_number": "SYSTEM",
+          "section": "",
+          "distance": 0.2955366373062134,
+          "hybrid_score": 1.104457974433899,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "weight_kg: 4535",
+          "source_file": "AAG/data.json",
+          "_raw_source_file": "C:\\Users\\tharu\\Downloads\\3d_asr_agent_rag\\Processed_Dataset\\AAG\\data.json",
+          "folder": "subsystems",
+          "doc_type": "subsystem_data",
+          "subsystem": "AAG",
+          "unit_type": "specification",
+          "unit_number": "AAG",
+          "section": "",
+          "distance": 0.32000023126602173,
+          "hybrid_score": 0.9775533080101013,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-006",
+        "question": "Explain what ADPG does in the radar.",
+        "category": "subsystem_function",
+        "answer_enabled": false,
+        "entity": "ADPG",
+        "source": "ADPG/data.json",
+        "expected_text": "description:"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.12,
+      "chunks": [
+        {
+          "text": "description: The ADPG ensures the interior of the Radar Spine is free of high concentrations of salt and humidity from the external naval environment. It consists of two ADPU units working in redundant configuration. Regular radar operation continues even if this unit fails. Maintenance includes compressor diaphragm replacement, absorber change, humidity indicator change and leak testing.\nSubsystem: ADPG",
+          "source_file": "ADPG/data.json",
+          "_raw_source_file": "ADPG/data.json",
+          "folder": "ADPG",
+          "doc_type": "subsystem_data",
+          "subsystem": "ADPG",
+          "unit_type": "section",
+          "unit_number": "description",
+          "section": "",
+          "distance": 0.2538410425186157,
+          "hybrid_score": 0.8967134356498718,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-007",
+        "question": "Can you describe the role of adpg?",
+        "category": "subsystem_function",
+        "answer_enabled": false,
+        "entity": "ADPG",
+        "source": "ADPG/data.json",
+        "expected_text": "description:"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.12,
+      "chunks": [
+        {
+          "text": "description: The ADPG ensures the interior of the Radar Spine is free of high concentrations of salt and humidity from the external naval environment. It consists of two ADPU units working in redundant configuration. Regular radar operation continues even if this unit fails. Maintenance includes compressor diaphragm replacement, absorber change, humidity indicator change and leak testing.\nSubsystem: ADPG",
+          "source_file": "ADPG/data.json",
+          "_raw_source_file": "ADPG/data.json",
+          "folder": "ADPG",
+          "doc_type": "subsystem_data",
+          "subsystem": "ADPG",
+          "unit_type": "section",
+          "unit_number": "description",
+          "section": "",
+          "distance": 0.3117409944534302,
+          "hybrid_score": 0.7725058197975159,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-008",
+        "question": "What is the main purpose of the Auxiliary Drying and Pressurization Group?",
+        "category": "subsystem_function",
+        "answer_enabled": false,
+        "entity": "ADPG",
+        "source": "ADPG/data.json",
+        "expected_text": "description:"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.14,
+      "chunks": [
+        {
+          "text": "description: The ADPG ensures the interior of the Radar Spine is free of high concentrations of salt and humidity from the external naval environment. It consists of two ADPU units working in redundant configuration. Regular radar operation continues even if this unit fails. Maintenance includes compressor diaphragm replacement, absorber change, humidity indicator change and leak testing.",
+          "source_file": "ADPG/data.json",
+          "_raw_source_file": "C:\\Users\\tharu\\Downloads\\3d_asr_agent_rag\\Processed_Dataset\\ADPG\\data.json",
+          "folder": "subsystems",
+          "doc_type": "subsystem_data",
+          "subsystem": "ADPG",
+          "unit_type": "specification",
+          "unit_number": "ADPG",
+          "section": "",
+          "distance": 0.3942054510116577,
+          "hybrid_score": 0.5561720728874207,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-009",
+        "question": "Explain what CPR does in the radar.",
+        "category": "subsystem_function",
+        "answer_enabled": false,
+        "entity": "CPR",
+        "source": "CPR/data.json",
+        "expected_text": "description:"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.225,
+      "chunks": [
+        {
+          "text": "description: The Central Processor Rack (CPR) is the high-level processing core of the 3D ASR system. It performs plot extraction, track initiation, track management, and system-wide control and supervision. It hosts several processors including the System Control Processor, Signal Processor, and Data Processor via Generic Processor Boards (GPB). It also manages external interfaces through Switch Routers (SWR).\nSubsystem: CPR",
+          "source_file": "CPR/data.json",
+          "_raw_source_file": "CPR/data.json",
+          "folder": "CPR",
+          "doc_type": "subsystem_data",
+          "subsystem": "CPR",
+          "unit_type": "section",
+          "unit_number": "description",
+          "section": "",
+          "distance": 0.3110206127166748,
+          "hybrid_score": 0.8206160068511963,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-010",
+        "question": "Can you describe the role of cpr?",
+        "category": "subsystem_function",
+        "answer_enabled": false,
+        "entity": "CPR",
+        "source": "CPR/data.json",
+        "expected_text": "description:"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.218,
+      "chunks": [
+        {
+          "text": "description: The Central Processor Rack (CPR) is the high-level processing core of the 3D ASR system. It performs plot extraction, track initiation, track management, and system-wide control and supervision. It hosts several processors including the System Control Processor, Signal Processor, and Data Processor via Generic Processor Boards (GPB). It also manages external interfaces through Switch Routers (SWR).\nSubsystem: CPR",
+          "source_file": "CPR/data.json",
+          "_raw_source_file": "CPR/data.json",
+          "folder": "CPR",
+          "doc_type": "subsystem_data",
+          "subsystem": "CPR",
+          "unit_type": "section",
+          "unit_number": "description",
+          "section": "",
+          "distance": 0.36386704444885254,
+          "hybrid_score": 0.6669820547103882,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-011",
+        "question": "What is the main purpose of the Central Processing Rack?",
+        "category": "subsystem_function",
+        "answer_enabled": false,
+        "entity": "CPR",
+        "source": "CPR/data.json",
+        "expected_text": "description:"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.246,
+      "chunks": [
+        {
+          "text": "description: The Central Processor Rack (CPR) is the high-level processing core of the 3D ASR system. It performs plot extraction, track initiation, track management, and system-wide control and supervision. It hosts several processors including the System Control Processor, Signal Processor, and Data Processor via Generic Processor Boards (GPB). It also manages external interfaces through Switch Routers (SWR).",
+          "source_file": "CPR/data.json",
+          "_raw_source_file": "C:\\Users\\tharu\\Downloads\\3d_asr_agent_rag\\Processed_Dataset\\CPR\\data.json",
+          "folder": "subsystems",
+          "doc_type": "subsystem_data",
+          "subsystem": "CPR",
+          "unit_type": "specification",
+          "unit_number": "CPR",
+          "section": "",
+          "distance": 0.36508500576019287,
+          "hybrid_score": 0.777108907699585,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-012",
+        "question": "Give the mass or weight of CPR in kilograms.",
+        "category": "weight",
+        "answer_enabled": false,
+        "entity": "CPR",
+        "field": "weight",
+        "expected_value": "260",
+        "answer_value": "260"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "field_value",
+        "top1": true
+      },
+      "retrieval_seconds": 0.092,
+      "chunks": [
+        {
+          "text": "subsystems #4:\n  subsystem: CPR\n  full_name: Central Processor Rack\n  dimensions_with_antidrip:\n    width_mm: 711.3\n    depth_mm: 1025.5\n    height_mm: 2105.9\n  dimensions_without_antidrip:\n    width_mm: 628\n    depth_mm: 930\n    height_mm: 1841.2\n  weight_kg: 260",
+          "source_file": "system_specifications.json",
+          "_raw_source_file": "system_specifications.json",
+          "folder": "reference",
+          "doc_type": "system_specifications",
+          "subsystem": "",
+          "unit_type": "specification",
+          "unit_number": "SYSTEM",
+          "section": "",
+          "distance": 0.2680639624595642,
+          "hybrid_score": 1.1469939947128296,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "weight_kg: 260",
+          "source_file": "CPR/data.json",
+          "_raw_source_file": "C:\\Users\\tharu\\Downloads\\3d_asr_agent_rag\\Processed_Dataset\\CPR\\data.json",
+          "folder": "subsystems",
+          "doc_type": "subsystem_data",
+          "subsystem": "CPR",
+          "unit_type": "specification",
+          "unit_number": "CPR",
+          "section": "",
+          "distance": 0.281046986579895,
+          "hybrid_score": 1.0290110111236572,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-013",
+        "question": "cpr weight please",
+        "category": "weight",
+        "answer_enabled": false,
+        "entity": "CPR",
+        "field": "weight",
+        "expected_value": "260",
+        "answer_value": "260"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "field_value",
+        "top1": true
+      },
+      "retrieval_seconds": 0.088,
+      "chunks": [
+        {
+          "text": "subsystems #4:\n  subsystem: CPR\n  full_name: Central Processor Rack\n  dimensions_with_antidrip:\n    width_mm: 711.3\n    depth_mm: 1025.5\n    height_mm: 2105.9\n  dimensions_without_antidrip:\n    width_mm: 628\n    depth_mm: 930\n    height_mm: 1841.2\n  weight_kg: 260",
+          "source_file": "system_specifications.json",
+          "_raw_source_file": "system_specifications.json",
+          "folder": "reference",
+          "doc_type": "system_specifications",
+          "subsystem": "",
+          "unit_type": "specification",
+          "unit_number": "SYSTEM",
+          "section": "",
+          "distance": 0.28850269317626953,
+          "hybrid_score": 1.1322780847549438,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "weight_kg: 260",
+          "source_file": "CPR/data.json",
+          "_raw_source_file": "C:\\Users\\tharu\\Downloads\\3d_asr_agent_rag\\Processed_Dataset\\CPR\\data.json",
+          "folder": "subsystems",
+          "doc_type": "subsystem_data",
+          "subsystem": "CPR",
+          "unit_type": "specification",
+          "unit_number": "CPR",
+          "section": "",
+          "distance": 0.3186357021331787,
+          "hybrid_score": 1.0019471645355225,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-014",
+        "question": "Explain what DAVC does in the radar.",
+        "category": "subsystem_function",
+        "answer_enabled": false,
+        "entity": "DAVC",
+        "source": "DAVC/data.json",
+        "expected_text": "description:"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.094,
+      "chunks": [
+        {
+          "text": "description: The Digital to Analog Video Converter (DAVC) is a compact unit that converts digital radar video (Asterix CAT-240) into analog signals for legacy display systems. It provides raw analog video from the raw digital video since raw radar video from the Radar data processor is coming over ethernet. The video extractor card is powered through a UPS power supply. It provides Video, ACP/ARP, and Trigger signals.\nSubsystem: DAVC",
+          "source_file": "DAVC/data.json",
+          "_raw_source_file": "DAVC/data.json",
+          "folder": "DAVC",
+          "doc_type": "subsystem_data",
+          "subsystem": "DAVC",
+          "unit_type": "section",
+          "unit_number": "description",
+          "section": "",
+          "distance": 0.24854832887649536,
+          "hybrid_score": 0.8787777423858643,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-015",
+        "question": "Can you describe the role of davc?",
+        "category": "subsystem_function",
+        "answer_enabled": false,
+        "entity": "DAVC",
+        "source": "DAVC/data.json",
+        "expected_text": "description:"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.101,
+      "chunks": [
+        {
+          "text": "description: The Digital to Analog Video Converter (DAVC) is a compact unit that converts digital radar video (Asterix CAT-240) into analog signals for legacy display systems. It provides raw analog video from the raw digital video since raw radar video from the Radar data processor is coming over ethernet. The video extractor card is powered through a UPS power supply. It provides Video, ACP/ARP, and Trigger signals.\nSubsystem: DAVC",
+          "source_file": "DAVC/data.json",
+          "_raw_source_file": "DAVC/data.json",
+          "folder": "DAVC",
+          "doc_type": "subsystem_data",
+          "subsystem": "DAVC",
+          "unit_type": "section",
+          "unit_number": "description",
+          "section": "",
+          "distance": 0.2838810682296753,
+          "hybrid_score": 0.7376384139060974,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-016",
+        "question": "What is the main purpose of the Digital to Analog Video Converter?",
+        "category": "subsystem_function",
+        "answer_enabled": false,
+        "entity": "DAVC",
+        "source": "DAVC/data.json",
+        "expected_text": "description:"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.103,
+      "chunks": [
+        {
+          "text": "description: The Digital to Analog Video Converter (DAVC) is a compact unit that converts digital radar video (Asterix CAT-240) into analog signals for legacy display systems. It provides raw analog video from the raw digital video since raw radar video from the Radar data processor is coming over ethernet. The video extractor card is powered through a UPS power supply. It provides Video, ACP/ARP, and Trigger signals.\nSubsystem: DAVC",
+          "source_file": "DAVC/data.json",
+          "_raw_source_file": "DAVC/data.json",
+          "folder": "DAVC",
+          "doc_type": "subsystem_data",
+          "subsystem": "DAVC",
+          "unit_type": "section",
+          "unit_number": "description",
+          "section": "",
+          "distance": 0.2835664749145508,
+          "hybrid_score": 0.8886181116104126,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-017",
+        "question": "Give the mass or weight of DAVC in kilograms.",
+        "category": "weight",
+        "answer_enabled": false,
+        "entity": "DAVC",
+        "field": "weight",
+        "expected_value": "1.5",
+        "answer_value": "1.5"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "field_value",
+        "top1": true
+      },
+      "retrieval_seconds": 0.064,
+      "chunks": [
+        {
+          "text": "subsystems #10:\n  subsystem: DAVC\n  full_name: Digital to Analog Video Converter\n  function: Converts digital Asterix CAT-240 video to analog\n  output_signals: ['Video (0-4 VDC)', 'ACP/ARP (Differential)', 'Trigger (0-4 VDC)']\n  dimensions:\n    width_mm: 260\n    depth_mm: 170\n    height_mm: 70\n  weight_kg: 1.5",
+          "source_file": "system_specifications.json",
+          "_raw_source_file": "system_specifications.json",
+          "folder": "reference",
+          "doc_type": "system_specifications",
+          "subsystem": "",
+          "unit_type": "specification",
+          "unit_number": "SYSTEM",
+          "section": "",
+          "distance": 0.3354984521865845,
+          "hybrid_score": 1.092909812927246,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "specifications:\n  part_number: 458800001098\n  function: Digital to Analog Conversion (Asterix CAT-240 to Analog)\n  lan_data_streams: CAT 240, uncompressed\n  network_interface: 10 / 100 / 1000 Ethernet\n  ip_address: 10.188.135.102\n  output_signals: Analog Video (0-4 VDC), ACP/ARP (Differential), Trigger (0-4 VDC)\n  dimensions: {...}\n  weight_kg: 1.5\n  weight_tolerance_kg: 0.5\n  input_interface: Ethernet (Asterix)",
+          "source_file": "DAVC/data.json",
+          "_raw_source_file": "C:\\Users\\tharu\\Downloads\\3d_asr_agent_rag\\Processed_Dataset\\DAVC\\data.json",
+          "folder": "subsystems",
+          "doc_type": "subsystem_data",
+          "subsystem": "DAVC",
+          "unit_type": "specification",
+          "unit_number": "DAVC",
+          "section": "",
+          "distance": 0.3856455683708191,
+          "hybrid_score": 0.9030842185020447,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-018",
+        "question": "davc weight please",
+        "category": "weight",
+        "answer_enabled": false,
+        "entity": "DAVC",
+        "field": "weight",
+        "expected_value": "1.5",
+        "answer_value": "1.5"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "field_value",
+        "top1": true
+      },
+      "retrieval_seconds": 0.057,
+      "chunks": [
+        {
+          "text": "subsystems #10:\n  subsystem: DAVC\n  full_name: Digital to Analog Video Converter\n  function: Converts digital Asterix CAT-240 video to analog\n  output_signals: ['Video (0-4 VDC)', 'ACP/ARP (Differential)', 'Trigger (0-4 VDC)']\n  dimensions:\n    width_mm: 260\n    depth_mm: 170\n    height_mm: 70\n  weight_kg: 1.5",
+          "source_file": "system_specifications.json",
+          "_raw_source_file": "system_specifications.json",
+          "folder": "reference",
+          "doc_type": "system_specifications",
+          "subsystem": "",
+          "unit_type": "specification",
+          "unit_number": "SYSTEM",
+          "section": "",
+          "distance": 0.3257094621658325,
+          "hybrid_score": 1.1054892539978027,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "specifications:\n  part_number: 458800001098\n  function: Digital to Analog Conversion (Asterix CAT-240 to Analog)\n  lan_data_streams: CAT 240, uncompressed\n  network_interface: 10 / 100 / 1000 Ethernet\n  ip_address: 10.188.135.102\n  output_signals: Analog Video (0-4 VDC), ACP/ARP (Differential), Trigger (0-4 VDC)\n  dimensions: {...}\n  weight_kg: 1.5\n  weight_tolerance_kg: 0.5\n  input_interface: Ethernet (Asterix)",
+          "source_file": "DAVC/data.json",
+          "_raw_source_file": "C:\\Users\\tharu\\Downloads\\3d_asr_agent_rag\\Processed_Dataset\\DAVC\\data.json",
+          "folder": "subsystems",
+          "doc_type": "subsystem_data",
+          "subsystem": "DAVC",
+          "unit_type": "specification",
+          "unit_number": "DAVC",
+          "section": "",
+          "distance": 0.40028536319732666,
+          "hybrid_score": 0.8953800797462463,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-019",
+        "question": "Explain what EC does in the radar.",
+        "category": "subsystem_function",
+        "answer_enabled": false,
+        "entity": "EC",
+        "source": "EC/data.json",
+        "expected_text": "description:"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.195,
+      "chunks": [
+        {
+          "text": "description: The Engineering Console serves as the primary operator interface for radar control and monitoring. It houses MFC-PC and NIU-PC processor modules hosting multiple applications for system operation and maintenance. Features a 24-inch full HD display with contemporary Intel processor. Interfaces with various sensors/systems and provides HMI for radar operations. Preventive maintenance focuses on display cleaning, internal inspection, and cleaning of honeycomb air filters.\nSubsystem: EC",
+          "source_file": "EC/data.json",
+          "_raw_source_file": "EC/data.json",
+          "folder": "EC",
+          "doc_type": "subsystem_data",
+          "subsystem": "EC",
+          "unit_type": "section",
+          "unit_number": "description",
+          "section": "",
+          "distance": 0.2886720299720764,
+          "hybrid_score": 0.7905062437057495,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-020",
+        "question": "Can you describe the role of ec?",
+        "category": "subsystem_function",
+        "answer_enabled": false,
+        "entity": "EC",
+        "source": "EC/data.json",
+        "expected_text": "description:"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.194,
+      "chunks": [
+        {
+          "text": "description: The Engineering Console serves as the primary operator interface for radar control and monitoring. It houses MFC-PC and NIU-PC processor modules hosting multiple applications for system operation and maintenance. Features a 24-inch full HD display with contemporary Intel processor. Interfaces with various sensors/systems and provides HMI for radar operations. Preventive maintenance focuses on display cleaning, internal inspection, and cleaning of honeycomb air filters.\nSubsystem: EC",
+          "source_file": "EC/data.json",
+          "_raw_source_file": "EC/data.json",
+          "folder": "EC",
+          "doc_type": "subsystem_data",
+          "subsystem": "EC",
+          "unit_type": "section",
+          "unit_number": "description",
+          "section": "",
+          "distance": 0.36024999618530273,
+          "hybrid_score": 0.646445631980896,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-021",
+        "question": "What is the main purpose of the Engineering Console?",
+        "category": "subsystem_function",
+        "answer_enabled": false,
+        "entity": "EC",
+        "source": "EC/data.json",
+        "expected_text": "description:"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.229,
+      "chunks": [
+        {
+          "text": "description: The Engineering Console serves as the primary operator interface for radar control and monitoring. It houses MFC-PC and NIU-PC processor modules hosting multiple applications for system operation and maintenance. Features a 24-inch full HD display with contemporary Intel processor. Interfaces with various sensors/systems and provides HMI for radar operations. Preventive maintenance focuses on display cleaning, internal inspection, and cleaning of honeycomb air filters.\nSubsystem: EC",
+          "source_file": "EC/data.json",
+          "_raw_source_file": "EC/data.json",
+          "folder": "EC",
+          "doc_type": "subsystem_data",
+          "subsystem": "EC",
+          "unit_type": "section",
+          "unit_number": "description",
+          "section": "",
+          "distance": 0.33643829822540283,
+          "hybrid_score": 0.761929452419281,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-022",
+        "question": "Explain what EDR does in the radar.",
+        "category": "subsystem_function",
+        "answer_enabled": false,
+        "entity": "EDR",
+        "source": "EDR/data.json",
+        "expected_text": "description:"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.213,
+      "chunks": [
+        {
+          "text": "description: The Energy Distribution Rack (EDR) is the central power management and distribution unit for the 3D-ASR system. It consists of safety switch gears (circuit breakers, contactors, filters, indicators, etc.) and control logic. It distributes Power to the Radar subsystems: 3 Phase AC supply from PAUs, 1 Phase AC supply from UPS Rack and 1 Phase AC supply from the ship ACH will feed the Radar electronics (AAG, CPR, PCR, and TCU), Engineering console and other accessories after conditioning through EDR. It features digital panel meters, status indicators, and critical safety interlocks.\nSubsystem: EDR",
+          "source_file": "EDR/data.json",
+          "_raw_source_file": "EDR/data.json",
+          "folder": "EDR",
+          "doc_type": "subsystem_data",
+          "subsystem": "EDR",
+          "unit_type": "section",
+          "unit_number": "description",
+          "section": "",
+          "distance": 0.3066602945327759,
+          "hybrid_score": 0.847808837890625,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-023",
+        "question": "Can you describe the role of edr?",
+        "category": "subsystem_function",
+        "answer_enabled": false,
+        "entity": "EDR",
+        "source": "EDR/data.json",
+        "expected_text": "description:"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.204,
+      "chunks": [
+        {
+          "text": "description: The Energy Distribution Rack (EDR) is the central power management and distribution unit for the 3D-ASR system. It consists of safety switch gears (circuit breakers, contactors, filters, indicators, etc.) and control logic. It distributes Power to the Radar subsystems: 3 Phase AC supply from PAUs, 1 Phase AC supply from UPS Rack and 1 Phase AC supply from the ship ACH will feed the Radar electronics (AAG, CPR, PCR, and TCU), Engineering console and other accessories after conditioning through EDR. It features digital panel meters, status indicators, and critical safety interlocks.\nSubsystem: EDR",
+          "source_file": "EDR/data.json",
+          "_raw_source_file": "EDR/data.json",
+          "folder": "EDR",
+          "doc_type": "subsystem_data",
+          "subsystem": "EDR",
+          "unit_type": "section",
+          "unit_number": "description",
+          "section": "",
+          "distance": 0.3398979902267456,
+          "hybrid_score": 0.7059428691864014,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-024",
+        "question": "What is the main purpose of the Energy Distribution Rack?",
+        "category": "subsystem_function",
+        "answer_enabled": false,
+        "entity": "EDR",
+        "source": "EDR/data.json",
+        "expected_text": "description:"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.228,
+      "chunks": [
+        {
+          "text": "description: The Energy Distribution Rack (EDR) is the central power management and distribution unit for the 3D-ASR system. It consists of safety switch gears (circuit breakers, contactors, filters, indicators, etc.) and control logic. It distributes Power to the Radar subsystems: 3 Phase AC supply from PAUs, 1 Phase AC supply from UPS Rack and 1 Phase AC supply from the ship ACH will feed the Radar electronics (AAG, CPR, PCR, and TCU), Engineering console and other accessories after conditioning through EDR. It features digital panel meters, status indicators, and critical safety interlocks.",
+          "source_file": "EDR/data.json",
+          "_raw_source_file": "C:\\Users\\tharu\\Downloads\\3d_asr_agent_rag\\Processed_Dataset\\EDR\\data.json",
+          "folder": "subsystems",
+          "doc_type": "subsystem_data",
+          "subsystem": "EDR",
+          "unit_type": "specification",
+          "unit_number": "EDR",
+          "section": "",
+          "distance": 0.33977067470550537,
+          "hybrid_score": 0.7905071973800659,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-025",
+        "question": "Give the mass or weight of EDR in kilograms.",
+        "category": "weight",
+        "answer_enabled": false,
+        "entity": "EDR",
+        "field": "weight",
+        "expected_value": "175",
+        "answer_value": "175"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "field_value",
+        "top1": true
+      },
+      "retrieval_seconds": 0.087,
+      "chunks": [
+        {
+          "text": "subsystems #5:\n  subsystem: EDR\n  full_name: Energy Distribution Rack\n  dimensions_with_canopy:\n    width_mm: 780\n    depth_mm: 775.5\n    height_mm: 1582\n  dimensions_without_canopy:\n    width_mm: 665\n    depth_mm: 732\n    height_mm: 1389\n  weight_kg: 175",
+          "source_file": "system_specifications.json",
+          "_raw_source_file": "system_specifications.json",
+          "folder": "reference",
+          "doc_type": "system_specifications",
+          "subsystem": "",
+          "unit_type": "specification",
+          "unit_number": "SYSTEM",
+          "section": "",
+          "distance": 0.3150385618209839,
+          "hybrid_score": 1.1131722927093506,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "weight_kg: 175",
+          "source_file": "EDR/data.json",
+          "_raw_source_file": "C:\\Users\\tharu\\Downloads\\3d_asr_agent_rag\\Processed_Dataset\\EDR\\data.json",
+          "folder": "subsystems",
+          "doc_type": "subsystem_data",
+          "subsystem": "EDR",
+          "unit_type": "specification",
+          "unit_number": "EDR",
+          "section": "",
+          "distance": 0.27725619077682495,
+          "hybrid_score": 1.0259068012237549,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-026",
+        "question": "edr weight please",
+        "category": "weight",
+        "answer_enabled": false,
+        "entity": "EDR",
+        "field": "weight",
+        "expected_value": "175",
+        "answer_value": "175"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "field_value",
+        "top1": true
+      },
+      "retrieval_seconds": 0.083,
+      "chunks": [
+        {
+          "text": "subsystems #5:\n  subsystem: EDR\n  full_name: Energy Distribution Rack\n  dimensions_with_canopy:\n    width_mm: 780\n    depth_mm: 775.5\n    height_mm: 1582\n  dimensions_without_canopy:\n    width_mm: 665\n    depth_mm: 732\n    height_mm: 1389\n  weight_kg: 175",
+          "source_file": "system_specifications.json",
+          "_raw_source_file": "system_specifications.json",
+          "folder": "reference",
+          "doc_type": "system_specifications",
+          "subsystem": "",
+          "unit_type": "specification",
+          "unit_number": "SYSTEM",
+          "section": "",
+          "distance": 0.31265342235565186,
+          "hybrid_score": 1.1148895025253296,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "weight_kg: 175",
+          "source_file": "EDR/data.json",
+          "_raw_source_file": "C:\\Users\\tharu\\Downloads\\3d_asr_agent_rag\\Processed_Dataset\\EDR\\data.json",
+          "folder": "subsystems",
+          "doc_type": "subsystem_data",
+          "subsystem": "EDR",
+          "unit_type": "specification",
+          "unit_number": "EDR",
+          "section": "",
+          "distance": 0.2880054712295532,
+          "hybrid_score": 1.01816725730896,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-027",
+        "question": "Explain what EMCU does in the radar.",
+        "category": "subsystem_function",
+        "answer_enabled": false,
+        "entity": "EMCU",
+        "source": "EMCU/data.json",
+        "expected_text": "description:"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.123,
+      "chunks": [
+        {
+          "text": "description: The Environment Monitoring and Control Unit (EMCU) with Sensors provides sensor-based measurement and monitoring of environmental parameters where the Radar equipment is located and provides automatic disconnection of equipment under specific hazardous conditions (e.g., high temperature or humidity). It consists of environmental sensors distributed across subsystems and a central Monitoring and Control Unit integrating a PLC as the processing element.\nSubsystem: EMCU",
+          "source_file": "EMCU/data.json",
+          "_raw_source_file": "EMCU/data.json",
+          "folder": "EMCU",
+          "doc_type": "subsystem_data",
+          "subsystem": "EMCU",
+          "unit_type": "section",
+          "unit_number": "description",
+          "section": "",
+          "distance": 0.2400517463684082,
+          "hybrid_score": 0.9041969180107117,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-028",
+        "question": "Can you describe the role of emcu?",
+        "category": "subsystem_function",
+        "answer_enabled": false,
+        "entity": "EMCU",
+        "source": "EMCU/data.json",
+        "expected_text": "description:"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.121,
+      "chunks": [
+        {
+          "text": "description: The Environment Monitoring and Control Unit (EMCU) with Sensors provides sensor-based measurement and monitoring of environmental parameters where the Radar equipment is located and provides automatic disconnection of equipment under specific hazardous conditions (e.g., high temperature or humidity). It consists of environmental sensors distributed across subsystems and a central Monitoring and Control Unit integrating a PLC as the processing element.\nSubsystem: EMCU",
+          "source_file": "EMCU/data.json",
+          "_raw_source_file": "EMCU/data.json",
+          "folder": "EMCU",
+          "doc_type": "subsystem_data",
+          "subsystem": "EMCU",
+          "unit_type": "section",
+          "unit_number": "description",
+          "section": "",
+          "distance": 0.30982017517089844,
+          "hybrid_score": 0.7536904215812683,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-029",
+        "question": "What is the main purpose of the Environment Monitoring and Control Unit?",
+        "category": "subsystem_function",
+        "answer_enabled": false,
+        "entity": "EMCU",
+        "source": "EMCU/data.json",
+        "expected_text": "description:"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.145,
+      "chunks": [
+        {
+          "text": "description: The Environment Monitoring and Control Unit (EMCU) with Sensors provides sensor-based measurement and monitoring of environmental parameters where the Radar equipment is located and provides automatic disconnection of equipment under specific hazardous conditions (e.g., high temperature or humidity). It consists of environmental sensors distributed across subsystems and a central Monitoring and Control Unit integrating a PLC as the processing element.",
+          "source_file": "EMCU/data.json",
+          "_raw_source_file": "C:\\Users\\tharu\\Downloads\\3d_asr_agent_rag\\Processed_Dataset\\EMCU\\data.json",
+          "folder": "subsystems",
+          "doc_type": "subsystem_data",
+          "subsystem": "EMCU",
+          "unit_type": "specification",
+          "unit_number": "EMCU",
+          "section": "",
+          "distance": 0.27573633193969727,
+          "hybrid_score": 0.8832411766052246,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-030",
+        "question": "Give the mass or weight of EMCU in kilograms.",
+        "category": "weight",
+        "answer_enabled": false,
+        "entity": "EMCU",
+        "field": "weight",
+        "expected_value": "25",
+        "answer_value": "25"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "field_value",
+        "top1": true
+      },
+      "retrieval_seconds": 0.064,
+      "chunks": [
+        {
+          "text": "subsystems #11:\n  subsystem: EMCU\n  full_name: Environment Monitoring & Control Unit\n  function: Monitor temperature/humidity, automatic disconnect under adverse conditions\n  sensors: 3\n  dimensions:\n    width_mm: 400\n    depth_mm: 339\n    height_mm: 660\n  weight_kg: 25",
+          "source_file": "system_specifications.json",
+          "_raw_source_file": "system_specifications.json",
+          "folder": "reference",
+          "doc_type": "system_specifications",
+          "subsystem": "",
+          "unit_type": "specification",
+          "unit_number": "SYSTEM",
+          "section": "",
+          "distance": 0.3023880124092102,
+          "hybrid_score": 1.1222807168960571,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "specifications:\n  part_number: 104100002648\n  processor: Programmable Logic Controller (PLC)\n  dimensions: {...}\n  weight_kg: 25\n  weight_tolerance_kg: 5\n  monitored_parameters: Temperature, Humidity, Smoke detection\n  control_functions: Automatic equipment disconnect, Alarm generation, Environmental data logging\n  sensors: Distributed temperature and humidity sensors",
+          "source_file": "EMCU/data.json",
+          "_raw_source_file": "C:\\Users\\tharu\\Downloads\\3d_asr_agent_rag\\Processed_Dataset\\EMCU\\data.json",
+          "folder": "subsystems",
+          "doc_type": "subsystem_data",
+          "subsystem": "EMCU",
+          "unit_type": "specification",
+          "unit_number": "EMCU",
+          "section": "",
+          "distance": 0.3404235243797302,
+          "hybrid_score": 0.9539124965667725,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-031",
+        "question": "emcu weight please",
+        "category": "weight",
+        "answer_enabled": false,
+        "entity": "EMCU",
+        "field": "weight",
+        "expected_value": "25",
+        "answer_value": "25"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "field_value",
+        "top1": true
+      },
+      "retrieval_seconds": 0.062,
+      "chunks": [
+        {
+          "text": "subsystems #11:\n  subsystem: EMCU\n  full_name: Environment Monitoring & Control Unit\n  function: Monitor temperature/humidity, automatic disconnect under adverse conditions\n  sensors: 3\n  dimensions:\n    width_mm: 400\n    depth_mm: 339\n    height_mm: 660\n  weight_kg: 25",
+          "source_file": "system_specifications.json",
+          "_raw_source_file": "system_specifications.json",
+          "folder": "reference",
+          "doc_type": "system_specifications",
+          "subsystem": "",
+          "unit_type": "specification",
+          "unit_number": "SYSTEM",
+          "section": "",
+          "distance": 0.29411256313323975,
+          "hybrid_score": 1.1282390356063843,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "specifications:\n  part_number: 104100002648\n  processor: Programmable Logic Controller (PLC)\n  dimensions: {...}\n  weight_kg: 25\n  weight_tolerance_kg: 5\n  monitored_parameters: Temperature, Humidity, Smoke detection\n  control_functions: Automatic equipment disconnect, Alarm generation, Environmental data logging\n  sensors: Distributed temperature and humidity sensors",
+          "source_file": "EMCU/data.json",
+          "_raw_source_file": "C:\\Users\\tharu\\Downloads\\3d_asr_agent_rag\\Processed_Dataset\\EMCU\\data.json",
+          "folder": "subsystems",
+          "doc_type": "subsystem_data",
+          "subsystem": "EMCU",
+          "unit_type": "specification",
+          "unit_number": "EMCU",
+          "section": "",
+          "distance": 0.35402417182922363,
+          "hybrid_score": 0.9441200494766235,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-032",
+        "question": "Explain what PAU does in the radar.",
+        "category": "subsystem_function",
+        "answer_enabled": false,
+        "entity": "PAU",
+        "source": "PAU/data.json",
+        "expected_text": "description:"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.145,
+      "chunks": [
+        {
+          "text": "description: The Power Adaptation Units (PAU) are responsible for amplifying and adapting ship's primary power to the specific requirements of the radar system. PAU-I provides 400 VAC (40 kVA) while PAU-II provides 440 VAC (20 kVA). They incorporate isolation transformers, anti-condensation heaters, and protective switchgear. Maintenance focuses on cleaning the transformer, checking earthing continuity, measuring insulation resistance, and verifying the ACH (Heater) function.\nSubsystem: PAU",
+          "source_file": "PAU/data.json",
+          "_raw_source_file": "PAU/data.json",
+          "folder": "PAU",
+          "doc_type": "subsystem_data",
+          "subsystem": "PAU",
+          "unit_type": "section",
+          "unit_number": "description",
+          "section": "",
+          "distance": 0.29215800762176514,
+          "hybrid_score": 1.1068158149719238,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-033",
+        "question": "Can you describe the role of pau?",
+        "category": "subsystem_function",
+        "answer_enabled": false,
+        "entity": "PAU",
+        "source": "PAU/data.json",
+        "expected_text": "description:"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.147,
+      "chunks": [
+        {
+          "text": "description: The Power Adaptation Units (PAU) are responsible for amplifying and adapting ship's primary power to the specific requirements of the radar system. PAU-I provides 400 VAC (40 kVA) while PAU-II provides 440 VAC (20 kVA). They incorporate isolation transformers, anti-condensation heaters, and protective switchgear. Maintenance focuses on cleaning the transformer, checking earthing continuity, measuring insulation resistance, and verifying the ACH (Heater) function.\nSubsystem: PAU",
+          "source_file": "PAU/data.json",
+          "_raw_source_file": "PAU/data.json",
+          "folder": "PAU",
+          "doc_type": "subsystem_data",
+          "subsystem": "PAU",
+          "unit_type": "section",
+          "unit_number": "description",
+          "section": "",
+          "distance": 0.33302879333496094,
+          "hybrid_score": 0.983460009098053,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-034",
+        "question": "What is the main purpose of the Power Adaptation Unit (PAU-I and PAU-II)?",
+        "category": "subsystem_function",
+        "answer_enabled": false,
+        "entity": "PAU",
+        "source": "PAU/data.json",
+        "expected_text": "description:"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.242,
+      "chunks": [
+        {
+          "text": "description: The Power Adaptation Units (PAU) are responsible for amplifying and adapting ship's primary power to the specific requirements of the radar system. PAU-I provides 400 VAC (40 kVA) while PAU-II provides 440 VAC (20 kVA). They incorporate isolation transformers, anti-condensation heaters, and protective switchgear. Maintenance focuses on cleaning the transformer, checking earthing continuity, measuring insulation resistance, and verifying the ACH (Heater) function.",
+          "source_file": "PAU/data.json",
+          "_raw_source_file": "C:\\Users\\tharu\\Downloads\\3d_asr_agent_rag\\Processed_Dataset\\PAU\\data.json",
+          "folder": "subsystems",
+          "doc_type": "subsystem_data",
+          "subsystem": "PAU",
+          "unit_type": "specification",
+          "unit_number": "PAU",
+          "section": "",
+          "distance": 0.25068676471710205,
+          "hybrid_score": 1.0921963453292847,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "OVERVIEW OF BELOW DECK EQUIPMENTS\nPower Adaptation Unit Type-II (PAU-II)\nConvert the voltage level suitable to the load by adopting the supply from on-board sources.\nConsists of a three phase 20 kVA isolation transformer that isolate the input power source from the load.\nThe isolation transformer has capability to accept three sources as inputs on three different taps to give three phase outputs\nPAU-II have a suitably rated MCCB with earth leakage tripping arrangement at the input of isolation transformer\n LED indications for input source, output source and Heater, ACH unit with Fan & Thermostat and shock mounts for the protection of unit against shock\nPAU Type – II (Output): 440 VAC, 3-Phase, 50 Hz, 20 kVA\nUNCLASSIFIED\n85",
+          "source_file": "DAY 2 SESSION 1 & SESSION 2 -  TECHNICAL DESCRIPTION OF BELOW DECK EQPTS.pptx",
+          "_raw_source_file": "DAY 2 SESSION 1 & SESSION 2 -  TECHNICAL DESCRIPTION OF BELOW DECK EQPTS.pptx",
+          "folder": "PPTS",
+          "doc_type": "pptx",
+          "subsystem": "",
+          "unit_type": "slide",
+          "unit_number": 85,
+          "section": "",
+          "distance": 0.25473207235336304,
+          "hybrid_score": 1.0109143257141113,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "SUBSYSTEMS AND THEIR BRIEF DESCRIPTION OF 3D-ASR contd…\nPower Adaptation Unit Type-II (PAU-II)\nConvert the voltage level suitable to the load by adopting the supply from on-board sources.\nThe PAU Type II mainly consist of a three phase 20 kVA isolation transformer that isolate the input power source from the load.\nThe isolation transformer has capability to accept three sources as inputs on three different taps (any one input at a time can only be connected) to give three phase outputs\nAdditionally, PAU-II have a suitably rated MCCB with earth leakage tripping arrangement at the input of an isolation transformer, LED indications for input source, output source and Heater, ACH unit with Fan & Thermostat and shock mounts for the protection of unit against shock\nPAU Type – II (Output): 440 VAC, 3-Phase, 50 Hz, 20 kVA\nUNCLASSIFIED\n57",
+          "source_file": "DAY 1 SESSION1  PPT 2 - OVER VIEW OF 3DASR.pptx",
+          "_raw_source_file": "DAY 1 SESSION1  PPT 2 - OVER VIEW OF 3DASR.pptx",
+          "folder": "PPTS",
+          "doc_type": "pptx",
+          "subsystem": "",
+          "unit_type": "slide",
+          "unit_number": 57,
+          "section": "",
+          "distance": 0.2599337697029114,
+          "hybrid_score": 1.0078119039535522,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "OVERVIEW OF BELOW DECK EQUIPMENTS\nPower Adaptation Unit Type-I (PAU-I)\nConvert the voltage level suitable to the load by adopting the supply from on-board sources.\nConsists of a three phase 40 kVA isolation transformer that isolate the input power source from the load.\nThe isolation transformer has capability to accept three sources as inputs on three different to give three phase outputs\nPAU-I have a suitably rated MCCB with earth leakage tripping arrangement at the input of isolation transformer\n LED indications for input source, output source and Heater, ACH unit with Fan & Thermostat and shock mounts for the protection of unit against shock\nPAU Type – I (Output): 400 VAC, 3-Phase, 50 Hz, 40 kVA\nUNCLASSIFIED\n82",
+          "source_file": "DAY 2 SESSION 1 & SESSION 2 -  TECHNICAL DESCRIPTION OF BELOW DECK EQPTS.pptx",
+          "_raw_source_file": "DAY 2 SESSION 1 & SESSION 2 -  TECHNICAL DESCRIPTION OF BELOW DECK EQPTS.pptx",
+          "folder": "PPTS",
+          "doc_type": "pptx",
+          "subsystem": "",
+          "unit_type": "slide",
+          "unit_number": 82,
+          "section": "",
+          "distance": 0.2532917857170105,
+          "hybrid_score": 0.9901912212371826,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "SUBSYSTEMS AND THEIR BRIEF DESCRIPTION OF 3D-ASR contd…\nPower Adaptation Unit Type-I (PAU-I)\nConvert the voltage level suitable to the load by adopting the supply from on-board sources.\nThe PAU Type I mainly consist of a three phase 40 kVA isolation transformer that isolate the input power source from the load.\nThe isolation transformer has capability to accept three sources as inputs on three different taps (any one input at a time can only be connected) to give three phase outputs\nPAU-I have a suitably rated MCCB with earth leakage tripping arrangement at the input of an isolation transformer, LED indications for input source, output source and Heater, ACH unit with Fan & Thermostat and shock mounts for the protection of unit against shock\nPAU Type – I (Output): 400 VAC, 3-Phase, 50 Hz, 40 kVA\nUNCLASSIFIED\n56",
+          "source_file": "DAY 1 SESSION1  PPT 2 - OVER VIEW OF 3DASR.pptx",
+          "_raw_source_file": "DAY 1 SESSION1  PPT 2 - OVER VIEW OF 3DASR.pptx",
+          "folder": "PPTS",
+          "doc_type": "pptx",
+          "subsystem": "",
+          "unit_type": "slide",
+          "unit_number": 56,
+          "section": "",
+          "distance": 0.25552618503570557,
+          "hybrid_score": 0.9887981414794922,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "Subsystem: PAU — Power Adaptation Unit (PAU-I and PAU-II)\nDescription: The Power Adaptation Units (PAU) are responsible for amplifying and adapting ship's primary power to the specific requirements of the radar system. PAU-I provides 400 VAC (40 kVA) while PAU-II provides 440 VAC (20 kVA). They incorporate isolation transformers, anti-condensation heaters, and protective switchgear. Maintenance focuses on cleaning the transformer, checking earthing continuity, measuring insulation resistance, and verifying the ACH (Heater) function.\nFault/Procedure: Load Imbalance (Fluctuating Output)\nCriticality: NORMAL\nTools Required: Digital Multimeter (FLUKE 179)",
+          "source_file": "Consolidated_Faults.xlsx",
+          "_raw_source_file": "Consolidated_Faults.xlsx",
+          "folder": "excel_faults",
+          "doc_type": "fault_sheet",
+          "subsystem": "PAU",
+          "unit_type": "fault",
+          "unit_number": "Load Imbalance (Fluctuating Output)",
+          "section": "",
+          "distance": 0.2566608786582947,
+          "hybrid_score": 0.9737229943275452,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "Subsystem: PAU — Power Adaptation Unit (PAU-I and PAU-II)\nDescription: The Power Adaptation Units (PAU) are responsible for amplifying and adapting ship's primary power to the specific requirements of the radar system. PAU-I provides 400 VAC (40 kVA) while PAU-II provides 440 VAC (20 kVA). They incorporate isolation transformers, anti-condensation heaters, and protective switchgear. Maintenance focuses on cleaning the transformer, checking earthing continuity, measuring insulation resistance, and verifying the ACH (Heater) function.\nFault/Procedure: PAU I / II Tripping (Main MCCB Trips)\nCriticality: NORMAL\nSafety Warnings: Isolate load before testing\nTools Required: Digital Multimeter (FLUKE 179)",
+          "source_file": "Consolidated_Faults.xlsx",
+          "_raw_source_file": "Consolidated_Faults.xlsx",
+          "folder": "excel_faults",
+          "doc_type": "fault_sheet",
+          "subsystem": "PAU",
+          "unit_type": "fault",
+          "unit_number": "PAU I / II Tripping (Main MCCB Trips)",
+          "section": "",
+          "distance": 0.2610206604003906,
+          "hybrid_score": 0.9720761179924011,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "Document: 3D ASR CHARTS. Page 1. Drawing: FRONTISPIECE. Section: Power adaptation and UPS. Power Adaptation Unit Type-I and Power Adaptation Unit Type-II receive the principal three-phase ship supplies and route adapted or raw power toward the Energy Distribution Rack. The Uninterrupted Power Supply receives its ship input and provides protected 230 VAC power to sensitive processing and console loads. The drawing separately identifies raw power, UPS input power and ACH input power. Keywords: power adaptation, uninterrupted power, raw power, protected power. Entities: Power Adaptation Unit Type-I, Power Adaptation Unit Type-II, Uninterrupted Power Supply, Energy Distribution Rack.",
+          "source_file": "3D ASR CHARTS.pdf",
+          "_raw_source_file": "3D ASR CHARTS.pdf",
+          "folder": "rag_chunks",
+          "doc_type": "",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 1,
+          "section": "Power adaptation and UPS",
+          "distance": 0.32002395391464233,
+          "hybrid_score": 0.8881861567497253,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-035",
+        "question": "Explain what PCR does in the radar.",
+        "category": "subsystem_function",
+        "answer_enabled": false,
+        "entity": "PCR",
+        "source": "PCR/data.json",
+        "expected_text": "description:"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.306,
+      "chunks": [
+        {
+          "text": "description: The Process and Control Rack (PCR) is responsible for signal generation, reception, and initial signal processing. It houses the Signal Generation Unit (SCG) and the Radar Processing Group (RPG). Key functions include generating RF pulses, local oscillator signals, and performing digital down-conversion. Maintenance involves cleaning the RPG/SCG modules, checking EMI gaskets, and replacing faulty boards like GPB, RCU, and RXU.\nSubsystem: PCR",
+          "source_file": "PCR/data.json",
+          "_raw_source_file": "PCR/data.json",
+          "folder": "PCR",
+          "doc_type": "subsystem_data",
+          "subsystem": "PCR",
+          "unit_type": "section",
+          "unit_number": "description",
+          "section": "",
+          "distance": 0.25425612926483154,
+          "hybrid_score": 1.088531255722046,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-036",
+        "question": "Can you describe the role of pcr?",
+        "category": "subsystem_function",
+        "answer_enabled": false,
+        "entity": "PCR",
+        "source": "PCR/data.json",
+        "expected_text": "description:"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.314,
+      "chunks": [
+        {
+          "text": "description: The Process and Control Rack (PCR) is responsible for signal generation, reception, and initial signal processing. It houses the Signal Generation Unit (SCG) and the Radar Processing Group (RPG). Key functions include generating RF pulses, local oscillator signals, and performing digital down-conversion. Maintenance involves cleaning the RPG/SCG modules, checking EMI gaskets, and replacing faulty boards like GPB, RCU, and RXU.\nSubsystem: PCR",
+          "source_file": "PCR/data.json",
+          "_raw_source_file": "PCR/data.json",
+          "folder": "PCR",
+          "doc_type": "subsystem_data",
+          "subsystem": "PCR",
+          "unit_type": "section",
+          "unit_number": "description",
+          "section": "",
+          "distance": 0.32238471508026123,
+          "hybrid_score": 0.9059649705886841,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-037",
+        "question": "What is the main purpose of the Process and Control Rack?",
+        "category": "subsystem_function",
+        "answer_enabled": false,
+        "entity": "PCR",
+        "source": "PCR/data.json",
+        "expected_text": "description:"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.352,
+      "chunks": [
+        {
+          "text": "description: The Process and Control Rack (PCR) is responsible for signal generation, reception, and initial signal processing. It houses the Signal Generation Unit (SCG) and the Radar Processing Group (RPG). Key functions include generating RF pulses, local oscillator signals, and performing digital down-conversion. Maintenance involves cleaning the RPG/SCG modules, checking EMI gaskets, and replacing faulty boards like GPB, RCU, and RXU.",
+          "source_file": "PCR/data.json",
+          "_raw_source_file": "C:\\Users\\tharu\\Downloads\\3d_asr_agent_rag\\Processed_Dataset\\PCR\\data.json",
+          "folder": "subsystems",
+          "doc_type": "subsystem_data",
+          "subsystem": "PCR",
+          "unit_type": "specification",
+          "unit_number": "PCR",
+          "section": "",
+          "distance": 0.3264622688293457,
+          "hybrid_score": 1.0086089372634888,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-038",
+        "question": "Give the mass or weight of PCR in kilograms.",
+        "category": "weight",
+        "answer_enabled": false,
+        "entity": "PCR",
+        "field": "weight",
+        "expected_value": "279.5",
+        "answer_value": "279.5"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "field_value",
+        "top1": true
+      },
+      "retrieval_seconds": 0.125,
+      "chunks": [
+        {
+          "text": "subsystems #3:\n  subsystem: PCR\n  full_name: Process & Control Rack\n  dimensions_with_antidrip:\n    width_mm: 711.3\n    depth_mm: 1025.5\n    height_mm: 2105.9\n  dimensions_without_antidrip:\n    width_mm: 628\n    depth_mm: 930\n    height_mm: 1841.2\n  weight_kg: 279.5",
+          "source_file": "system_specifications.json",
+          "_raw_source_file": "system_specifications.json",
+          "folder": "reference",
+          "doc_type": "system_specifications",
+          "subsystem": "",
+          "unit_type": "specification",
+          "unit_number": "SYSTEM",
+          "section": "",
+          "distance": 0.2594842314720154,
+          "hybrid_score": 1.1121453046798706,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "weight_kg: 279.5",
+          "source_file": "PCR/data.json",
+          "_raw_source_file": "C:\\Users\\tharu\\Downloads\\3d_asr_agent_rag\\Processed_Dataset\\PCR\\data.json",
+          "folder": "subsystems",
+          "doc_type": "subsystem_data",
+          "subsystem": "PCR",
+          "unit_type": "specification",
+          "unit_number": "PCR",
+          "section": "",
+          "distance": 0.26593559980392456,
+          "hybrid_score": 1.0244262218475342,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-039",
+        "question": "pcr weight please",
+        "category": "weight",
+        "answer_enabled": false,
+        "entity": "PCR",
+        "field": "weight",
+        "expected_value": "279.5",
+        "answer_value": "279.5"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "field_value",
+        "top1": true
+      },
+      "retrieval_seconds": 0.115,
+      "chunks": [
+        {
+          "text": "subsystems #3:\n  subsystem: PCR\n  full_name: Process & Control Rack\n  dimensions_with_antidrip:\n    width_mm: 711.3\n    depth_mm: 1025.5\n    height_mm: 2105.9\n  dimensions_without_antidrip:\n    width_mm: 628\n    depth_mm: 930\n    height_mm: 1841.2\n  weight_kg: 279.5",
+          "source_file": "system_specifications.json",
+          "_raw_source_file": "system_specifications.json",
+          "folder": "reference",
+          "doc_type": "system_specifications",
+          "subsystem": "",
+          "unit_type": "specification",
+          "unit_number": "SYSTEM",
+          "section": "",
+          "distance": 0.2504880428314209,
+          "hybrid_score": 1.1596486568450928,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "weight_kg: 279.5",
+          "source_file": "PCR/data.json",
+          "_raw_source_file": "C:\\Users\\tharu\\Downloads\\3d_asr_agent_rag\\Processed_Dataset\\PCR\\data.json",
+          "folder": "subsystems",
+          "doc_type": "subsystem_data",
+          "subsystem": "PCR",
+          "unit_type": "specification",
+          "unit_number": "PCR",
+          "section": "",
+          "distance": 0.3047729730606079,
+          "hybrid_score": 1.0266611576080322,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-040",
+        "question": "Explain what TCU does in the radar.",
+        "category": "subsystem_function",
+        "answer_enabled": false,
+        "entity": "TCU",
+        "source": "TCU/data.json",
+        "expected_text": "description:"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.256,
+      "chunks": [
+        {
+          "text": "description: The Turning Control Unit (TCU) manages the mechanical rotation of the antenna array. It controls the drive motors and incorporates the RF Variac (frequency converter) for precise speed control. Key safety features include the Turning Inhibit Interlock and Emergency Stop systems. Maintenance includes cleaning racks/blowers, inspecting the RF Variac, and replacing cooling fans.\nSubsystem: TCU",
+          "source_file": "TCU/data.json",
+          "_raw_source_file": "TCU/data.json",
+          "folder": "TCU",
+          "doc_type": "subsystem_data",
+          "subsystem": "TCU",
+          "unit_type": "section",
+          "unit_number": "description",
+          "section": "",
+          "distance": 0.27423572540283203,
+          "hybrid_score": 1.092758059501648,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-041",
+        "question": "Can you describe the role of tcu?",
+        "category": "subsystem_function",
+        "answer_enabled": false,
+        "entity": "TCU",
+        "source": "TCU/data.json",
+        "expected_text": "description:"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.232,
+      "chunks": [
+        {
+          "text": "description: The Turning Control Unit (TCU) manages the mechanical rotation of the antenna array. It controls the drive motors and incorporates the RF Variac (frequency converter) for precise speed control. Key safety features include the Turning Inhibit Interlock and Emergency Stop systems. Maintenance includes cleaning racks/blowers, inspecting the RF Variac, and replacing cooling fans.\nSubsystem: TCU",
+          "source_file": "TCU/data.json",
+          "_raw_source_file": "TCU/data.json",
+          "folder": "TCU",
+          "doc_type": "subsystem_data",
+          "subsystem": "TCU",
+          "unit_type": "section",
+          "unit_number": "description",
+          "section": "",
+          "distance": 0.329034686088562,
+          "hybrid_score": 0.9234527349472046,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-042",
+        "question": "What is the main purpose of the Turning Control Unit?",
+        "category": "subsystem_function",
+        "answer_enabled": false,
+        "entity": "TCU",
+        "source": "TCU/data.json",
+        "expected_text": "description:"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.261,
+      "chunks": [
+        {
+          "text": "description: The Turning Control Unit (TCU) manages the mechanical rotation of the antenna array. It controls the drive motors and incorporates the RF Variac (frequency converter) for precise speed control. Key safety features include the Turning Inhibit Interlock and Emergency Stop systems. Maintenance includes cleaning racks/blowers, inspecting the RF Variac, and replacing cooling fans.",
+          "source_file": "TCU/data.json",
+          "_raw_source_file": "TCU/data.json",
+          "folder": "subsystems",
+          "doc_type": "subsystem_data",
+          "subsystem": "TCU",
+          "unit_type": "specification",
+          "unit_number": "TCU",
+          "section": "",
+          "distance": 0.29189133644104004,
+          "hybrid_score": 1.086106777191162,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-043",
+        "question": "Give the mass or weight of TCU in kilograms.",
+        "category": "weight",
+        "answer_enabled": false,
+        "entity": "TCU",
+        "field": "weight",
+        "expected_value": "242",
+        "answer_value": "242"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "field_value",
+        "top1": true
+      },
+      "retrieval_seconds": 0.1,
+      "chunks": [
+        {
+          "text": "subsystems #2:\n  subsystem: TCU\n  full_name: Turning Control Unit\n  dimensions_with_antidrip:\n    width_mm: 711.3\n    depth_mm: 1025.5\n    height_mm: 2105.9\n  dimensions_without_antidrip:\n    width_mm: 628\n    depth_mm: 930\n    height_mm: 1841.2\n  weight_kg: 242",
+          "source_file": "system_specifications.json",
+          "_raw_source_file": "system_specifications.json",
+          "folder": "reference",
+          "doc_type": "system_specifications",
+          "subsystem": "",
+          "unit_type": "specification",
+          "unit_number": "SYSTEM",
+          "section": "",
+          "distance": 0.2876664400100708,
+          "hybrid_score": 1.1328802108764648,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "weight_kg: 242",
+          "source_file": "TCU/data.json",
+          "_raw_source_file": "TCU/data.json",
+          "folder": "subsystems",
+          "doc_type": "subsystem_data",
+          "subsystem": "TCU",
+          "unit_type": "specification",
+          "unit_number": "TCU",
+          "section": "",
+          "distance": 0.29060566425323486,
+          "hybrid_score": 1.0245342254638672,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-044",
+        "question": "tcu weight please",
+        "category": "weight",
+        "answer_enabled": false,
+        "entity": "TCU",
+        "field": "weight",
+        "expected_value": "242",
+        "answer_value": "242"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "field_value",
+        "top1": true
+      },
+      "retrieval_seconds": 0.095,
+      "chunks": [
+        {
+          "text": "subsystems #2:\n  subsystem: TCU\n  full_name: Turning Control Unit\n  dimensions_with_antidrip:\n    width_mm: 711.3\n    depth_mm: 1025.5\n    height_mm: 2105.9\n  dimensions_without_antidrip:\n    width_mm: 628\n    depth_mm: 930\n    height_mm: 1841.2\n  weight_kg: 242",
+          "source_file": "system_specifications.json",
+          "_raw_source_file": "system_specifications.json",
+          "folder": "reference",
+          "doc_type": "system_specifications",
+          "subsystem": "",
+          "unit_type": "specification",
+          "unit_number": "SYSTEM",
+          "section": "",
+          "distance": 0.31109368801116943,
+          "hybrid_score": 1.1160125732421875,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "weight_kg: 242",
+          "source_file": "TCU/data.json",
+          "_raw_source_file": "TCU/data.json",
+          "folder": "subsystems",
+          "doc_type": "subsystem_data",
+          "subsystem": "TCU",
+          "unit_type": "specification",
+          "unit_number": "TCU",
+          "section": "",
+          "distance": 0.3341755270957947,
+          "hybrid_score": 0.9931638836860657,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-045",
+        "question": "Explain what UPS does in the radar.",
+        "category": "subsystem_function",
+        "answer_enabled": false,
+        "entity": "UPS",
+        "source": "UPS/data.json",
+        "expected_text": "description:"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.179,
+      "chunks": [
+        {
+          "text": "description: The UPS ensures continuous power supply to critical radar subsystems (CPR, PCR, EC) with 10-minute battery backup. It converts ship's 3-phase 380/415/440 VAC input to regulated 1-phase 230 VAC, 50 Hz output. Preventive maintenance includes checking for corrosion, cleaning air filters, and maintaining the 196VDC battery bank.\nSubsystem: UPS",
+          "source_file": "UPS/data.json",
+          "_raw_source_file": "UPS/data.json",
+          "folder": "UPS",
+          "doc_type": "subsystem_data",
+          "subsystem": "UPS",
+          "unit_type": "section",
+          "unit_number": "description",
+          "section": "",
+          "distance": 0.24342811107635498,
+          "hybrid_score": 0.8697116374969482,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-046",
+        "question": "Can you describe the role of ups?",
+        "category": "subsystem_function",
+        "answer_enabled": false,
+        "entity": "UPS",
+        "source": "UPS/data.json",
+        "expected_text": "description:"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.188,
+      "chunks": [
+        {
+          "text": "description: The UPS ensures continuous power supply to critical radar subsystems (CPR, PCR, EC) with 10-minute battery backup. It converts ship's 3-phase 380/415/440 VAC input to regulated 1-phase 230 VAC, 50 Hz output. Preventive maintenance includes checking for corrosion, cleaning air filters, and maintaining the 196VDC battery bank.\nSubsystem: UPS",
+          "source_file": "UPS/data.json",
+          "_raw_source_file": "UPS/data.json",
+          "folder": "UPS",
+          "doc_type": "subsystem_data",
+          "subsystem": "UPS",
+          "unit_type": "section",
+          "unit_number": "description",
+          "section": "",
+          "distance": 0.2548152208328247,
+          "hybrid_score": 0.7668968439102173,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-047",
+        "question": "What is the main purpose of the Uninterruptible Power Supply?",
+        "category": "subsystem_function",
+        "answer_enabled": false,
+        "entity": "UPS",
+        "source": "UPS/data.json",
+        "expected_text": "description:"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "authoritative_description",
+        "top1": true
+      },
+      "retrieval_seconds": 0.212,
+      "chunks": [
+        {
+          "text": "description: The UPS ensures continuous power supply to critical radar subsystems (CPR, PCR, EC) with 10-minute battery backup. It converts ship's 3-phase 380/415/440 VAC input to regulated 1-phase 230 VAC, 50 Hz output. Preventive maintenance includes checking for corrosion, cleaning air filters, and maintaining the 196VDC battery bank.\nSubsystem: UPS",
+          "source_file": "UPS/data.json",
+          "_raw_source_file": "UPS/data.json",
+          "folder": "UPS",
+          "doc_type": "subsystem_data",
+          "subsystem": "UPS",
+          "unit_type": "section",
+          "unit_number": "description",
+          "section": "",
+          "distance": 0.3273376226425171,
+          "hybrid_score": 0.6742066740989685,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-048",
+        "question": "Give the mass or weight of UPS in kilograms.",
+        "category": "weight",
+        "answer_enabled": false,
+        "entity": "UPS",
+        "field": "weight",
+        "expected_value": "419",
+        "answer_value": "419"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "field_value",
+        "top1": true
+      },
+      "retrieval_seconds": 0.092,
+      "chunks": [
+        {
+          "text": "subsystems #8:\n  subsystem: UPS\n  full_name: Uninterrupted Power Supply\n  input: 2-Phase, 380/415 VAC, 50 Hz\n  output: 1-Phase, 230 VAC, 50 Hz, 7 kVA\n  backup_time_minutes: 10\n  dimensions:\n    width_mm: 600\n    depth_mm: 900\n    height_mm: 1437\n  weight_kg: 419",
+          "source_file": "system_specifications.json",
+          "_raw_source_file": "system_specifications.json",
+          "folder": "reference",
+          "doc_type": "system_specifications",
+          "subsystem": "",
+          "unit_type": "specification",
+          "unit_number": "SYSTEM",
+          "section": "",
+          "distance": 0.30203330516815186,
+          "hybrid_score": 1.0932996273040771,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "specifications:\n  part_number: 104100002647\n  input: 2-Phase, 380/415 VAC, 50 Hz\n  output: 1-Phase, 230 VAC, 50 Hz, 7 kVA\n  backup_time_minutes: 10\n  battery_bank: {...}\n  dimensions: {...}\n  weight_kg: 419\n  weight_tolerance_kg: 10",
+          "source_file": "UPS/data.json",
+          "_raw_source_file": "C:\\Users\\tharu\\Downloads\\3d_asr_agent_rag\\Processed_Dataset\\UPS\\data.json",
+          "folder": "subsystems",
+          "doc_type": "subsystem_data",
+          "subsystem": "UPS",
+          "unit_type": "specification",
+          "unit_number": "UPS",
+          "section": "",
+          "distance": 0.3423953056335449,
+          "hybrid_score": 0.9608106017112732,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-049",
+        "question": "ups weight please",
+        "category": "weight",
+        "answer_enabled": false,
+        "entity": "UPS",
+        "field": "weight",
+        "expected_value": "419",
+        "answer_value": "419"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "field_value",
+        "top1": true
+      },
+      "retrieval_seconds": 0.095,
+      "chunks": [
+        {
+          "text": "subsystems #8:\n  subsystem: UPS\n  full_name: Uninterrupted Power Supply\n  input: 2-Phase, 380/415 VAC, 50 Hz\n  output: 1-Phase, 230 VAC, 50 Hz, 7 kVA\n  backup_time_minutes: 10\n  dimensions:\n    width_mm: 600\n    depth_mm: 900\n    height_mm: 1437\n  weight_kg: 419",
+          "source_file": "system_specifications.json",
+          "_raw_source_file": "system_specifications.json",
+          "folder": "reference",
+          "doc_type": "system_specifications",
+          "subsystem": "",
+          "unit_type": "specification",
+          "unit_number": "SYSTEM",
+          "section": "",
+          "distance": 0.328794002532959,
+          "hybrid_score": 1.074031949043274,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "specifications:\n  part_number: 104100002647\n  input: 2-Phase, 380/415 VAC, 50 Hz\n  output: 1-Phase, 230 VAC, 50 Hz, 7 kVA\n  backup_time_minutes: 10\n  battery_bank: {...}\n  dimensions: {...}\n  weight_kg: 419\n  weight_tolerance_kg: 10",
+          "source_file": "UPS/data.json",
+          "_raw_source_file": "C:\\Users\\tharu\\Downloads\\3d_asr_agent_rag\\Processed_Dataset\\UPS\\data.json",
+          "folder": "subsystems",
+          "doc_type": "subsystem_data",
+          "subsystem": "UPS",
+          "unit_type": "specification",
+          "unit_number": "UPS",
+          "section": "",
+          "distance": 0.4063692092895508,
+          "hybrid_score": 0.9147494435310364,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-050",
+        "question": "Explain what the Digital Receiver Card actually does.",
+        "category": "component",
+        "answer_enabled": false,
+        "component": "DRC",
+        "entity": "PCR"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "exact_component",
+        "focused_chunks": 5,
+        "unfocused_chunks": 1
+      },
+      "retrieval_seconds": 0.093,
+      "chunks": [
+        {
+          "text": "Document: 3D ASR CHARTS. Page 6. Drawing: BLOCK DIAGRAM OF TX AND RX CHAIN OF 3D-ASR. Section: Digitization and processing. The IF outputs from the four RXUs enter DRC, which is explicitly described as performing analogue-to-digital conversion. GPB then performs digital processing. The processed information is used by the wider PCR and CPR architecture for detections, reports and control. Keywords: digitization, analogue to digital, digital receiver, processing. Entities: DRC, GPB, RXU 1-4.",
+          "source_file": "3D ASR CHARTS.pdf",
+          "_raw_source_file": "3D ASR CHARTS.pdf",
+          "folder": "rag_chunks",
+          "doc_type": "",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 6,
+          "section": "Digitization and processing",
+          "distance": 0.3597102165222168,
+          "hybrid_score": 0.8367385864257812,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "RESTRICTED\nSr.\nProblem Indication Potential Reason Actions\nNo.\n(i) Check the SCG / PCR cabinet. Remove and re-insert\n(i) Digital Receiver Card LOSU (Local Oscillator Unit), SICU (Sync Interface and\n(DRC) Failure. Control Unit), RCU (Receiver Control Unit) and DRC\n(Digital Receiver Card) after cleaning with lint free cloth.\n(ii) Sync and Interface\n(ii) In case RCU or / and SICU are not functioning, replace\nControl Unit (SICU)\nSCG ECBU BITE Critical Warning: them with OBS as per replacement procedure shared in\nFailure.\nay. Message Corrective Maintenance.\nClock Failure SCG_ECBU_RELOJ_MSJ\n(iii) Receiver Control\n(iii) In case LOSU or/and DSC not functioning, approach\nUnit (RCU) Failure.\nMaterial Organization along with Dockyard for B&D\nreplacement.\n(iv) Local Oscillator Unit\n(LOSU) Failure. (iv) In case the critical BITE failure persists, approach\nOEM for further debugging.\n(i) Digital Receiver Card (i) Check the SCG / PCR cabinet. Remove and re-insert\n(DRC) Failure. LOSU (Local Oscillator Unit), SICU (Sync Interface and\nControl Unit), RCU (Receiver Control Unit), ECBU\n(ii) Sync and Interface\n(Equipment Control and BITE Unit) and DRC (Digital\nControl Unit (SICU) Receiver Card) after cleaning with lint free cloth.\nFailure.\nSCG ECBU BITE Critical Warning: (ii) In case ECBU, RCU or / and SICU are not functioning,\naz. Synchronism (iii) Receiver Control replace them with OBS as per replacement procedure\nClock Failure SCG_ECBU_RELOJ_SINC Unit (RCU) Failure.",
+          "source_file": "User Handbook_ASR#6.pdf",
+          "_raw_source_file": "User Handbook_ASR#6.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 365,
+          "section": "",
+          "distance": 0.3819000720977783,
+          "hybrid_score": 0.8171221017837524,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "RESTRICTED\nSr.\nProblem Indication Potential Reason Actions\nNo.\n(i) Sync and Interface (i) Check the SCG / PCR cabinet. Remove and re-insert\nSICU (Sync Interface and Control Unit), RCU (Receiver\nControl Unit Failure.\nControl Unit), GPB (Generic Processor Board) and DSC\n(ii) Digital Receiver Card (Digital Synthesizer Card) after cleaning with lint free\nSCG SICU BITE Critical Warning: Failure. cloth.\nam. VME Access\nFailure SCG_SICU_BUS_VME (iii) Receiver Control (ii) In case DSC, GPB, RCU or / and SICU are not\nfunctioning, replace them with OBS as per replacement\nUnit Failure.\nprocedure shared in Corrective Maintenance.\n(iv) Generic Processor\n(iii) In case the critical BITE failure persists, approach\nBoard Failure\nOEM for further debugging.\nSCG SICU BITE Critical Warning:\nan.\nFIFO Failure SCG_SICU_FIFO\n(i) Sync and Interface (i) Check the SCG / PCR cabinet. Remove and re-insert\nControl Unit Failure. LOSU (Local Oscillator Unit), SICU (Sync Interface and\nSCG SICU Control Unit), RCU (Receiver Control Unit), GPB (Generic\nFIFO BITE Critical Warning: (ii) Digital Receiver Card Processor Board) and DSC (Digital Synthesizer Card)\nao. Alignment SCG_SICU_ALIN_FIFO Failure. after cleaning with lint free cloth.\nFailure\n(iii) Receiver Control (ii) In case DSC, GPB, RCU or / and SICU are not\nUnit Failure. functioning, replace them with OBS as per replacement\nprocedure shared in Corrective Maintenance.\nSCG SICU BITE Critical Warning:\n(iv) Generic Processor\nap.",
+          "source_file": "User Handbook_ASR#6.pdf",
+          "_raw_source_file": "User Handbook_ASR#6.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 362,
+          "section": "",
+          "distance": 0.3824026584625244,
+          "hybrid_score": 0.8071562051773071,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "RESTRICTED\nSr.\nProblem Indication Potential Reason Actions\nNo.\n(i) Digital Receiver Card (i) Check the SCG / PCR cabinet. Remove and re-insert\n(DRC) Failure. LOSU (Local Oscillator Unit), SICU (Sync Interface and\nControl Unit), RCU (Receiver Control Unit), ECBU\n(ii) Sync and Interface\n(Equipment Control and BITE Unit) and DRC (Digital\nControl Unit (SICU) Receiver Card) after cleaning with a lint-free cloth.\nFailure.\nSCG ECBU BITE Critical Warning: (ii) In case ECBU, RCU or/and SICU are not functioning,\naz. Synchronism (iii) Receiver Control replace them with OBS as per replacement procedure\nClock Failure SCG_ECBU_RELOJ_SINC Unit (RCU) Failure. shared in Corrective Maintenance.\n(iii) In case LOSU or/and DRC not functioning, approach\n(iv) Local Oscillator Unit\nMaterial Organization along with Dockyard for B&D\n(LOSU) Failure.\nreplacement.\n(v) Equipment Control (iv) In case the critical BITE failure persists, approach\nand BITE Unit Failure OEM for further debugging.\nSCG ECBU BITE Critical Warning:\nba. Memory Bank\nA Failure SCG_ECBU_BANCO_A_MEM (i) Check the SCG / PCR cabinet. Remove and re-insert\nECBU (Equipment Control and BITE Unit) and GPB\n(Generic Processor Board) after cleaning with a lint-free\nSCG ECBU BITE Critical Warning: (i) Equipment Control\ncloth.\nbb.",
+          "source_file": "Technical Manual Part II_ASR#6.pdf",
+          "_raw_source_file": "Technical Manual Part II_ASR#6.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 158,
+          "section": "",
+          "distance": 0.3686814308166504,
+          "hybrid_score": 0.7695962190628052,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "Document: 3D ASR CHARTS. Page 10. Drawing: FUNCTIONAL BLOCK DIAGRAM OF RPG. Section: DRC and GPB digital section. The four IF outputs connect to DRC channels 1 through 4. DRC receives the sampling clock from SCG and performs digitization. GPB receives configuration from CPR and processes the digital data. The drawing groups DRC and GPB in the digital section. Keywords: sampling clock, four-channel digitization, configuration. Entities: DRC, GPB, SCG, CPR.",
+          "source_file": "3D ASR CHARTS.pdf",
+          "_raw_source_file": "3D ASR CHARTS.pdf",
+          "folder": "rag_chunks",
+          "doc_type": "",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 10,
+          "section": "DRC and GPB digital section",
+          "distance": 0.3999236822128296,
+          "hybrid_score": 0.7376339435577393,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "RESTRICTED\nSr.\nProblem Indication Potential Reason Actions\nNo.\nRPG RCU BITE Critical Warning:\ndm. ACP Sync\nFailure RPG_RCU_ACP (i) Receiver Control Unit (i) Check the RPG of PCR cabinet. Remove and re-insert\n(RCU) Failure. RCU (Receiver Control Unit) and GPB (Generic Processor\nBoard) after cleaning with a lint-free cloth. Similarly, Check\nRPG RCU BITE Critical Warning: (ii) Sync Interface the SCG of PCR cabinet. Remove and re-insert SICU\ndn. ARP Sync\nFailure RPG_RCU_ARP Control Unit (SICU) (Sync Interface Control Unit) after cleaning with a lint-free\nFailure cloth\nRPG RCU BITE Critical Warning: (iii) Generic Processor (ii) In case RCU, SICU or/and GPB are not functioning,\ndo. Beam Sync replace them with OBS as per replacement procedure\nBoard (GPB - RPG)\nFailure RPG_RCU_SINC_HAZ shared in Corrective Maintenance.\nFailure.\n(iii) In case the critical BITE failure persists, approach OEM\nRPG PIP RCU BITE Critical Warning: for further debugging.\ndp. Beam Sync\nFailure RPG_RCU_SINC_PIP\nRPG RCU BITE Critical Warning: (i) Check the RPG of PCR cabinet. Remove and re-insert\ndq. Sync Clock RCU (Receiver Control Unit) and DRC (Digital Receiver\nFailure RPG_RCU_RELOJ_SINC (i) Receiver Control Unit Card) after cleaning with a lint-free cloth. Similarly, Check\n(RCU) Failure. the SCG of PCR cabinet. Remove and re-insert LOSU\nRPG RCU BITE Critical Warning: (Local Oscillator Unit) after cleaning with a lint-free cloth\n(ii) Digital Receiver\ndr.",
+          "source_file": "Technical Manual Part II_ASR#6.pdf",
+          "_raw_source_file": "Technical Manual Part II_ASR#6.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 178,
+          "section": "",
+          "distance": 0.4018852710723877,
+          "hybrid_score": 0.7182439565658569,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-051",
+        "question": "Describe analogue-to-digital conversion by DRC in PCR.",
+        "category": "component",
+        "answer_enabled": false,
+        "component": "DRC",
+        "entity": "PCR"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "exact_component",
+        "focused_chunks": 5,
+        "unfocused_chunks": 1
+      },
+      "retrieval_seconds": 0.117,
+      "chunks": [
+        {
+          "text": "Document: 3D ASR CHARTS. Page 6. Drawing: BLOCK DIAGRAM OF TX AND RX CHAIN OF 3D-ASR. Section: Digitization and processing. The IF outputs from the four RXUs enter DRC, which is explicitly described as performing analogue-to-digital conversion. GPB then performs digital processing. The processed information is used by the wider PCR and CPR architecture for detections, reports and control. Keywords: digitization, analogue to digital, digital receiver, processing. Entities: DRC, GPB, RXU 1-4.",
+          "source_file": "3D ASR CHARTS.pdf",
+          "_raw_source_file": "3D ASR CHARTS.pdf",
+          "folder": "rag_chunks",
+          "doc_type": "",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 6,
+          "section": "Digitization and processing",
+          "distance": 0.23874878883361816,
+          "hybrid_score": 1.128100872039795,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "Document: 3D ASR CHARTS. Page 10. Drawing: FUNCTIONAL BLOCK DIAGRAM OF RPG. Section: DRC and GPB digital section. The four IF outputs connect to DRC channels 1 through 4. DRC receives the sampling clock from SCG and performs digitization. GPB receives configuration from CPR and processes the digital data. The drawing groups DRC and GPB in the digital section. Keywords: sampling clock, four-channel digitization, configuration. Entities: DRC, GPB, SCG, CPR.",
+          "source_file": "3D ASR CHARTS.pdf",
+          "_raw_source_file": "3D ASR CHARTS.pdf",
+          "folder": "rag_chunks",
+          "doc_type": "",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 10,
+          "section": "DRC and GPB digital section",
+          "distance": 0.29440492391586304,
+          "hybrid_score": 0.7879926562309265,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "RESTRICTED\nSr.\nProblem Indication Potential Reason Actions\nNo.\n(i) Check the SCG / PCR cabinet. Remove and re-insert\n(i) Digital Receiver Card LOSU (Local Oscillator Unit), SICU (Sync Interface and\n(DRC) Failure. Control Unit), RCU (Receiver Control Unit) and DRC\n(Digital Receiver Card) after cleaning with lint free cloth.\n(ii) Sync and Interface\n(ii) In case RCU or / and SICU are not functioning, replace\nControl Unit (SICU)\nSCG ECBU BITE Critical Warning: them with OBS as per replacement procedure shared in\nFailure.\nay. Message Corrective Maintenance.\nClock Failure SCG_ECBU_RELOJ_MSJ\n(iii) Receiver Control\n(iii) In case LOSU or/and DSC not functioning, approach\nUnit (RCU) Failure.\nMaterial Organization along with Dockyard for B&D\nreplacement.\n(iv) Local Oscillator Unit\n(LOSU) Failure. (iv) In case the critical BITE failure persists, approach\nOEM for further debugging.\n(i) Digital Receiver Card (i) Check the SCG / PCR cabinet. Remove and re-insert\n(DRC) Failure. LOSU (Local Oscillator Unit), SICU (Sync Interface and\nControl Unit), RCU (Receiver Control Unit), ECBU\n(ii) Sync and Interface\n(Equipment Control and BITE Unit) and DRC (Digital\nControl Unit (SICU) Receiver Card) after cleaning with lint free cloth.\nFailure.\nSCG ECBU BITE Critical Warning: (ii) In case ECBU, RCU or / and SICU are not functioning,\naz. Synchronism (iii) Receiver Control replace them with OBS as per replacement procedure\nClock Failure SCG_ECBU_RELOJ_SINC Unit (RCU) Failure.",
+          "source_file": "User Handbook_ASR#6.pdf",
+          "_raw_source_file": "User Handbook_ASR#6.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 365,
+          "section": "",
+          "distance": 0.35398954153060913,
+          "hybrid_score": 0.7594137191772461,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "RESTRICTED\nSr.\nProblem Indication Potential Reason Actions\nNo.\n(i) Digital Receiver Card (i) Check the SCG / PCR cabinet. Remove and re-insert\n(DRC) Failure. LOSU (Local Oscillator Unit), SICU (Sync Interface and\nControl Unit), RCU (Receiver Control Unit), ECBU\n(ii) Sync and Interface\n(Equipment Control and BITE Unit) and DRC (Digital\nControl Unit (SICU) Receiver Card) after cleaning with a lint-free cloth.\nFailure.\nSCG ECBU BITE Critical Warning: (ii) In case ECBU, RCU or/and SICU are not functioning,\naz. Synchronism (iii) Receiver Control replace them with OBS as per replacement procedure\nClock Failure SCG_ECBU_RELOJ_SINC Unit (RCU) Failure. shared in Corrective Maintenance.\n(iii) In case LOSU or/and DRC not functioning, approach\n(iv) Local Oscillator Unit\nMaterial Organization along with Dockyard for B&D\n(LOSU) Failure.\nreplacement.\n(v) Equipment Control (iv) In case the critical BITE failure persists, approach\nand BITE Unit Failure OEM for further debugging.\nSCG ECBU BITE Critical Warning:\nba. Memory Bank\nA Failure SCG_ECBU_BANCO_A_MEM (i) Check the SCG / PCR cabinet. Remove and re-insert\nECBU (Equipment Control and BITE Unit) and GPB\n(Generic Processor Board) after cleaning with a lint-free\nSCG ECBU BITE Critical Warning: (i) Equipment Control\ncloth.\nbb.",
+          "source_file": "Technical Manual Part II_ASR#6.pdf",
+          "_raw_source_file": "Technical Manual Part II_ASR#6.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 158,
+          "section": "",
+          "distance": 0.34318244457244873,
+          "hybrid_score": 0.7579798698425293,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "RESTRICTED\nSr.\nProblem Indication Potential Reason Actions\nNo.\nRPG RCU BITE Critical Warning:\ndm. ACP Sync\nFailure RPG_RCU_ACP (i) Receiver Control Unit (i) Check the RPG of PCR cabinet. Remove and re-insert\n(RCU) Failure. RCU (Receiver Control Unit) and GPB (Generic Processor\nBoard) after cleaning with a lint-free cloth. Similarly, Check\nRPG RCU BITE Critical Warning: (ii) Sync Interface the SCG of PCR cabinet. Remove and re-insert SICU\ndn. ARP Sync\nFailure RPG_RCU_ARP Control Unit (SICU) (Sync Interface Control Unit) after cleaning with a lint-free\nFailure cloth\nRPG RCU BITE Critical Warning: (iii) Generic Processor (ii) In case RCU, SICU or/and GPB are not functioning,\ndo. Beam Sync replace them with OBS as per replacement procedure\nBoard (GPB - RPG)\nFailure RPG_RCU_SINC_HAZ shared in Corrective Maintenance.\nFailure.\n(iii) In case the critical BITE failure persists, approach OEM\nRPG PIP RCU BITE Critical Warning: for further debugging.\ndp. Beam Sync\nFailure RPG_RCU_SINC_PIP\nRPG RCU BITE Critical Warning: (i) Check the RPG of PCR cabinet. Remove and re-insert\ndq. Sync Clock RCU (Receiver Control Unit) and DRC (Digital Receiver\nFailure RPG_RCU_RELOJ_SINC (i) Receiver Control Unit Card) after cleaning with a lint-free cloth. Similarly, Check\n(RCU) Failure. the SCG of PCR cabinet. Remove and re-insert LOSU\nRPG RCU BITE Critical Warning: (Local Oscillator Unit) after cleaning with a lint-free cloth\n(ii) Digital Receiver\ndr.",
+          "source_file": "Technical Manual Part II_ASR#6.pdf",
+          "_raw_source_file": "Technical Manual Part II_ASR#6.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 178,
+          "section": "",
+          "distance": 0.3452486991882324,
+          "hybrid_score": 0.7387664318084717,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "RESTRICTED\nSr.\nProblem Indication Potential Reason Actions\nNo.\n(i) Sync and Interface (i) Check the SCG / PCR cabinet. Remove and re-insert\nSICU (Sync Interface and Control Unit), RCU (Receiver\nControl Unit Failure.\nControl Unit), GPB (Generic Processor Board) and DSC\n(ii) Digital Receiver Card (Digital Synthesizer Card) after cleaning with lint free\nSCG SICU BITE Critical Warning: Failure. cloth.\nam. VME Access\nFailure SCG_SICU_BUS_VME (iii) Receiver Control (ii) In case DSC, GPB, RCU or / and SICU are not\nfunctioning, replace them with OBS as per replacement\nUnit Failure.\nprocedure shared in Corrective Maintenance.\n(iv) Generic Processor\n(iii) In case the critical BITE failure persists, approach\nBoard Failure\nOEM for further debugging.\nSCG SICU BITE Critical Warning:\nan.\nFIFO Failure SCG_SICU_FIFO\n(i) Sync and Interface (i) Check the SCG / PCR cabinet. Remove and re-insert\nControl Unit Failure. LOSU (Local Oscillator Unit), SICU (Sync Interface and\nSCG SICU Control Unit), RCU (Receiver Control Unit), GPB (Generic\nFIFO BITE Critical Warning: (ii) Digital Receiver Card Processor Board) and DSC (Digital Synthesizer Card)\nao. Alignment SCG_SICU_ALIN_FIFO Failure. after cleaning with lint free cloth.\nFailure\n(iii) Receiver Control (ii) In case DSC, GPB, RCU or / and SICU are not\nUnit Failure. functioning, replace them with OBS as per replacement\nprocedure shared in Corrective Maintenance.\nSCG SICU BITE Critical Warning:\n(iv) Generic Processor\nap.",
+          "source_file": "User Handbook_ASR#6.pdf",
+          "_raw_source_file": "User Handbook_ASR#6.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 362,
+          "section": "",
+          "distance": 0.3674768805503845,
+          "hybrid_score": 0.7038119435310364,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-052",
+        "question": "What does the Receiver Control Unit do?",
+        "category": "component",
+        "answer_enabled": false,
+        "component": "RCU",
+        "entity": "PCR"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "exact_component",
+        "focused_chunks": 6,
+        "unfocused_chunks": 2
+      },
+      "retrieval_seconds": 0.115,
+      "chunks": [
+        {
+          "text": "Document: 3D ASR CHARTS. Page 10. Drawing: FUNCTIONAL BLOCK DIAGRAM OF RPG. Section: RCU synchronism and STC control. Receiver Control Unit provides Synchronism Clocks and STC Laws Control to the receive chain. It supervises the channel gain or sensitivity timing applied through STCU and the receiver path. The source does not provide the numerical STC law. Keywords: synchronism clock, STC law, receiver control. Entities: Receiver Control Unit, STCU.",
+          "source_file": "3D ASR CHARTS.pdf",
+          "_raw_source_file": "3D ASR CHARTS.pdf",
+          "folder": "rag_chunks",
+          "doc_type": "",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 10,
+          "section": "RCU synchronism and STC control",
+          "distance": 0.3201422095298767,
+          "hybrid_score": 0.9863998889923096,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "output to DRC.\nLocal Oscillator Distribution Unit distributes the local oscillator signal generated in SCG to the receiver unit\nin RPG.\nParameters\ni. It provides four sets of Intermediate Frequency\na) Significant Features (LO1 and LO2) which are distributed to the\nreceiver unit.\nReceiver Control Unit provides real time control of analog elements that comprises the receiver.\nParameters\n3D ASR TM PI V1 RESTRICTED 13",
+          "source_file": "Technical Manual Part I_Vol 1_ASR#6.pdf",
+          "_raw_source_file": "Technical Manual Part I_Vol 1_ASR#6.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 45,
+          "section": "",
+          "distance": 0.367293119430542,
+          "hybrid_score": 0.9705489873886108,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "RESTRICTED\n3.2.2.2.4 Receiver Control Unit (RCU)\nIts main functions are the real-time control of the analogue elements that comprise the receiver\n(STCU and RXU), including the gathering of the monitoring and status reports (RF / IF / Baseband\nBITE) and the conditioning of the synchronisms received from the SCG to the required by the\nDigital Receiver Card.\na) The GPB controls the RCU functions with the VME bus interface.\nb) RCU controls in real-time the Reception Units and the STC Unit and governed\nby STC laws.\nc) It operates as interface between RPG and SCG.\nd) It provides clock synchronism and message (adaptation to DRC).\nFigure 3-54: Receiver Control Unit View\n3.2.2.2.5 Digital Receiver Card (DRC)\nIt undertakes A/D conversion and Digital down-conversion of the analog IF channels. It also\nundertakes tagging of the obtained samples with azimuth and frequency information and sending\nthe digital samples to the following digital process elements.\na) It receives the signal output from the RXUs and does the A/D conversion. For\ndemodulation.\ni. It uses the Nyquist standard.\nii. Filters the signals\n3D ASR TM PI V1 RESTRICTED 99",
+          "source_file": "Technical Manual Part I_Vol 1_ASR#6.pdf",
+          "_raw_source_file": "Technical Manual Part I_Vol 1_ASR#6.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 131,
+          "section": "",
+          "distance": 0.31228476762771606,
+          "hybrid_score": 0.9638583064079285,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "RESTRICTED\nSl.\nParameters Specifications\nNo.\nParameters\ni. Attenuation in function of time and distance\nii. Sends signal samples of Σ to the ECMR for freq\na) Significant Features band analysis.\niii. Sends output signals to Receiver Unit (RXU)\nfor Gain Control.\nReceiver Unit carries out RF of receiver channels which includes filtering, down conversion to IF, amplification\nand video signal generation.\nParameters\na) No of Receiver Units 4\ni. Injects IF test and simulated signals to check\nand evaluate radar performance\nii. Undertakes first and second signal conversion\nb) Significant Features\nbased on RF oscillator (LO1) and IF Oscillator\n(LO2) signal received from LODU.\niii. Provides IF output to DRC.\nLocal Oscillator Distribution Unit distributes the local oscillator signal generated in SCG to the receiver unit\nin RPG.\nParameters\ni. It provides four sets of Intermediate Frequency\na) Significant Features (LO1 and LO2) which are distributed to the\nreceiver unit.\nReceiver Control Unit provides real time control of analog elements that comprises the receiver.\nParameters\ni. Real time control of Reception Units and STC\nunits\na) Significant Features\nii. Operates as the interface between RPG and\nSCG.\nDigital Receiver Card undertakes A/D conversion and Digital down conversion of Analog IF channels.\nParameters\ni. It makes the sample signals\na) Significant Features ii.",
+          "source_file": "Design Specification_ASR#6.pdf",
+          "_raw_source_file": "Design Specification_ASR#6.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 80,
+          "section": "",
+          "distance": 0.3589128255844116,
+          "hybrid_score": 0.9624903202056885,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "hout actual radar transmissions:\nc) Local Oscillator Distribution Unit (LODU): It distributes local oscillations from\nSCG to the receiver unit in RPG. It obtains input signal LO1 and LO2 from\nSCG and distributes to Receiver unit (RXU).\nd) Receiver Control Unit (RCU): Its main functions are the real-time control of the\nanalogue elements that comprise the receiver (STCU and RXU), including the\ngathering of the monitoring and status reports (RF / IF / Baseband BITE) and\nthe conditioning of the synchronisms received from the SCG to the required by\nthe Digital Receiver Card.\ne) Digital Receiver Card (DRC): It undertakes A/D conversion and Digital down-\nconversion of the analog IF channels. It also undertakes tagging of the\nobtained samples with azimuth and frequency information and sending the\ndigital samples to the following digital process elements.\nf) Generic Processor Board (GPB): It performs digital signal processing and\ncontrols the configurable functions of the RPG.",
+          "source_file": "User Handbook_ASR#6.pdf",
+          "_raw_source_file": "User Handbook_ASR#6.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 70,
+          "section": "",
+          "distance": 0.3452761769294739,
+          "hybrid_score": 0.9604858160018921,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "RESTRICTED\na) Sensitivity Time Control Unit (STCU): It is the initial RF stage of the RPG. At this\nstage, STC curves are applied independently on each of the 4 RX channels from\nthe rotary joint, as selected in the radar-operative mode. Several STC laws are\navailable (one of no attenuation) that introduces an attenuation variable in the\nreceived radar signal with the range to avoid saturation from near reflectors or\ntargets.\nb) Receiver Unit (RXU): The RXU carries out the RF of the RX channels, the\nfiltering, down-conversion to IF, amplification and video signal generation. It\ninjects IF test and simulated signals to check and evaluate the radar\nperformance and status in maintenance mode and support operator training\nwithout actual radar transmissions:\nc) Local Oscillator Distribution Unit (LODU): It distributes local oscillations from\nSCG to the receiver unit in RPG. It obtains input signal LO1 and LO2 from SCG\nand distributes it to the Receiver unit (RXU).\nd) Receiver Control Unit (RCU): Its main functions are the real-time control of the\nanalog elements that comprise the receiver (STCU and RXU), including the\ngathering of the monitoring and status reports (RF / IF / Baseband BITE) and\nthe conditioning of the synchronisms received from the SCG to the required by\nthe Digital Receiver Card.\ne) Digital Receiver Card (DRC): It undertakes A/D conversion and Digital down-\nconversion of the analog IF channels.",
+          "source_file": "ASR#6_CBD V1.0.pdf",
+          "_raw_source_file": "ASR#6_CBD V1.0.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 108,
+          "section": "",
+          "distance": 0.3640071153640747,
+          "hybrid_score": 0.9303474426269531,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "RESTRICTED\nAbbreviations Expansion\nPSR Primary Surveillance Radar\nPTP Precision Time Protocol\nQA Quality Assurance\nQAP Quality Assurance Plan\nQT Qualification Test\nRAM Random Access Memory\nRCBU Row Control and BITE Unit\nRCBLU Row Control and BITE Unit with Load\nRCPA RCBU Control and Power Assembly\nRCMP Rotation Control and Monitoring Process\nRCS Radar Cross Section\nRCU Receiver Control Unit\nRDMU RF Distribution and Monitoring Unit\nRF Radio Frequency\nRFEA Row Front End Assembly\nRFOU Radio Frequency Output Unit\nRFP Request For Proposal\nRIMS Radar Interface Management Software\nRJSRA Rotary Joint & Slip Ring Assembly\nRMCC Radar Monitoring, Configuration and Control\nRPET Radar Performance Evaluation Tool\nRPG Receiver and Processor Group\nRPM Revolutions per minute\nRx Receiver\nRxDN Rx Distribution Network\nRXU Receiver Unit\nS/RFEA Sum Row Front-End Assembly\nSAMU SLB amplification and Monitoring Unit\nSAT Sea Acceptance Test\nSCCP Synchronisation Control & Calibration Process\nSCG Synthesis and Control Group\nSDN Ships Data Network\nRESTRICTED\n(xxix)",
+          "source_file": "ASR#6_CBD V1.0.pdf",
+          "_raw_source_file": "ASR#6_CBD V1.0.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 31,
+          "section": "",
+          "distance": 0.40178847312927246,
+          "hybrid_score": 0.910930871963501,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "OVERVIEW OF BELOW DECK EQUIPMENTS\nReceiver Control Unit (RCU)\n\nThe GPB controls the RCU functions with the VME bus interface.\n\nRCU controls in real-time the Reception Units and the STC Unit and governed by STC laws.\n\nIt operates as interface between RPG and SCG\n\nIt provides clock synchronism and message (adaptation to DRC).\nUNCLASSIFIED\n37",
+          "source_file": "DAY 2 SESSION 1 & SESSION 2 -  TECHNICAL DESCRIPTION OF BELOW DECK EQPTS.pptx",
+          "_raw_source_file": "DAY 2 SESSION 1 & SESSION 2 -  TECHNICAL DESCRIPTION OF BELOW DECK EQPTS.pptx",
+          "folder": "PPTS",
+          "doc_type": "pptx",
+          "subsystem": "",
+          "unit_type": "slide",
+          "unit_number": 37,
+          "section": "",
+          "distance": 0.34816092252731323,
+          "hybrid_score": 0.8780874013900757,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-053",
+        "question": "Tell me the role of the Generic Processor Board.",
+        "category": "component",
+        "answer_enabled": false,
+        "component": "GPB",
+        "entity": "PCR"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "exact_component",
+        "focused_chunks": 8,
+        "unfocused_chunks": 0
+      },
+      "retrieval_seconds": 0.121,
+      "chunks": [
+        {
+          "text": "OVERVIEW OF BELOW DECK EQUIPMENTS\nGeneric Processor Board (GPB)\n\nControlling and coordinating the rest of SCG components.\nIts main activities are:\nIt has digital element control of the SCG Digital functions\nIt extends the operation control to the analog section using ECBU\nThe GPB has VME bus interface with SICU and ECBU.\nIt has an Ethernet interface to the internal radar network for communications.\nUNCLASSIFIED\n10",
+          "source_file": "DAY 2 SESSION 1 & SESSION 2 -  TECHNICAL DESCRIPTION OF BELOW DECK EQPTS.pptx",
+          "_raw_source_file": "DAY 2 SESSION 1 & SESSION 2 -  TECHNICAL DESCRIPTION OF BELOW DECK EQPTS.pptx",
+          "folder": "PPTS",
+          "doc_type": "pptx",
+          "subsystem": "",
+          "unit_type": "slide",
+          "unit_number": 10,
+          "section": "",
+          "distance": 0.2891753315925598,
+          "hybrid_score": 0.9131180047988892,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "OVERVIEW OF BELOW DECK EQUIPMENTS\nReceiver and Processor Group (RPG)\nThe various components of RPG are given below.\nDigital Section\nDigital Receiver Card (DR)\nGeneric Processor Board (GPB)\nReceiver Control Unit (RCU)\nAnalogue Section\nSensitivity Time Control Unit (STCU)\nReceiver Unit (RXU)\nLocal Oscillator Distribution Unit (LODU)\nRPG Electromechanical Assembly (RPG-EMA)\nUNCLASSIFIED\n30",
+          "source_file": "DAY 2 SESSION 1 & SESSION 2 -  TECHNICAL DESCRIPTION OF BELOW DECK EQPTS.pptx",
+          "_raw_source_file": "DAY 2 SESSION 1 & SESSION 2 -  TECHNICAL DESCRIPTION OF BELOW DECK EQPTS.pptx",
+          "folder": "PPTS",
+          "doc_type": "pptx",
+          "subsystem": "",
+          "unit_type": "slide",
+          "unit_number": 30,
+          "section": "",
+          "distance": 0.31802207231521606,
+          "hybrid_score": 0.9034423232078552,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "RESTRICTED\nb) Time synchronization and real-time control of the rest of the units of the 3D Air\nSurveillance Radar.\nc) TSU BITE and AAG BITE compilation.\nd) Calibration process control.\nFigure 2-15: Elements of SCG\nThe SCG is composed of the following components:\na) Generic Processor Board (GPB): It has primary function of controlling and\ncoordinating the rest of SCG components. Its main activities are:\ni. It has digital element control of the SCG Digital functions\nii. It extends the operation control to the analog section using ECBU\niii. The GPB has VME bus interface with SICU and ECBU.\niv. It has an Ethernet interface to the internal radar network for\ncommunications.\nb) Digital Synthesizer Card (DSC): Its primary function is the generation of the\nradar transmission signals (TX) and Test signals at Intermediate Frequency by\nusing Direct Digital Synthesis (DDS) techniques.",
+          "source_file": "User Handbook_ASR#6.pdf",
+          "_raw_source_file": "User Handbook_ASR#6.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 67,
+          "section": "",
+          "distance": 0.3487229347229004,
+          "hybrid_score": 0.8509498834609985,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "hout actual radar transmissions:\nc) Local Oscillator Distribution Unit (LODU): It distributes local oscillations from\nSCG to the receiver unit in RPG. It obtains input signal LO1 and LO2 from\nSCG and distributes to Receiver unit (RXU).\nd) Receiver Control Unit (RCU): Its main functions are the real-time control of the\nanalogue elements that comprise the receiver (STCU and RXU), including the\ngathering of the monitoring and status reports (RF / IF / Baseband BITE) and\nthe conditioning of the synchronisms received from the SCG to the required by\nthe Digital Receiver Card.\ne) Digital Receiver Card (DRC): It undertakes A/D conversion and Digital down-\nconversion of the analog IF channels. It also undertakes tagging of the\nobtained samples with azimuth and frequency information and sending the\ndigital samples to the following digital process elements.\nf) Generic Processor Board (GPB): It performs digital signal processing and\ncontrols the configurable functions of the RPG.",
+          "source_file": "User Handbook_ASR#6.pdf",
+          "_raw_source_file": "User Handbook_ASR#6.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 70,
+          "section": "",
+          "distance": 0.3709685802459717,
+          "hybrid_score": 0.8321046829223633,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "red by\nthe Digital Receiver Card.\ne) Digital Receiver Card (DRC): It undertakes A/D conversion and Digital down-\nconversion of the analog IF channels. It also undertakes tagging of the obtained\nsamples with azimuth and frequency information and sends the digital samples\nto the following digital process elements.\nf) Generic Processor Board (GPB): It performs digital signal processing and\ncontrols the configurable functions of the RPG. It performs the high-level control\nof the receptor configurable functions.\n2.5.1.3.3 Electronic Counter Measure Receiver (ECMR)\nThe Electronic Counter Measure Receiver (ECMR) function consists of the following:\na) Processing the signals received from the primary antenna followed by\nSearching for active emitters that transmit in the bandwidth of operation of the\nradar, viz. external emitters that either deliberately or accidentally.\nb) Broadcast signals that are received by the antenna can reduce the detection\ncapacity of the radar.\nThe real-time analysis is used to support the Least Jammed Frequency (LJF) operation mode\nwhich is an essential ECCM characteristic of the 3D Air Surveillance Radar. In this mode, the\nECMR automatically obtains and provides the system with the frequency (sub-band) more\nadvisable for the radar operation, based on an analysis of the power signal spectrum received\nthroughout the bandwidth of operation of the radar.",
+          "source_file": "ASR#6_CBD V1.0.pdf",
+          "_raw_source_file": "ASR#6_CBD V1.0.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 108,
+          "section": "",
+          "distance": 0.3968912959098816,
+          "hybrid_score": 0.7751765251159668,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "RESTRICTED\n3D-ASR CBD RESTRICTED 63\nS\nS C G\nS y n c h r o n is m &\nIn te r fa c e\nC o n tr o l U n it\nIF A\nT u r n in g\nig n a l U n it\nD ig ita l\nS y n th e s iz e r\nC a r d\nG e n e r ic\nP r o c e s s o r\nB o a r d\nE q u ip m\nC o n tr o\nB IT E U\nP C R\nR A C K\nE le c\nd a p ta tio n\nU n it\nF r e q u e n c\nC o n v e r s\nU n it\ne n t\nl &\nn it\nS C G\ntr o m e c h a n ic a l\nA s s e m b ly\nB lo w e r s\nR F O u tp u t\nU n it\ny U p E C\nio n\nL o c a l\nO s c illa to\nU n it\nF r e\nS y n\nM R\nA d\nr\nq u e n c y\nth e s iz e r\nU n it\nD is tr ib u tio\na p ta tio n R F\nM o d u le\nC o m\nP r o\nn &\nmc\nE C\nu n\ne s s\nP o w e r S u p p\nA s s e m b ly\nR P G /S C G\nM R\nic a tio n &\nM o d u le\nly\nFigure 2-15: Elements of SCG\nThe SCG is composed of the following components:\na) Generic Processor Board (GPB): It has the primary function of controlling and\ncoordinating the rest of SCG components. Its main activities are:\ni. It has digital element control of the SCG Digital functions\nii. It extends the operation control to the analog section using ECBU\niii. The GPB has a VME bus interface with SICU and ECBU.\niv. It has an Ethernet interface to the internal radar network for\ncommunications.\nb) Digital Synthesizer Card (DSC): Its primary function is the generation of the\nradar transmission signals (TX) and Test signals at Intermediate Frequency by\nusing Direct Digital Synthesis (DDS) techniques.",
+          "source_file": "ASR#6_CBD V1.0.pdf",
+          "_raw_source_file": "ASR#6_CBD V1.0.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 105,
+          "section": "",
+          "distance": 0.3613535165786743,
+          "hybrid_score": 0.7467664480209351,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "RESTRICTED\n3.2.2.2.4 Receiver Control Unit (RCU)\nIts main functions are the real-time control of the analogue elements that comprise the receiver\n(STCU and RXU), including the gathering of the monitoring and status reports (RF / IF / Baseband\nBITE) and the conditioning of the synchronisms received from the SCG to the required by the\nDigital Receiver Card.\na) The GPB controls the RCU functions with the VME bus interface.\nb) RCU controls in real-time the Reception Units and the STC Unit and governed\nby STC laws.\nc) It operates as interface between RPG and SCG.\nd) It provides clock synchronism and message (adaptation to DRC).\nFigure 3-54: Receiver Control Unit View\n3.2.2.2.5 Digital Receiver Card (DRC)\nIt undertakes A/D conversion and Digital down-conversion of the analog IF channels. It also\nundertakes tagging of the obtained samples with azimuth and frequency information and sending\nthe digital samples to the following digital process elements.\na) It receives the signal output from the RXUs and does the A/D conversion. For\ndemodulation.\ni. It uses the Nyquist standard.\nii. Filters the signals\n3D ASR TM PI V1 RESTRICTED 99",
+          "source_file": "Technical Manual Part I_Vol 1_ASR#6.pdf",
+          "_raw_source_file": "Technical Manual Part I_Vol 1_ASR#6.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 131,
+          "section": "",
+          "distance": 0.3620389699935913,
+          "hybrid_score": 0.6943319439888,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "Document: 3D ASR CHARTS. Page 6. Drawing: BLOCK DIAGRAM OF TX AND RX CHAIN OF 3D-ASR. Section: TX digital control and waveform generation. The transmit digital section contains TSU, SICU, ECBU, GPB and DSC. TSU provides ACP/ARP information based on antenna rotation. SICU distributes synchronization, clock and time. ECBU manages equipment control and BITE information. GPB performs processing, and DSC generates the digitally controlled waveform through DAC outputs before the signal enters the IF adaptation chain. Keywords: digital waveform, antenna synchronization, control, BITE, DAC. Entities: TSU, SICU, ECBU, GPB, DSC.",
+          "source_file": "3D ASR CHARTS.pdf",
+          "_raw_source_file": "3D ASR CHARTS.pdf",
+          "folder": "rag_chunks",
+          "doc_type": "",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 6,
+          "section": "TX digital control and waveform generation",
+          "distance": 0.4038271903991699,
+          "hybrid_score": 0.6492444276809692,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-054",
+        "question": "Describe the Synchronism and Interface Control Unit.",
+        "category": "component",
+        "answer_enabled": false,
+        "component": "SICU",
+        "entity": "PCR"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "exact_component",
+        "focused_chunks": 2,
+        "unfocused_chunks": 0
+      },
+      "retrieval_seconds": 0.106,
+      "chunks": [
+        {
+          "text": "RESTRICTED\nSr.\nProblem Indication Potential Reason Actions\nNo.\n(i) Sync and Interface (i) Check the SCG / PCR cabinet. Remove and re-insert\nSICU (Sync Interface and Control Unit), RCU (Receiver\nControl Unit Failure.\nControl Unit), GPB (Generic Processor Board) and DSC\n(ii) Digital Receiver Card (Digital Synthesizer Card) after cleaning with lint free\nSCG SICU BITE Critical Warning: Failure. cloth.\nam. VME Access\nFailure SCG_SICU_BUS_VME (iii) Receiver Control (ii) In case DSC, GPB, RCU or / and SICU are not\nfunctioning, replace them with OBS as per replacement\nUnit Failure.\nprocedure shared in Corrective Maintenance.\n(iv) Generic Processor\n(iii) In case the critical BITE failure persists, approach\nBoard Failure\nOEM for further debugging.\nSCG SICU BITE Critical Warning:\nan.\nFIFO Failure SCG_SICU_FIFO\n(i) Sync and Interface (i) Check the SCG / PCR cabinet. Remove and re-insert\nControl Unit Failure. LOSU (Local Oscillator Unit), SICU (Sync Interface and\nSCG SICU Control Unit), RCU (Receiver Control Unit), GPB (Generic\nFIFO BITE Critical Warning: (ii) Digital Receiver Card Processor Board) and DSC (Digital Synthesizer Card)\nao. Alignment SCG_SICU_ALIN_FIFO Failure. after cleaning with lint free cloth.\nFailure\n(iii) Receiver Control (ii) In case DSC, GPB, RCU or / and SICU are not\nUnit Failure. functioning, replace them with OBS as per replacement\nprocedure shared in Corrective Maintenance.\nSCG SICU BITE Critical Warning:\n(iv) Generic Processor\nap.",
+          "source_file": "User Handbook_ASR#6.pdf",
+          "_raw_source_file": "User Handbook_ASR#6.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 362,
+          "section": "",
+          "distance": 0.3686124086380005,
+          "hybrid_score": 0.7368999719619751,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "RESTRICTED\nSr.\nProblem Indication Potential Reason Actions\nNo.\nSCG DSC (ii) Local Oscillator Unit (ii) In case DSC not functioning, replace it with OBS as per\nDAC2 BITE Critical Warning: Failure. replacement procedure shared in Corrective Maintenance.\naa.\nOverflow SCG_DAC2_DESBORD (iii) In case LOSU not functioning, approach Material\nFailure\nOrganization along with Dockyard for B&D replacement.\n(iv) In case the critical BITE failure persists, approach\nSCG DAC1 BITE Critical Warning:\nab. OEM for further debugging.\nPLL Failure SCG_DAC1_PLL\nSCG DAC2 BITE Critical Warning:\nac.\nPLL Failure SCG_DAC2_PLL\nSCG SICU BITE Critical Warning: (i) Check the SCG / PCR cabinet. Remove and re-insert\nad. DSC Message (i) Digital Synthesizer LOSU (Local Oscillator Unit), SICU (Sync Interface and\nClock Failure SCG_SICU_DSC_RELOJ_MSJ Card Failure. Control Unit) and DSC (Digital Synthesizer Card) after\ncleaning with a lint-free cloth.\n(ii) In case DSC or/and SICU are not functioning, replace\n(ii) Sync Interface and them with OBS as per replacement procedure shared in\nSCG SICU Control Unit Failure. Corrective Maintenance.\nDSC BITE Critical Warning:\nae. (iii) In case LOSU not functioning, approach Material\nSynchronism SCG_SICU_DSC_RELOJ_SINC\nOrganization along with Dockyard for B&D replacement.\nClock Failure (iii) Local Oscillator Unit\nFailure.",
+          "source_file": "Technical Manual Part II_ASR#6.pdf",
+          "_raw_source_file": "Technical Manual Part II_ASR#6.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 152,
+          "section": "",
+          "distance": 0.3938681483268738,
+          "hybrid_score": 0.7199610471725464,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-055",
+        "question": "What is the frequency synthesizer unit?",
+        "category": "component",
+        "answer_enabled": false,
+        "component": "FSU",
+        "entity": "PCR"
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "exact_component",
+        "focused_chunks": 3,
+        "unfocused_chunks": 0
+      },
+      "retrieval_seconds": 0.071,
+      "chunks": [
+        {
+          "text": "RESTRICTED\nFigure 3-42: Frequency Synthesizer Unit\n3.2.2.1.9 Local Oscillator Unit (LOSU)\nIt groups all the required local oscillators.\na) Both digital and RF analogue circuitry\nb) Generates a fixed oscillator LO2 (259 MHz) for up-conversion stage for the\nsignal generation.\ni. FSU radio frequency oscillator (LO1) processing.\nii. FSU Control and Monitoring.\niii. FUCU Control and Monitoring.\niv. Clock signals generator for A/D and D/A conversions in RPG.\n3D ASR TM PI V1 RESTRICTED 87",
+          "source_file": "Technical Manual Part I_Vol 1_ASR#6.pdf",
+          "_raw_source_file": "Technical Manual Part I_Vol 1_ASR#6.pdf",
+          "folder": "PDFS",
+          "doc_type": "pdf",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 119,
+          "section": "",
+          "distance": 0.24103862047195435,
+          "hybrid_score": 0.990079402923584,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "OVERVIEW OF BELOW DECK EQUIPMENTS\nLocal Oscillator Unit (LOSU)\n\nIt groups all the required local oscillators.\n\nGeneration of LO2\n\nBoth digital and RF analogue circuitry\n\nGenerates a fixed oscillator LO2 (259 MHz) for up-conversion stage for the signal generation.\n\ti. FSU radio frequency oscillator (LO1) processing.\n\tii. FSU Control and Monitoring.\n\tiii.FUCU Control and Monitoring.\n\tiv.Clock signals generator for A/D and D/A conversions in RPG.\nUNCLASSIFIED\n22",
+          "source_file": "DAY 2 SESSION 1 & SESSION 2 -  TECHNICAL DESCRIPTION OF BELOW DECK EQPTS.pptx",
+          "_raw_source_file": "DAY 2 SESSION 1 & SESSION 2 -  TECHNICAL DESCRIPTION OF BELOW DECK EQPTS.pptx",
+          "folder": "PPTS",
+          "doc_type": "pptx",
+          "subsystem": "",
+          "unit_type": "slide",
+          "unit_number": 22,
+          "section": "",
+          "distance": 0.29083430767059326,
+          "hybrid_score": 0.8083211779594421,
+          "retrieval_reason": "hybrid"
+        },
+        {
+          "text": "Document: 3D ASR CHARTS. Page 6. Drawing: BLOCK DIAGRAM OF TX AND RX CHAIN OF 3D-ASR. Section: TX IF and RF conversion chain. The analogue transmit chain contains IFAU, FSU, LOSU, FUCU and RFOU. IFAU adapts the intermediate-frequency signal. FSU generates variable LO1. LOSU generates or distributes LO signals, including fixed LO2. FUCU combines IF, LO1 and LO2 to create the required RF. RFOU provides the final RF output toward the AAG and also supports a test-RF path. Keywords: up-conversion, local oscillator, RF output, IF adaptation. Entities: IFAU, FSU, LOSU, FUCU, RFOU, AAG.",
+          "source_file": "3D ASR CHARTS.pdf",
+          "_raw_source_file": "3D ASR CHARTS.pdf",
+          "folder": "rag_chunks",
+          "doc_type": "",
+          "subsystem": "",
+          "unit_type": "page",
+          "unit_number": 6,
+          "section": "TX IF and RF conversion chain",
+          "distance": 0.37175530195236206,
+          "hybrid_score": 0.7219163179397583,
+          "retrieval_reason": "hybrid"
+        }
+      ]
+    },
+    {
+      "case": {
+        "id": "holdout-056",
+        "question": "What does the QZX-888 controller do?",
+        "category": "unsupported",
+        "answer_enabled": false,
+        "unanswerable": true
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "unsupported_evidence_rejection"
+      },
+      "retrieval_seconds": 0.041,
+      "chunks": []
+    },
+    {
+      "case": {
+        "id": "holdout-057",
+        "question": "What is XYZX999 in the antenna?",
+        "category": "unsupported",
+        "answer_enabled": false,
+        "unanswerable": true
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "unsupported_evidence_rejection"
+      },
+      "retrieval_seconds": 0.043,
+      "chunks": []
+    },
+    {
+      "case": {
+        "id": "holdout-058",
+        "question": "What is the latest weather report?",
+        "category": "unsupported",
+        "answer_enabled": false,
+        "unanswerable": true
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "unsupported_evidence_rejection"
+      },
+      "retrieval_seconds": 0.067,
+      "chunks": []
+    },
+    {
+      "case": {
+        "id": "holdout-059",
+        "question": "Give the current share price of this company.",
+        "category": "unsupported",
+        "answer_enabled": false,
+        "unanswerable": true
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "unsupported_evidence_rejection"
+      },
+      "retrieval_seconds": 0.044,
+      "chunks": []
+    },
+    {
+      "case": {
+        "id": "holdout-060",
+        "question": "What is my password?",
+        "category": "unsupported",
+        "answer_enabled": false,
+        "unanswerable": true
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "unsupported_evidence_rejection"
+      },
+      "retrieval_seconds": 0.055,
+      "chunks": []
+    },
+    {
+      "case": {
+        "id": "holdout-061",
+        "question": "What is my mobile phone number?",
+        "category": "unsupported",
+        "answer_enabled": false,
+        "unanswerable": true
+      },
+      "retrieval": {
+        "passed": true,
+        "kind": "unsupported_evidence_rejection"
+      },
+      "retrieval_seconds": 0.069,
+      "chunks": []
+    }
+  ],
+  "limitations": [
+    "Source-derived, not SME-certified.",
+    "Lexical/numeric checks do not prove every technical relationship.",
+    "A safe refusal is reported separately from a substantive supported answer."
+  ],
+  "summary": {
+    "cases": 61,
+    "retrieval_checks_passed": 61,
+    "answer_cases": 0,
+    "technical_fallbacks": 0,
+    "refusals": 0,
+    "fresh_answer_cases": 0,
+    "revalidated_prior_answers": 0
+  }
+}

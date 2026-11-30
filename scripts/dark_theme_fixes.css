@@ -1,0 +1,36 @@
+/* Hand-written dark-theme fixes, appended after the generated rules by
+   scripts/make_dark_theme.py. Only what the colour mapping cannot know. */
+
+/* Sidebar: its rules keep their light values (LIGHT_ISLAND_MARK in the script),
+   so it has the same icon tiles, glow, rings and cards as the light theme. Only
+   its gradient is a deeper blue; the rest of its tokens are the light values. */
+html[data-theme="dark"]{--sb-top:#155ac6;--sb-mid:#0e4299;--sb-bot:#08275f;--sb-ink:#0d2a5c;
+  --sb-text:rgba(255,255,255,.92);--sb-muted:rgba(255,255,255,.62);--sb-hover:rgba(255,255,255,.12);--sb-line:rgba(255,255,255,.16)}
+html[data-theme="dark"] #app-sidebar{box-shadow:6px 0 28px rgba(0,0,0,.45)}
+
+/* (Home: the welcome card is a light island, see LIGHT_ISLAND_* in the script.) */
+
+/* Photos, drawings and logos that have a white background sit on a white
+   frame so they do not glow as bright rectangles on dark cards. */
+html[data-theme="dark"] :is(#tools-library-screen .tools-tile--photo,#spares-screen .spares-tile--photo,#visual-library-screen .vl-folder-cover,
+  #visual-library-screen .vl-thumb,#visual-library-screen .vl-ph,#app .vl-ph,#subsystem-screen .ss-thumb img,#subsystem-screen .subsystem-card-image,
+  #vl-pictures-dialog .vl-upload-thumb,.reference-tool-image,.tool-detail-image,.radar-focus-image,.superadmin-branding-preview,#superadmin-panel .sa-logo){background:#fff !important}
+html[data-theme="dark"] #superadmin-panel .sa-dev{padding:4px 8px;border-radius:10px;background:#fff}
+
+/* Tools: the active category chip is filled with the ink token. */
+html[data-theme="dark"] #tools-library-screen{--tools-chip-on:#0f62d8}
+
+/* (The Logbook chart's empty ring is set inline with var(--chart-empty),
+   defined in the token block.) */
+
+/* Documents: the small file-type badge is filled with a per-format token
+   (--c), lifted for dark; dark text keeps it readable on every format. */
+html[data-theme="dark"] #documents-screen .doc-tile em{color:#0b1424;border-color:#101a2c}
+
+/* Radar System Map: the 3D viewer keeps its light stage (guide rule 5), so
+   the grey model reads the same in both themes. */
+html[data-theme="dark"] #subsystem-screen{--ss-stage-bg:radial-gradient(60% 55% at 50% 45%,#ffffff,#eaf2fd 70%,#dde9f9)}
+html[data-theme="dark"] #subsystem-screen .ss-model-hint{color:#5b7094}
+
+/* The NAVIKA logo keeps its white rounded tile, as in the light theme. */
+html[data-theme="dark"] body.app-shell-active #app .assistant-welcome-mark{background:#fff;box-shadow:0 24px 50px -20px rgba(0,0,0,.75),0 0 0 8px rgba(61,139,253,.14)}

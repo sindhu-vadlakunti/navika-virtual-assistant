@@ -1,0 +1,176 @@
+/* NAVIKA Home notifications: header buttons, the notifications panel, the
+   maintenance toast and the Maintenance Center drawer. Loaded last; the
+   selectors use the element ids so they outrank the earlier Home layers.
+   Colours come from the shared work-page variables (work-pages.css). */
+:root {
+  --nt-red:#e5342d;
+  --nt-orange:#e07b12;
+}
+
+/* ---------- Header buttons ---------- */
+#hub-screen .panel-header { z-index:30; }
+#hub-screen .hub-notify { position:relative; }
+#hub-screen #hub-notifications-btn.hub-header-btn,
+#hub-screen #hub-logout-btn.hub-header-btn {
+  position:relative;display:inline-flex;align-items:center;gap:9px;width:auto;min-width:0;height:44px;min-height:44px;margin:0;padding:0 18px;
+  border:1.5px solid var(--wp-line);border-radius:13px;background:#fff;color:var(--wp-ink);box-shadow:none;
+  font:700 13.5px/1 var(--wp-font);letter-spacing:0;text-transform:none;cursor:pointer;transition:background .18s,border-color .18s,color .18s;
+}
+#hub-screen #hub-notifications-btn.hub-header-btn:hover,
+#hub-screen #hub-notifications-btn.hub-header-btn[aria-expanded="true"] { border-color:#a9c8f3;background:#eef6ff;color:var(--wp-blue);transform:none;box-shadow:none; }
+#hub-screen #hub-notifications-btn.hub-header-btn svg { flex:none;width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round; }
+#hub-screen #hub-notifications-btn #maintenance-notification-badge {
+  position:absolute;top:-8px;right:-8px;display:grid;place-items:center;min-width:21px;height:21px;margin:0;padding:0 5px;
+  border:2.5px solid #fff;border-radius:11px;background:var(--nt-red);color:#fff;box-shadow:0 4px 8px -2px rgba(229,52,45,.6);
+  font:800 11px/1 var(--wp-font);font-style:normal;animation:nt-pop .5s;
+}
+#hub-screen #hub-notifications-btn #maintenance-notification-badge[hidden] { display:none; }
+@keyframes nt-pop { 40% { transform:scale(1.35); } }
+#hub-screen #hub-logout-btn.hub-header-btn--primary {
+  padding:0 26px;border-color:var(--wp-blue-deep);background:linear-gradient(135deg,var(--wp-blue-2),var(--wp-blue-deep));color:#fff;
+  box-shadow:0 10px 20px -10px rgba(11,91,211,.8);
+}
+#hub-screen #hub-logout-btn.hub-header-btn--primary:hover,
+#hub-screen #hub-logout-btn.hub-header-btn--primary:focus-visible { border-color:var(--wp-blue-deep);background:#fff;color:var(--wp-blue-deep);transform:none; }
+
+/* ---------- Notifications panel ---------- */
+#hub-screen .hub-notify-panel {
+  position:absolute;right:-4px;top:calc(100% + 14px);z-index:40;width:400px;max-width:calc(100vw - 32px);
+  border:1px solid var(--wp-line);border-radius:22px;background:#fff;color:var(--wp-ink);text-align:left;
+  box-shadow:0 40px 80px -30px rgba(8,30,70,.55);transform-origin:top right;animation:nt-panel-in .2s ease;
+}
+#hub-screen .hub-notify-panel[hidden] { display:none; }
+#hub-screen .hub-notify-panel::before { content:"";position:absolute;right:30px;top:-7px;width:14px;height:14px;background:#fff;border-left:1px solid var(--wp-line);border-top:1px solid var(--wp-line);transform:rotate(45deg); }
+@keyframes nt-panel-in { from { opacity:0;transform:translateY(-8px) scale(.98); } }
+#hub-screen .hub-notify-head { display:flex;align-items:center;justify-content:space-between;padding:18px 20px 12px; }
+#hub-screen .hub-notify-head h3 { margin:0;color:var(--wp-ink);font:800 17px/1.3 var(--wp-font);letter-spacing:0;text-transform:none; }
+#hub-screen #hub-notify-read-all {
+  min-height:0;height:auto;margin:0;padding:6px 8px;border:0;border-radius:8px;background:none;color:var(--wp-blue);box-shadow:none;
+  font:700 12.5px var(--wp-font);letter-spacing:0;text-transform:none;cursor:pointer;
+}
+#hub-screen #hub-notify-read-all:hover { background:#eef6ff;transform:none; }
+#hub-screen #hub-notify-read-all:disabled { color:#9aabc4;background:none;cursor:default; }
+#hub-screen .hub-notify-list { display:grid;gap:2px;max-height:340px;overflow-y:auto;padding:0 10px; }
+#hub-screen .hub-notify-list[hidden] { display:none; }
+#hub-screen .hub-notify-item {
+  --c:#0f62d8;position:relative;display:flex;align-items:flex-start;gap:13px;width:100%;height:auto;min-height:0;margin:0;padding:13px 34px 13px 12px;
+  border:0;border-radius:14px;background:none;color:var(--wp-ink);box-shadow:none;text-align:left;letter-spacing:0;text-transform:none;cursor:pointer;transition:background .15s;
+}
+#hub-screen .hub-notify-item.is-urgent { --c:var(--nt-orange); }
+#hub-screen .hub-notify-item:hover { background:#f3f8ff;transform:none;box-shadow:none;color:var(--wp-ink); }
+#hub-screen .hub-notify-item.is-unread { background:#f1f7ff; }
+#hub-screen .hub-notify-item.is-unread::after { content:"";position:absolute;right:14px;top:18px;width:9px;height:9px;border-radius:50%;background:var(--wp-blue-2); }
+#hub-screen .hub-notify-icon { display:grid;place-items:center;flex:none;width:42px;height:42px;border-radius:13px;background:color-mix(in srgb,var(--c) 14%,#fff);color:var(--c); }
+#hub-screen .hub-notify-icon svg { width:21px;height:21px;fill:currentColor;fill-opacity:.2;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round; }
+#hub-screen .hub-notify-copy { display:block;min-width:0;font-family:var(--wp-font); }
+#hub-screen .hub-notify-copy b { display:block;font-size:14px;font-weight:700;line-height:1.35; }
+#hub-screen .hub-notify-copy > span { display:block;margin-top:3px;color:var(--wp-muted);font-size:12.5px;font-weight:500;line-height:1.5; }
+#hub-screen .hub-notify-copy small { display:block;margin-top:6px;color:#8a9bb8;font-size:11.5px;font-weight:700; }
+#hub-screen .hub-notify-empty { padding:36px 20px;color:var(--wp-muted);font:500 13px/1.5 var(--wp-font);text-align:center; }
+#hub-screen .hub-notify-empty[hidden] { display:none; }
+#hub-screen .hub-notify-empty b { display:block;margin-bottom:4px;color:var(--wp-ink);font-size:15px; }
+#hub-screen .hub-notify-foot { margin-top:8px;padding:12px 16px 16px;border-top:1px solid #e8f0fb; }
+#hub-screen #hub-notify-open-center {
+  display:block;width:100%;height:44px;min-height:44px;margin:0;padding:0;border:0;border-radius:12px;
+  background:linear-gradient(135deg,var(--wp-blue-2),var(--wp-blue-deep));color:#fff;box-shadow:0 12px 22px -12px rgba(11,91,211,.85);
+  font:800 13.5px var(--wp-font);letter-spacing:0;text-transform:none;cursor:pointer;transition:transform .18s;
+}
+#hub-screen #hub-notify-open-center:hover { transform:translateY(-1px);color:#fff; }
+
+/* ---------- Maintenance toast (bottom right, drains over 9 seconds) ---------- */
+#maintenance-notification-toast.hub-toast {
+  position:fixed;right:28px;bottom:28px;left:auto;top:auto;z-index:1050;width:min(420px,calc(100vw - 32px));overflow:hidden;
+  border:1px solid var(--wp-line);border-radius:20px;background:#fff;color:var(--wp-ink);box-shadow:0 30px 60px -24px rgba(8,30,70,.55);
+  opacity:0;pointer-events:none;transform:translateY(30px) scale(.97);transition:opacity .35s cubic-bezier(.2,.9,.3,1.2),transform .35s cubic-bezier(.2,.9,.3,1.2);
+  font-family:var(--wp-font);
+}
+#maintenance-notification-toast.hub-toast[hidden] { display:none; }
+#maintenance-notification-toast.hub-toast.show { opacity:1;pointer-events:auto;transform:none; }
+#maintenance-notification-toast .hub-toast-body { display:flex;align-items:flex-start;gap:14px;padding:16px 16px 14px;cursor:pointer; }
+#maintenance-notification-toast .hub-toast-icon { display:grid;place-items:center;flex:none;width:42px;height:42px;border-radius:13px;background:color-mix(in srgb,var(--nt-orange) 14%,#fff);color:var(--nt-orange); }
+#maintenance-notification-toast .hub-toast-icon svg { width:21px;height:21px;fill:currentColor;fill-opacity:.2;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round; }
+#maintenance-notification-toast .hub-toast-text { min-width:0; }
+#maintenance-notification-toast .hub-toast-text b { display:block;font-size:14.5px;font-weight:800; }
+#maintenance-notification-toast .hub-toast-text p { margin:4px 0 0;color:var(--wp-muted);font-size:13px;line-height:1.5; }
+#maintenance-notification-toast #maintenance-toast-review {
+  display:inline-block;height:auto;min-height:0;margin:8px 0 0;padding:0;border:0;background:none;box-shadow:none;
+  color:var(--wp-blue);font:800 13px var(--wp-font);letter-spacing:0;text-transform:none;cursor:pointer;
+}
+#maintenance-notification-toast #maintenance-toast-review:hover { text-decoration:underline;background:none;transform:none; }
+#maintenance-notification-toast #maintenance-toast-dismiss {
+  display:grid;place-items:center;flex:none;width:30px;height:30px;min-height:30px;margin:0 0 0 auto;padding:0;border:0;border-radius:9px;
+  background:none;color:#8a9bb8;box-shadow:none;font:400 20px/1 var(--wp-font);cursor:pointer;
+}
+#maintenance-notification-toast #maintenance-toast-dismiss:hover { background:#eef3fb;color:var(--wp-ink);transform:none; }
+#maintenance-notification-toast .hub-toast-progress { height:4px;background:#e4edf9; }
+#maintenance-notification-toast .hub-toast-progress i { display:block;width:100%;height:100%;background:linear-gradient(90deg,var(--nt-orange),#f3a847);transform-origin:left; }
+#maintenance-notification-toast.show .hub-toast-progress i { animation:nt-drain 9s linear forwards; }
+#maintenance-notification-toast:hover .hub-toast-progress i { animation-play-state:paused; }
+@keyframes nt-drain { to { transform:scaleX(0); } }
+
+/* ---------- Maintenance Center drawer ---------- */
+#maintenance-notification-scrim.hub-mc-scrim { position:fixed;inset:0;z-index:1090;background:rgba(8,30,70,.4);backdrop-filter:blur(4px);opacity:0;transition:opacity .25s; }
+#maintenance-notification-scrim.hub-mc-scrim[hidden] { display:none; }
+/* Only the visible backdrop takes clicks, so it never blocks the page while fading out. */
+#maintenance-notification-scrim.hub-mc-scrim { pointer-events:none; }
+#maintenance-notification-scrim.hub-mc-scrim.visible { opacity:1;pointer-events:auto; }
+#maintenance-notification-drawer.hub-mc-drawer {
+  position:fixed;inset:0 0 0 auto;z-index:1100;display:flex;flex-direction:column;width:min(440px,100%);height:100dvh;margin:0;padding:28px;overflow-y:auto;
+  border:0;border-radius:0;background:#fff;color:var(--wp-ink);box-shadow:-30px 0 70px -30px rgba(8,30,70,.5);
+  transform:translateX(105%);visibility:hidden;transition:transform .32s,visibility 0s .32s;font-family:var(--wp-font);
+}
+#maintenance-notification-drawer.hub-mc-drawer.open { transform:none;visibility:visible;transition:transform .32s; }
+#maintenance-notification-drawer .hub-mc-head { display:flex;align-items:flex-start;justify-content:space-between;gap:12px; }
+#maintenance-notification-drawer .hub-mc-eyebrow { display:block;color:var(--wp-blue);font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase; }
+#maintenance-notification-drawer h2 { margin:6px 0 0;color:var(--wp-ink);font:800 26px/1.2 var(--wp-font);letter-spacing:-.02em;text-transform:none; }
+#maintenance-notification-drawer #maintenance-notification-close {
+  position:static;display:grid;place-items:center;flex:none;width:38px;height:38px;min-height:38px;margin:0;padding:0;
+  border:1.5px solid var(--wp-line);border-radius:11px;background:#fff;color:var(--wp-muted);box-shadow:none;font:400 19px/1 var(--wp-font);cursor:pointer;
+}
+#maintenance-notification-drawer #maintenance-notification-close:hover { border-color:var(--wp-blue);color:var(--wp-blue);background:#fff;transform:none; }
+#maintenance-notification-drawer .hub-mc-section { margin:0;padding:0;border:0;background:none; }
+#maintenance-notification-drawer .hub-mc-section h3 { margin:26px 0 0;color:var(--wp-ink);font-size:17px;font-weight:800;letter-spacing:0;text-transform:none; }
+#maintenance-notification-drawer .hub-mc-section > p { margin:5px 0 0;color:var(--wp-muted);font-size:13px;line-height:1.5; }
+#maintenance-notification-drawer .hub-mc-task { display:flex;align-items:center;gap:14px;margin-top:14px;padding:14px;border:1px solid var(--wp-line);border-radius:18px;background:#f8fbff;transition:border-color .15s; }
+#maintenance-notification-drawer .hub-mc-task:hover { border-color:#a9c8f3; }
+#maintenance-notification-drawer .hub-mc-code { display:grid;place-items:center;flex:none;min-width:50px;height:50px;padding:0 6px;border-radius:14px;background:linear-gradient(135deg,#e4f0ff,#cfe3ff);color:var(--wp-blue);font-size:13px;font-weight:800; }
+#maintenance-notification-drawer .hub-mc-task b { display:block;font-size:15px;font-weight:700; }
+#maintenance-notification-drawer .hub-mc-task small { display:block;margin-top:5px;color:var(--wp-muted);font-size:12.5px; }
+#maintenance-notification-drawer .hub-mc-chip { display:inline-flex;align-items:center;gap:6px;margin-right:8px;padding:4px 10px;border-radius:999px;font-size:10.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase; }
+#maintenance-notification-drawer .hub-mc-chip::before { content:"";width:6px;height:6px;border-radius:50%;background:currentColor; }
+#maintenance-notification-drawer .hub-mc-chip--urgent { background:var(--wp-red-bg);color:var(--wp-red-text); }
+#maintenance-notification-drawer .hub-mc-chip--soon { background:var(--wp-amber-bg);color:var(--wp-amber); }
+#maintenance-notification-drawer .hub-mc-empty { margin-top:14px;padding:18px;border:1.5px dashed #a9c8f3;border-radius:16px;color:var(--wp-muted);font-size:13px;line-height:1.5; }
+#maintenance-notification-drawer .hub-mc-empty b { display:block;margin-bottom:4px;color:var(--wp-ink);font-size:14.5px; }
+#maintenance-notification-drawer .hub-mc-actions { display:grid;gap:10px;margin-top:auto;padding-top:24px; }
+#maintenance-notification-drawer .hub-mc-btn {
+  display:flex;align-items:center;justify-content:center;gap:10px;width:100%;height:50px;min-height:50px;margin:0;padding:0 16px;
+  border:1.5px solid var(--wp-line);border-radius:14px;background:#fff;color:var(--wp-ink);box-shadow:none;
+  font:800 14px var(--wp-font);letter-spacing:0;text-transform:none;cursor:pointer;transition:border-color .18s,color .18s,background .18s,transform .18s;
+}
+#maintenance-notification-drawer .hub-mc-btn:hover { border-color:var(--wp-blue-2);background:#f4f9ff;color:var(--wp-blue);transform:none; }
+#maintenance-notification-drawer .hub-mc-btn--primary { border:0;background:linear-gradient(135deg,var(--wp-blue-2),var(--wp-blue-deep));color:#fff;box-shadow:0 14px 24px -12px rgba(11,91,211,.85); }
+#maintenance-notification-drawer .hub-mc-btn--primary:hover { background:linear-gradient(135deg,#3a96ff,var(--wp-blue-deep));color:#fff;transform:translateY(-1px); }
+
+/* ---------- Responsive ---------- */
+@media (max-width:860px) {
+  /* Leave room on the left for the sidebar menu button. */
+  #hub-screen .panel-header { padding-left:68px; }
+  #hub-screen #hub-notifications-btn .hub-header-btn-label { display:none; }
+  #hub-screen #hub-notifications-btn.hub-header-btn { padding:0 14px; }
+  #hub-screen #hub-logout-btn.hub-header-btn--primary { padding:0 18px; }
+  #maintenance-notification-toast.hub-toast { right:16px;bottom:16px; }
+}
+@media (max-width:480px) {
+  /* On phones the panel spans the screen just below the bell (top set by script.js). */
+  #hub-screen .hub-notify-panel { position:fixed;top:var(--hub-notify-top,84px);right:16px;left:16px;width:auto;max-width:none; }
+  #hub-screen .hub-notify-panel::before { display:none; }
+}
+@media (prefers-reduced-motion:reduce) {
+  #hub-screen .hub-notify-panel,
+  #hub-screen #hub-notifications-btn #maintenance-notification-badge,
+  #maintenance-notification-toast,
+  #maintenance-notification-toast *,
+  #maintenance-notification-drawer,
+  #maintenance-notification-scrim { animation:none !important;transition:none !important; }
+}

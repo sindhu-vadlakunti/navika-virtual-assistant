@@ -1,0 +1,1512 @@
+{
+    "machines": [
+        {
+            "machine": "AAG",
+            "parts": [
+                {
+                    "part": "Antenna group",
+                    "aliases": [
+                        "AAG"
+                    ],
+                    "steps": [
+                        {
+                            "name": "start",
+                            "aliases": []
+                        },
+                        {
+                            "name": "stop",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "SLB",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "Spine",
+                    "aliases": [
+                        "Spine Platform"
+                    ],
+                    "steps": []
+                },
+                {
+                    "part": "Door",
+                    "aliases": [
+                        "Spine Door"
+                    ],
+                    "steps": []
+                },
+                {
+                    "part": "IFF",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "RJSRJ",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "Pedestal",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "Pedestal motor",
+                    "aliases": [],
+                    "steps": []
+                }
+            ]
+        },
+        {
+            "machine": "ADPG",
+            "parts": [
+                {
+                    "part": "Switch",
+                    "aliases": [
+                        "SK3",
+                        "Circuit breaker"
+                    ],
+                    "steps": [
+                        {
+                            "name": "on",
+                            "aliases": [
+                                "I"
+                            ]
+                        },
+                        {
+                            "name": "off",
+                            "aliases": [
+                                "O"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "part": "Outlet dried air",
+                    "aliases": [
+                        "Hose",
+                        "Hoses",
+                        "Housing"
+                    ],
+                    "steps": []
+                },
+                {
+                    "part": "Shut-off valves",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "connect",
+                            "aliases": [
+                                "install"
+                            ]
+                        },
+                        {
+                            "name": "disconnect",
+                            "aliases": [
+                                "remove"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "part": "Humidity indicator",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "Digital read-out",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "Inlet air",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "Ethernet RJ45",
+                    "aliases": [
+                        "Ethernet"
+                    ],
+                    "steps": []
+                },
+                {
+                    "part": "Cover",
+                    "aliases": [
+                        "front cover",
+                        "front cover panel"
+                    ],
+                    "steps": [
+                        {
+                            "name": "remove",
+                            "aliases": []
+                        },
+                        {
+                            "name": "Close",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "Fan",
+                    "aliases": [
+                        "fan electrical"
+                    ],
+                    "steps": []
+                },
+                {
+                    "part": "fan module",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "remove",
+                            "aliases": []
+                        },
+                        {
+                            "name": "install",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "C1",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "connect",
+                            "aliases": [
+                                "install"
+                            ]
+                        },
+                        {
+                            "name": "disconnect",
+                            "aliases": [
+                                "remove"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "part": "C2",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "connect",
+                            "aliases": [
+                                "install"
+                            ]
+                        },
+                        {
+                            "name": "disconnect",
+                            "aliases": [
+                                "remove"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "part": "C3",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "connect",
+                            "aliases": [
+                                "install"
+                            ]
+                        },
+                        {
+                            "name": "disconnect",
+                            "aliases": [
+                                "remove"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "machine": "CPR",
+            "parts": [
+                {
+                    "part": "Supply Circuit Breakers",
+                    "aliases": [
+                        "Circuit Breakers",
+                        "Breakers"
+                    ],
+                    "steps": [
+                        {
+                            "name": "off",
+                            "aliases": []
+                        },
+                        {
+                            "name": "on",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "UPS CB",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "off",
+                            "aliases": []
+                        },
+                        {
+                            "name": "on",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "SWR CB",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "off",
+                            "aliases": []
+                        },
+                        {
+                            "name": "on",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "PRU CB",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "off",
+                            "aliases": []
+                        },
+                        {
+                            "name": "on",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "AUX CB",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "off",
+                            "aliases": []
+                        },
+                        {
+                            "name": "on",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "UPS Assembly",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "open",
+                            "aliases": []
+                        },
+                        {
+                            "name": "close",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "Process Unit",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "open",
+                            "aliases": []
+                        },
+                        {
+                            "name": "close",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "Display and Keyboard",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "open",
+                            "aliases": []
+                        },
+                        {
+                            "name": "close",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "Connectors",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "DS 1",
+                    "aliases": [],
+                    "steps": []
+                }
+            ]
+        },
+        {
+            "machine": "EC",
+            "parts": [
+                {
+                    "part": "Monitor",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "Keyboard",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "EC-3",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "open",
+                            "aliases": []
+                        },
+                        {
+                            "name": "close",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "Drawer-1",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "open",
+                            "aliases": []
+                        },
+                        {
+                            "name": "close",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "Drawer-2",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "open",
+                            "aliases": []
+                        },
+                        {
+                            "name": "close",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "MFC",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "open",
+                            "aliases": []
+                        },
+                        {
+                            "name": "close",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "NIU",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "open",
+                            "aliases": []
+                        },
+                        {
+                            "name": "close",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "Shock Mount",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "Front Door",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "open",
+                            "aliases": []
+                        },
+                        {
+                            "name": "close",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "Rear Door",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "open",
+                            "aliases": []
+                        },
+                        {
+                            "name": "close",
+                            "aliases": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "machine": "EDR",
+            "parts": [
+                {
+                    "part": "Connectors",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "j8",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "j14",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "j9",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "j16",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "j7",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "j10",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "j3",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "j4",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "j5",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "j10",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "j13",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "j5",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "j15",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "j2",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "j11",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "j1",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "Emergency Switch",
+                    "aliases": [
+                        "EMG"
+                    ],
+                    "steps": [
+                        {
+                            "name": "on",
+                            "aliases": []
+                        },
+                        {
+                            "name": "off",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "Canopy",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "Shock Mount",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "RCCB",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "Multifunction meter",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "Rotary Switch",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "off",
+                            "aliases": []
+                        },
+                        {
+                            "name": "on",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "LED Indicator",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "Relay",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "MCB",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "Fan",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "Front Cover",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "close",
+                            "aliases": []
+                        },
+                        {
+                            "name": "open",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "DPM",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "on",
+                            "aliases": []
+                        },
+                        {
+                            "name": "off",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "ACH",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "on",
+                            "aliases": []
+                        },
+                        {
+                            "name": "off",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "STANDBY",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "off",
+                            "aliases": []
+                        },
+                        {
+                            "name": "on",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "BATTLE SHORT",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "off",
+                            "aliases": []
+                        },
+                        {
+                            "name": "on",
+                            "aliases": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "machine": "EMCU",
+            "parts": [
+                {
+                    "part": "Chassis EMCU",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "Power Supply",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "MCB",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "on",
+                            "aliases": []
+                        },
+                        {
+                            "name": "off",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "PLC EMCU",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "Hygrometer",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "Heater",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "Connection Module",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "Door",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "open",
+                            "aliases": []
+                        },
+                        {
+                            "name": "close",
+                            "aliases": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "machine": "PAU",
+            "parts": [
+                {
+                    "part": "Top Cover",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "Rubber Gasket",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "Indication lamp",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "MCCB",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "off",
+                            "aliases": []
+                        },
+                        {
+                            "name": "tripped",
+                            "aliases": []
+                        },
+                        {
+                            "name": "on",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "Terminal Block",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "MCB",
+                    "aliases": [
+                        "MCB1"
+                    ],
+                    "steps": [
+                        {
+                            "name": "off",
+                            "aliases": []
+                        },
+                        {
+                            "name": "on",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "Fan",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "Earthing bolt",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "Earth Leakage Realy",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "base channel",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "CBCT",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "Shock",
+                    "aliases": [],
+                    "steps": []
+                }
+            ]
+        },
+        {
+            "machine": "PCR",
+            "parts": [
+                {
+                    "part": "SCG",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "open",
+                            "aliases": []
+                        },
+                        {
+                            "name": "close",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "IFAU",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "remove",
+                            "aliases": []
+                        },
+                        {
+                            "name": "reinsert",
+                            "aliases": []
+                        },
+                        {
+                            "name": "install",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "FUCC",
+                    "aliases": [
+                        "FUCU"
+                    ],
+                    "steps": [
+                        {
+                            "name": "remove",
+                            "aliases": []
+                        },
+                        {
+                            "name": "reinsert",
+                            "aliases": []
+                        },
+                        {
+                            "name": "install",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "RFOU",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "remove",
+                            "aliases": []
+                        },
+                        {
+                            "name": "reinsert",
+                            "aliases": []
+                        },
+                        {
+                            "name": "install",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "LOSU",
+                    "aliases": [
+                        "Local Oscillator Unit"
+                    ],
+                    "steps": [
+                        {
+                            "name": "remove",
+                            "aliases": []
+                        },
+                        {
+                            "name": "reinsert",
+                            "aliases": []
+                        },
+                        {
+                            "name": "install",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "ECBU",
+                    "aliases": [
+                        "Equipment Control and BITE Unit"
+                    ],
+                    "steps": [
+                        {
+                            "name": "remove",
+                            "aliases": []
+                        },
+                        {
+                            "name": "reinsert",
+                            "aliases": []
+                        },
+                        {
+                            "name": "install",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "SICU",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "remove",
+                            "aliases": []
+                        },
+                        {
+                            "name": "reinsert",
+                            "aliases": []
+                        },
+                        {
+                            "name": "install",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "GCBU",
+                    "aliases": [
+                        "SVME"
+                    ],
+                    "steps": [
+                        {
+                            "name": "remove",
+                            "aliases": []
+                        },
+                        {
+                            "name": "reinsert",
+                            "aliases": []
+                        },
+                        {
+                            "name": "install",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "FSU",
+                    "aliases": [
+                        "Frequency Synthesizer Unit"
+                    ],
+                    "steps": [
+                        {
+                            "name": "remove",
+                            "aliases": []
+                        },
+                        {
+                            "name": "reinsert",
+                            "aliases": []
+                        },
+                        {
+                            "name": "install",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "PMC",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "remove",
+                            "aliases": []
+                        },
+                        {
+                            "name": "reinsert",
+                            "aliases": []
+                        },
+                        {
+                            "name": "install",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "RPG",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "open",
+                            "aliases": []
+                        },
+                        {
+                            "name": "close",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "RXU",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "remove",
+                            "aliases": []
+                        },
+                        {
+                            "name": "reinsert",
+                            "aliases": []
+                        },
+                        {
+                            "name": "install",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "LODU",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "remove",
+                            "aliases": []
+                        },
+                        {
+                            "name": "reinsert",
+                            "aliases": []
+                        },
+                        {
+                            "name": "install",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "STCU",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "remove",
+                            "aliases": []
+                        },
+                        {
+                            "name": "reinsert",
+                            "aliases": []
+                        },
+                        {
+                            "name": "install",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "Circuite Breakers",
+                    "aliases": [
+                        "Breakers"
+                    ],
+                    "steps": [
+                        {
+                            "name": "on",
+                            "aliases": []
+                        },
+                        {
+                            "name": "off",
+                            "aliases": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "machine": "TCU",
+            "parts": [
+                {
+                    "part": "Interlock Key",
+                    "aliases": [
+                        "K1"
+                    ],
+                    "steps": [
+                        {
+                            "name": "install",
+                            "aliases": []
+                        },
+                        {
+                            "name": "remove",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "Motor 1 Hour",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "Motor 1 Current",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "Motor 2 Hour",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "Motor 2 Current",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "Master Driver Assembly",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "Slave Driver Assembly",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "Circuite Breakers",
+                    "aliases": [
+                        "Breakers"
+                    ],
+                    "steps": [
+                        {
+                            "name": "on",
+                            "aliases": []
+                        },
+                        {
+                            "name": "off",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "CB1",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "off",
+                            "aliases": []
+                        },
+                        {
+                            "name": "on",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "CB2",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "off",
+                            "aliases": []
+                        },
+                        {
+                            "name": "on",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "CB3",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "off",
+                            "aliases": []
+                        },
+                        {
+                            "name": "on",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "CB4",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "off",
+                            "aliases": []
+                        },
+                        {
+                            "name": "on",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "DS5",
+                    "aliases": [],
+                    "steps": []
+                }
+            ]
+        },
+        {
+            "machine": "UPS",
+            "parts": [
+                {
+                    "part": "Wired Cabinet Utility Rack",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "Power Distribution Tray",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "ach",
+                            "aliases": []
+                        },
+                        {
+                            "name": "off",
+                            "aliases": []
+                        },
+                        {
+                            "name": "mains",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "Online UPS",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "Battery Bank-1",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "on",
+                            "aliases": []
+                        },
+                        {
+                            "name": "off",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "Battery Bank-2",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "on",
+                            "aliases": []
+                        },
+                        {
+                            "name": "off",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "Changeover Switch Panel",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "on",
+                            "aliases": []
+                        },
+                        {
+                            "name": "off",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "Isolation Transformer",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "Shock Mount",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "External Interface Panel",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "MoD Record Label",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "j1",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "j2",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "OUT",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "j5",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "j3",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "j7",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "EPO",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "Mains (2 PH)",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "ACH",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "UPS OP",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "Heater",
+                    "aliases": [],
+                    "steps": []
+                },
+                {
+                    "part": "UPS PWR",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "on",
+                            "aliases": []
+                        },
+                        {
+                            "name": "off",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "UPS PWR SPARE",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "on",
+                            "aliases": []
+                        },
+                        {
+                            "name": "off",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "ACH PWR",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "on",
+                            "aliases": []
+                        },
+                        {
+                            "name": "off",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "IT OUT",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "on",
+                            "aliases": []
+                        },
+                        {
+                            "name": "off",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "IT MAINS",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "on",
+                            "aliases": []
+                        },
+                        {
+                            "name": "off",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "UPS IP",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "on",
+                            "aliases": []
+                        },
+                        {
+                            "name": "off",
+                            "aliases": []
+                        }
+                    ]
+                },
+                {
+                    "part": "IT-UPS OP",
+                    "aliases": [],
+                    "steps": [
+                        {
+                            "name": "on",
+                            "aliases": []
+                        },
+                        {
+                            "name": "off",
+                            "aliases": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

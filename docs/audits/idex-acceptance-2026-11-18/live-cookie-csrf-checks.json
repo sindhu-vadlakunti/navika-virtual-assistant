@@ -1,0 +1,471 @@
+{
+  "date": "2026-11-18",
+  "checks": [
+    {
+      "path": "/health",
+      "status": 200,
+      "seconds": 0.06,
+      "expected_status": 200,
+      "passed": true,
+      "keys": [
+        "status",
+        "chunks_in_db",
+        "faults_loaded",
+        "fixed_tts_cache"
+      ],
+      "list_counts": {},
+      "response": {
+        "status": "ok",
+        "chunks_in_db": 12381,
+        "faults_loaded": 203,
+        "fixed_tts_cache": {
+          "english": {
+            "cached": 3,
+            "total": 203
+          },
+          "hindi": {
+            "mode": "live_rani_streaming"
+          }
+        }
+      }
+    },
+    {
+      "path": "/admin/users/list",
+      "status": 401,
+      "seconds": 0.01,
+      "expected_status": 401,
+      "passed": true,
+      "keys": [
+        "detail"
+      ],
+      "list_counts": {}
+    },
+    {
+      "path": "/admin/users/list",
+      "method": "POST",
+      "status": 401,
+      "expected_status": 401,
+      "passed": true
+    },
+    {
+      "path": "/login",
+      "scenario": "invalid nonexistent account",
+      "passed": true
+    },
+    {
+      "path": "/login",
+      "scenario": "valid admin",
+      "passed": true,
+      "role": "admin"
+    },
+    {
+      "path": "/reference/subsystems",
+      "status": 200,
+      "seconds": 0.04,
+      "expected_status": 200,
+      "passed": true,
+      "keys": [
+        "success",
+        "subsystems"
+      ],
+      "list_counts": {
+        "subsystems": 11
+      }
+    },
+    {
+      "path": "/reference/tools",
+      "status": 200,
+      "seconds": 0.13,
+      "expected_status": 200,
+      "passed": true,
+      "keys": [
+        "success",
+        "data"
+      ],
+      "list_counts": {}
+    },
+    {
+      "path": "/reference/safety",
+      "status": 200,
+      "seconds": 0.08,
+      "expected_status": 200,
+      "passed": true,
+      "keys": [
+        "success",
+        "data"
+      ],
+      "list_counts": {}
+    },
+    {
+      "path": "/reference/specs",
+      "status": 200,
+      "seconds": 0.07,
+      "expected_status": 200,
+      "passed": true,
+      "keys": [
+        "success",
+        "data"
+      ],
+      "list_counts": {}
+    },
+    {
+      "path": "/reference/spares",
+      "status": 200,
+      "seconds": 0.15,
+      "expected_status": 200,
+      "passed": true,
+      "keys": [
+        "success",
+        "items"
+      ],
+      "list_counts": {
+        "items": 215
+      }
+    },
+    {
+      "path": "/reference/spares/analytics",
+      "status": 200,
+      "seconds": 0.07,
+      "expected_status": 200,
+      "passed": true,
+      "keys": [
+        "success",
+        "by_part",
+        "by_subsystem"
+      ],
+      "list_counts": {
+        "by_part": 6,
+        "by_subsystem": 3
+      }
+    },
+    {
+      "path": "/documents",
+      "status": 200,
+      "seconds": 0.2,
+      "expected_status": 200,
+      "passed": true,
+      "keys": [
+        "success",
+        "files",
+        "allowed_extensions"
+      ],
+      "list_counts": {
+        "files": 22,
+        "allowed_extensions": 16
+      }
+    },
+    {
+      "path": "/maintenance/schedule",
+      "status": 200,
+      "seconds": 0.59,
+      "expected_status": 200,
+      "passed": true,
+      "keys": [
+        "success",
+        "initialized",
+        "baseline_date",
+        "initialized_by",
+        "tasks",
+        "reminders",
+        "critical_reminders",
+        "counts"
+      ],
+      "list_counts": {
+        "tasks": 38,
+        "reminders": 2,
+        "critical_reminders": 16
+      }
+    },
+    {
+      "path": "/visual/subsystem-names",
+      "status": 200,
+      "seconds": 0.05,
+      "expected_status": 200,
+      "passed": true,
+      "keys": [
+        "success",
+        "schema_version",
+        "subsystems"
+      ],
+      "list_counts": {
+        "subsystems": 11
+      }
+    },
+    {
+      "path": "/quest-gateway/status",
+      "status": 200,
+      "seconds": 0.03,
+      "expected_status": 200,
+      "passed": true,
+      "keys": [
+        "success",
+        "state",
+        "cast_state",
+        "connected",
+        "device_id",
+        "device_name",
+        "active_reverse_connections",
+        "fps",
+        "dropped_frames",
+        "diagnostic_code",
+        "diagnostic_message",
+        "adb_source",
+        "external_tools",
+        "last_error",
+        "lastFrameAt",
+        "framesThisSecond",
+        "fpsWindowAt",
+        "reverseConfigured",
+        "adb_server_owned",
+        "desired_connection",
+        "desired_stream",
+        "adb_daemon_detected",
+        "build_id",
+        "cast_clients",
+        "gateway_running",
+        "gateway_port",
+        "navika_cast"
+      ],
+      "list_counts": {
+        "external_tools": 0
+      },
+      "response": {
+        "success": true,
+        "state": "error",
+        "cast_state": "stopped",
+        "connected": false,
+        "device_id": "",
+        "device_name": "",
+        "active_reverse_connections": 0,
+        "fps": 0,
+        "dropped_frames": 0,
+        "diagnostic_code": "adb_bundle_missing",
+        "diagnostic_message": "Offline Android Platform Tools are missing. Add Tools/quest-gateway/bin/adb.exe.",
+        "adb_source": "missing",
+        "external_tools": [],
+        "last_error": "",
+        "lastFrameAt": 0,
+        "framesThisSecond": 0,
+        "fpsWindowAt": 1794974032280,
+        "reverseConfigured": false,
+        "adb_server_owned": false,
+        "desired_connection": true,
+        "desired_stream": false,
+        "adb_daemon_detected": false,
+        "build_id": "2026-11-03-app-install",
+        "cast_clients": 0,
+        "gateway_running": true,
+        "gateway_port": 8765,
+        "navika_cast": {
+          "cast_state": "stopped",
+          "diagnostic_code": "",
+          "diagnostic_message": "Cast is stopped.",
+          "pipeline": "navika-cast",
+          "target": {
+            "width": 1920,
+            "height": 1080,
+            "fps": 30,
+            "bitrate": 12000000,
+            "gopSeconds": 1
+          },
+          "actual": null,
+          "encoder": null,
+          "device": null,
+          "app": null,
+          "session_id": null,
+          "started_at": null,
+          "viewers": 0,
+          "frames": 0,
+          "dropped_frames": 0,
+          "recording": {
+            "active": false
+          },
+          "last_recording": null
+        }
+      }
+    },
+    {
+      "path": "/usb/bridge/status",
+      "status": 200,
+      "seconds": 0.06,
+      "expected_status": 200,
+      "passed": true,
+      "keys": [
+        "success",
+        "state",
+        "cast_state",
+        "connected",
+        "device_id",
+        "device_name",
+        "active_reverse_connections",
+        "fps",
+        "dropped_frames",
+        "diagnostic_code",
+        "diagnostic_message",
+        "adb_source",
+        "external_tools",
+        "last_error",
+        "lastFrameAt",
+        "framesThisSecond",
+        "fpsWindowAt",
+        "reverseConfigured",
+        "adb_server_owned",
+        "desired_connection",
+        "desired_stream",
+        "adb_daemon_detected",
+        "build_id",
+        "cast_clients",
+        "gateway_running",
+        "gateway_port",
+        "navika_cast"
+      ],
+      "list_counts": {
+        "external_tools": 0
+      },
+      "response": {
+        "success": true,
+        "state": "error",
+        "cast_state": "stopped",
+        "connected": false,
+        "device_id": "",
+        "device_name": "",
+        "active_reverse_connections": 0,
+        "fps": 0,
+        "dropped_frames": 0,
+        "diagnostic_code": "adb_bundle_missing",
+        "diagnostic_message": "Offline Android Platform Tools are missing. Add Tools/quest-gateway/bin/adb.exe.",
+        "adb_source": "missing",
+        "external_tools": [],
+        "last_error": "",
+        "lastFrameAt": 0,
+        "framesThisSecond": 0,
+        "fpsWindowAt": 1794974032280,
+        "reverseConfigured": false,
+        "adb_server_owned": false,
+        "desired_connection": true,
+        "desired_stream": false,
+        "adb_daemon_detected": false,
+        "build_id": "2026-11-03-app-install",
+        "cast_clients": 0,
+        "gateway_running": true,
+        "gateway_port": 8765,
+        "navika_cast": {
+          "cast_state": "stopped",
+          "diagnostic_code": "",
+          "diagnostic_message": "Cast is stopped.",
+          "pipeline": "navika-cast",
+          "target": {
+            "width": 1920,
+            "height": 1080,
+            "fps": 30,
+            "bitrate": 12000000,
+            "gopSeconds": 1
+          },
+          "actual": null,
+          "encoder": null,
+          "device": null,
+          "app": null,
+          "session_id": null,
+          "started_at": null,
+          "viewers": 0,
+          "frames": 0,
+          "dropped_frames": 0,
+          "recording": {
+            "active": false
+          },
+          "last_recording": null
+        }
+      }
+    },
+    {
+      "path": "/superadmin/settings/values",
+      "scenario": "ordinary admin denied superadmin settings",
+      "status": 403,
+      "expected_status": 403,
+      "passed": true
+    },
+    {
+      "path": "/visual/subsystem-details",
+      "status": 403,
+      "subsystem": "Antenna Array Group (Active Antenna Group)",
+      "response": {
+        "detail": "Same-origin request required"
+      }
+    },
+    {
+      "path": "/logout",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "path": "/admin/users/list",
+      "scenario": "terminated session rejected",
+      "status": 401,
+      "expected_status": 401,
+      "passed": true
+    }
+  ],
+  "queries": [
+    {
+      "question": "What is PCR?",
+      "context": "same ephemeral conversation; no Authorization header, authenticated media cookie only",
+      "status": 403,
+      "response": {
+        "detail": "Same-origin request required"
+      },
+      "seconds": 0.02
+    },
+    {
+      "question": "What is the function of the Digital Receiver Card (DRC) in PCR?",
+      "context": "same ephemeral conversation; no Authorization header, authenticated media cookie only",
+      "status": 403,
+      "response": {
+        "detail": "Same-origin request required"
+      },
+      "seconds": 0.02
+    },
+    {
+      "question": "What is its function?",
+      "context": "same ephemeral conversation; no Authorization header, authenticated media cookie only",
+      "status": 403,
+      "response": {
+        "detail": "Same-origin request required"
+      },
+      "seconds": 0.02
+    },
+    {
+      "question": "What is today's weather at the radar site?",
+      "context": "same ephemeral conversation; no Authorization header, authenticated media cookie only",
+      "status": 403,
+      "response": {
+        "detail": "Same-origin request required"
+      },
+      "seconds": 0.02
+    }
+  ],
+  "speech": [
+    {
+      "language": "en",
+      "text": "DRC supply is 5 volts DC. Check pin 2.",
+      "human_comprehension": "not assessed",
+      "status": 403,
+      "success": null,
+      "bytes": 0,
+      "format": null,
+      "error": null,
+      "seconds": 0.02
+    },
+    {
+      "language": "hi",
+      "text": "DRC ki supply 5 volt DC hai. Pin 2 check karein.",
+      "human_comprehension": "not assessed",
+      "status": 403,
+      "success": null,
+      "bytes": 0,
+      "format": null,
+      "error": null,
+      "seconds": 0.02
+    }
+  ],
+  "scope": "Software smoke checks; no approved radar truth, physical Quest, or human speech sample set."
+}

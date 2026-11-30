@@ -1,0 +1,64 @@
+{
+  "date": "2026-11-18",
+  "baseline_retrieval": {
+    "cases": 202,
+    "retrieval_checks_passed": 154,
+    "answer_cases": 0,
+    "technical_fallbacks": 0,
+    "refusals": 0
+  },
+  "release_retrieval": {
+    "cases": 202,
+    "retrieval_checks_passed": 202,
+    "answer_cases": 50,
+    "technical_fallbacks": 0,
+    "refusals": 10,
+    "fresh_answer_cases": 2,
+    "revalidated_prior_answers": 48
+  },
+  "holdout_retrieval": {
+    "cases": 61,
+    "retrieval_checks_passed": 61,
+    "answer_cases": 0,
+    "technical_fallbacks": 0,
+    "refusals": 0,
+    "fresh_answer_cases": 0,
+    "revalidated_prior_answers": 0
+  },
+  "regression_functions": 150,
+  "regression_failures": [],
+  "answer_cases": 50,
+  "known_domain_answer_cases": 41,
+  "unsupported_answer_cases": 9,
+  "unsupported_cases_refused": 9,
+  "known_domain_refusals": [
+    "quality-143"
+  ],
+  "conflict_responses": [
+    "quality-001"
+  ],
+  "guard_issues": [],
+  "supplemental_scenarios": 12,
+  "fresh_in_release": 2,
+  "identical_prompt_revalidations": 48,
+  "source_hashes": {
+    "retrieval.py": "215e2eaf3e355471b752d5693d604ee49fb1c2ebc52ba192cc9ab8c6a3fa847c",
+    "generation.py": "ae7b72d1d020ca276d940135adaee82f9fe1b2ad82342ed8d4407e4f915f8ae9",
+    "evidence_scope.py": "6aa9945742daf1ef9c8126c7e4d52ecb03b8e020b314f0fda631bfeb70b75033",
+    "fault_router.py": "058febc29ec590c5cba62ca80390163aac3119af08eba251d19ab13e756eab48",
+    "rag_server.py": "52d30207aa86270e5c27e476a0de3dad36b0889baca0769f282e89ab3fe05b25",
+    "query_correction.py": "4763ee272d3fd1669cd3319956897e00d95fe469a5e60245cfd2170208c72710"
+  },
+  "limitations": [
+    "Engineering expectations were derived from current sources, not SME-certified radar truth.",
+    "Numeric/acronym/source-presence checks do not prove every causal relationship or source fact.",
+    "A retrieval pass measures expected evidence presence/rejection, not answer accuracy.",
+    "Prior model answers were reused only for identical complete evidence prompts and revalidated with current guards."
+  ],
+  "live_application": {
+    "passed": true,
+    "questions": 6,
+    "audit_chat_removed": true,
+    "audit_session_logged_out": true
+  }
+}

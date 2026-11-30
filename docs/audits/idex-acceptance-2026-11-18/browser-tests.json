@@ -1,0 +1,38 @@
+[
+  {
+    "script": "test_assistant_answer.cjs",
+    "exit_code": 0,
+    "seconds": 8.09,
+    "evidence": "UI fixture assertions; does not establish live API or headset acceptance."
+  },
+  {
+    "script": "test_command_center.cjs",
+    "exit_code": 0,
+    "seconds": 11.46,
+    "evidence": "UI fixture assertions; does not establish live API or headset acceptance."
+  },
+  {
+    "script": "test_documents_page.cjs",
+    "exit_code": 1,
+    "seconds": 32.03,
+    "evidence": "UI fixture assertions; does not establish live API or headset acceptance."
+  },
+  {
+    "script": "test_logbook_page.cjs",
+    "exit_code": 0,
+    "seconds": 5.67,
+    "evidence": "UI fixture assertions; does not establish live API or headset acceptance."
+  },
+  {
+    "script": "test_maintenance_page.cjs",
+    "exit_code": 0,
+    "seconds": 6.56,
+    "evidence": "UI fixture assertions; does not establish live API or headset acceptance."
+  },
+  {
+    "script": "test_screen_cast_page.cjs",
+    "exit_code": 0,
+    "seconds": 16.35,
+    "evidence": "UI fixture assertions; does not establish live API or headset acceptance."
+  }
+]

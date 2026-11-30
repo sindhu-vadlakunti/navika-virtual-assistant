@@ -1,0 +1,4 @@
+plugins {
+    // 8.10.0 is the AGP version present in the offline Gradle cache on the build PC.
+    id 'com.android.application' version '8.10.0' apply false
+}

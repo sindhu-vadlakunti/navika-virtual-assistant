@@ -1,0 +1,150 @@
+{
+  "system": {
+    "id": "3dasr",
+    "name": "3D-ASR",
+    "full_name": "3D Air Surveillance Radar",
+    "category": "radar_system",
+    "summary": "Medium to long-range pulsed primary 3D radar integrated with secondary radar/IFF.",
+    "capabilities": [
+      "Provides target range",
+      "Provides target azimuth",
+      "Provides target height",
+      "360 degree mechanical azimuth scanning",
+      "Electronic elevation scanning"
+    ]
+  },
+
+  "radar_tree": {
+    "id": "3dasr",
+    "name": "3D-ASR",
+    "children": [
+      {
+        "id": "above_deck",
+        "name": "Above Deck Equipment",
+        "children": [
+          {
+            "id": "aag",
+            "name": "Active Antenna Group",
+            "short_name": "AAG",
+            "children": [
+              {
+                "id": "ag",
+                "name": "Antenna Group",
+                "children": [
+                  {
+                    "id": "psr",
+                    "name": "Primary Surveillance Radar / Planar Array"
+                  },
+                  {
+                    "id": "iff_ssr",
+                    "name": "IFF / SSR Antenna"
+                  },
+                  {
+                    "id": "slb",
+                    "name": "Side Lobe Blanking Antenna"
+                  }
+                ]
+              },
+              {
+                "id": "asg",
+                "name": "Antenna Spine Group"
+              },
+              {
+                "id": "pedestal",
+                "name": "Pedestal"
+              },
+              {
+                "id": "rjsra",
+                "name": "Rotary Joint and Slip Ring Assembly"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+
+  "subsystems": {
+    "pcr": {
+      "id": "pcr",
+      "name": "Process and Control Rack",
+      "short_name": "PCR",
+      "location": "Below Deck",
+
+      "summary": "Responsible for synthesis of signals before transmission and processing of data obtained after reception.",
+
+      "purpose": [
+        "Generate radar transmission-related signals",
+        "Coordinate radar units",
+        "Process received radar signals",
+        "Support radar data extraction and processing"
+      ],
+
+      "components": [
+        {
+          "id": "scg",
+          "name": "Synthesis and Control Group",
+          "short_name": "SCG",
+          "function": "Generates radar waveforms, timing and synchronization signals and coordinates radar elements."
+        },
+        {
+          "id": "rpg",
+          "name": "Receiver and Processing Group",
+          "short_name": "RPG",
+          "function": "Performs back-end reception, radar data extraction and radar processing."
+        },
+        {
+          "id": "ecmr",
+          "name": "Electronic Counter Measure Receiver",
+          "function": "Supports analysis associated with least-jammed-frequency operation."
+        }
+      ],
+
+      "inputs": [
+        "Received RF channels",
+        "Control configuration",
+        "Timing and synchronization information"
+      ],
+
+      "outputs": [
+        "TX/Test signals",
+        "Radar data",
+        "Control and status information"
+      ],
+
+      "connected_to": [
+        "aag",
+        "cpr",
+        "tcu"
+      ],
+
+      "signal_flow": {
+        "receive": [
+          "RF reception",
+          "Analog processing",
+          "STC attenuation",
+          "Frequency down-conversion",
+          "Filtering",
+          "Digitization",
+          "Demodulation",
+          "Digital signal processing",
+          "Radar data extraction",
+          "Radar processing"
+        ]
+      },
+
+      "bite": {
+        "supported": true
+      },
+
+      "keywords": [
+        "PCR",
+        "Process and Control Rack",
+        "SCG",
+        "RPG",
+        "radar processing",
+        "signal processing"
+      ]
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "voice": "Microsoft Kalpana - Hindi (India)",
+  "segments": [
+    {
+      "language": "en",
+      "text": "FSU Global Failure."
+    },
+    {
+      "language": "hi",
+      "text": "स्टेप एक। एस सी जी या पी सी आर कैबिनेट को ध्यान से जाँचें।"
+    },
+    {
+      "language": "hi",
+      "text": "स्टेप दो।"
+    },
+    {
+      "language": "en",
+      "text": "Remove and re-insert ECBU, LOSU, and Frequency Synthesizer Unit after cleaning with a lint-free cloth."
+    },
+    {
+      "language": "hi",
+      "text": "स्टेप तीन। अगर क्रिटिकल बाइट फेलियर ठीक नहीं होता है, तो"
+    },
+    {
+      "language": "en",
+      "text": "contact OEM for further debugging."
+    }
+  ]
+}

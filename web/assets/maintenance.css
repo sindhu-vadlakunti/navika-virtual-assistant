@@ -1,0 +1,99 @@
+/* NAVIKA Maintenance page layout. The shared page shell and components
+   (header, buttons, summary cards, toolbar, chips, side panel, toast) are in
+   work-pages.css; this file holds the task list and the task details. Scoped
+   to #maintenance-screen and the details panel, which script.js moves to
+   <body>. */
+#maintenance-screen,
+#maintenance-detail-overlay {
+  --mt-cols:minmax(150px,1.1fr) minmax(190px,1.6fr) minmax(160px,1.2fr) minmax(110px,.8fr) 138px 220px;
+  --mt-edge-done:var(--wp-green);
+  --mt-edge-overdue:var(--wp-red);
+  --mt-edge-today:var(--wp-red);
+  --mt-edge-tomorrow:var(--wp-orange);
+  --mt-edge-soon:#e0a312;
+  --mt-edge-later:#6ea2e8;
+}
+
+#maintenance-screen .mt-message { margin:0 0 16px;color:#c0392b;font-size:13px;font-weight:600; }
+#maintenance-screen .mt-message:empty { display:none; }
+#maintenance-screen .mt-tasks { margin-top:18px; }
+#maintenance-screen .mt-selects { display:flex;flex-wrap:wrap;gap:10px; }
+
+/* ---------- Column headings and rows share one grid ---------- */
+#maintenance-screen .mt-head,
+#maintenance-screen .mt-row { display:grid;grid-template-columns:var(--mt-cols);align-items:center;gap:16px; }
+#maintenance-screen .mt-head { padding:12px 20px 12px 24px;border-bottom:1px solid var(--wp-line);background:var(--wp-head-bg);color:var(--wp-label);font-size:10.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase; }
+#maintenance-screen .mt-head span:last-child { text-align:right; }
+
+#maintenance-screen .mt-list { padding-bottom:4px; }
+#maintenance-screen .mt-group + .mt-group .mt-group-head { border-top:1px solid var(--wp-row-line); }
+#maintenance-screen .mt-group--action { --u:var(--mt-edge-overdue); }
+#maintenance-screen .mt-group--week { --u:var(--mt-edge-soon); }
+#maintenance-screen .mt-group--later { --u:var(--mt-edge-later); }
+#maintenance-screen .mt-group--done { --u:var(--mt-edge-done); }
+#maintenance-screen .mt-group-head {
+  display:flex;align-items:center;gap:10px;margin:0;padding:14px 24px 8px;background:#fff;
+  color:var(--wp-ink);font:800 11px/1.2 var(--wp-font);letter-spacing:.14em;text-transform:uppercase;
+}
+#maintenance-screen .mt-group-head i { width:9px;height:9px;border-radius:50%;background:var(--u); }
+#maintenance-screen .mt-group-head em { padding:2px 9px;border-radius:9px;background:var(--wp-tint);color:var(--wp-blue);font-size:11px;font-style:normal;letter-spacing:0; }
+
+#maintenance-screen .mt-rows { margin:0;padding:0;list-style:none; }
+#maintenance-screen .mt-row { position:relative;padding:15px 20px 15px 24px;border-top:1px solid var(--wp-row-line);color:var(--wp-ink);transition:background .15s; }
+#maintenance-screen .mt-row:hover { background:var(--wp-hover-bg); }
+#maintenance-screen .mt-row::before { content:"";position:absolute;left:0;top:10px;bottom:10px;width:4px;border-radius:0 4px 4px 0;background:var(--u); }
+#maintenance-screen .mt-row--done { --u:var(--mt-edge-done);background:#fafffc; }
+#maintenance-screen .mt-row--overdue { --u:var(--mt-edge-overdue); }
+#maintenance-screen .mt-row--today { --u:var(--mt-edge-today); }
+#maintenance-screen .mt-row--tomorrow { --u:var(--mt-edge-tomorrow); }
+#maintenance-screen .mt-row--soon { --u:var(--mt-edge-soon); }
+#maintenance-screen .mt-row--later { --u:var(--mt-edge-later); }
+#maintenance-screen .mt-row > * { min-width:0; }
+
+#maintenance-screen .mt-mach { display:flex;align-items:center;gap:12px;color:var(--wp-muted);font-size:12px;line-height:1.4; }
+#maintenance-screen .mt-code { display:grid;place-items:center;flex:none;min-width:46px;height:46px;padding:0 6px;border-radius:13px;background:linear-gradient(135deg,#e4f0ff,#cfe3ff);color:var(--wp-blue);font-size:12.5px;font-weight:800;letter-spacing:.03em; }
+#maintenance-screen .mt-task b { display:block;font-size:14px;font-weight:700;line-height:1.35; }
+#maintenance-screen .mt-cycle { display:inline-block;margin-top:5px;padding:3px 9px;border-radius:8px;background:var(--wp-tint);color:var(--wp-blue);font-size:10.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase; }
+#maintenance-screen .mt-tools { display:-webkit-box;margin-top:5px;overflow:hidden;color:var(--wp-muted);font-size:12px;line-height:1.4;-webkit-line-clamp:2;-webkit-box-orient:vertical; }
+#maintenance-screen .mt-due b,
+#maintenance-screen .mt-last b { display:block;font-size:13.5px;font-weight:700; }
+#maintenance-screen .mt-last b { font-size:13px; }
+#maintenance-screen .mt-due small,
+#maintenance-screen .mt-last small { display:block;margin-top:3px;color:var(--wp-muted);font-size:12px; }
+#maintenance-screen .mt-missed { display:inline-flex;align-items:center;gap:6px;margin-top:6px;padding:4px 9px;border-radius:8px;background:#fff4e2;color:#b45f06;font-size:11px;font-weight:700;cursor:help; }
+#maintenance-screen .mt-missed svg { flex:none;width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round; }
+#maintenance-screen .mt-status small { display:block;margin-top:7px;color:var(--wp-muted);font-size:11.5px; }
+#maintenance-screen .mt-actions { display:flex;align-items:center;justify-content:flex-end;gap:8px; }
+
+/* ---------- Task details panel ---------- */
+#maintenance-detail-overlay .mt-dl { display:grid;gap:14px;margin-top:20px; }
+#maintenance-detail-overlay .mt-dl > div { padding:14px;border:1px solid var(--wp-line);border-radius:14px;background:var(--wp-head-bg); }
+#maintenance-detail-overlay .mt-dl small { display:block;margin-bottom:6px;color:var(--wp-label);font-size:10.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase; }
+#maintenance-detail-overlay .mt-dl > div > span { color:var(--wp-ink);font-size:14px;font-weight:600;line-height:1.45;overflow-wrap:anywhere; }
+#maintenance-detail-overlay .mt-history { display:grid;gap:6px;max-height:220px;margin:0;padding:0;overflow:auto;list-style:none; }
+#maintenance-detail-overlay .mt-history li { display:flex;justify-content:space-between;gap:10px;color:var(--wp-ink);font-size:13px; }
+#maintenance-detail-overlay .mt-history span { color:var(--wp-muted);text-align:right; }
+#maintenance-detail-overlay .mt-detail-actions { display:grid;gap:10px;margin-top:16px; }
+#maintenance-detail-overlay .mt-detail-actions .wp-btn { width:100%; }
+
+/* ---------- Responsive ---------- */
+/* Laptop widths: narrower columns so all six still fit beside the sidebar. */
+@media (max-width:1400px) {
+  #maintenance-screen,
+  #maintenance-detail-overlay { --mt-cols:minmax(120px,1fr) minmax(160px,1.5fr) minmax(140px,1.1fr) minmax(96px,.8fr) 128px 220px; }
+  #maintenance-screen .mt-head,
+  #maintenance-screen .mt-row { gap:10px;padding-left:20px;padding-right:16px; }
+  #maintenance-screen .mt-mach { gap:10px; }
+}
+/* Below 1180px the column headings hide and each task becomes a stacked card. */
+@media (max-width:1180px) {
+  #maintenance-screen .mt-head { display:none; }
+  #maintenance-screen .mt-row { grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 20px; }
+  #maintenance-screen .mt-actions { grid-column:1/-1;justify-content:flex-start; }
+}
+@media (max-width:640px) {
+  #maintenance-screen .mt-row { grid-template-columns:minmax(0,1fr);padding:15px 16px 15px 20px; }
+  #maintenance-screen .mt-group-head { padding-inline:20px; }
+  #maintenance-screen .mt-selects { flex:1 1 100%; }
+  #maintenance-screen .mt-selects .wp-select { flex:1;min-width:0; }
+}

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Required to open the loopback ServerSocket (NCP/1); without it socket() fails with EACCES. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application>
+
+        <!--
+            Started by the NAVIKA gateway over ADB (`am start -n com.navika.cast/.ConsentActivity`).
+            It only shows the system screen-sharing consent; nothing is captured without consent,
+            and the stream is served only to a client that presents the per-session token.
+            Not noHistory: the consent dialog covers this activity and noHistory could finish it
+            before onActivityResult arrives.
+        -->
+        <activity
+            android:name=".ConsentActivity"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:taskAffinity="com.navika.cast.consent"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+
+        <service
+            android:name=".CastService"
+            android:exported="false"
+            android:foregroundServiceType="mediaProjection" />
+
+    </application>
+
+</manifest>

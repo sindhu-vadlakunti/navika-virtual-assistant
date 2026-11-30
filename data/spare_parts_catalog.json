@@ -1,0 +1,1390 @@
+{
+  "document_title": "3D ASR Complete Tools, STEs, Consumables and Spare Parts Catalog (Verified Final Version)",
+  "source": "3D-ASR Documentation (Brochures, Technical Manuals Parts I-IV, MRLS, Installation Manual, Comprehensive Maintenance Schedule, CBD V1.0)",
+  "total_items_count": 215,
+  "critical_onboard_spares": {
+    "description": "Essential line replaceable units (LRUs), switchgear, and indicators kept onboard for immediate replacement ('O' Level)",
+    "quantity_per_system": 1,
+    "total_line_items": 25,
+    "spares": [
+      {
+        "id": "ONB-001",
+        "item": "TX Power Supply",
+        "part_number": "104100002543",
+        "subsystem": "AAG - Power Amplifier Group",
+        "criticality": "HIGH",
+        "qty": 1,
+        "location": "AAG (1-2-3-2)"
+      },
+      {
+        "id": "ONB-002",
+        "item": "Generic Processor Board – RPG/SCG",
+        "part_number": "104100002575",
+        "subsystem": "PCR - Receiver and Processing Group",
+        "criticality": "HIGH",
+        "qty": 1,
+        "location": "PCR (3-1-1)"
+      },
+      {
+        "id": "ONB-003",
+        "item": "Receiver Control Unit – RPG",
+        "part_number": "104100002576",
+        "subsystem": "PCR - Receiver and Processing Group",
+        "criticality": "HIGH",
+        "qty": 1,
+        "location": "PCR (3-1-2)"
+      },
+      {
+        "id": "ONB-004",
+        "item": "Receiver Unit – RPG",
+        "part_number": "104100002577",
+        "subsystem": "PCR - Receiver and Processing Group",
+        "criticality": "HIGH",
+        "qty": 1,
+        "location": "PCR (3-1-3)"
+      },
+      {
+        "id": "ONB-005",
+        "item": "Digital Synthesizer Card",
+        "part_number": "104100002598",
+        "subsystem": "PCR - Synthesis and Control Group",
+        "criticality": "HIGH",
+        "qty": 1,
+        "location": "PCR (3-2-12)"
+      },
+      {
+        "id": "ONB-006",
+        "item": "Power Supply Assembly RPG/SCG",
+        "part_number": "104100002586",
+        "subsystem": "PCR - Receiver & Processing Group",
+        "criticality": "HIGH",
+        "qty": 1,
+        "location": "PCR (3-2-13)"
+      },
+      {
+        "id": "ONB-007",
+        "item": "Synchronism and Interface Control Unit",
+        "part_number": "104100002587",
+        "subsystem": "PCR - Synthesis and Control Group",
+        "criticality": "HIGH",
+        "qty": 1,
+        "location": "PCR (3-2-3)"
+      },
+      {
+        "id": "ONB-008",
+        "item": "Equipment Control and BITE Unit",
+        "part_number": "104100002588",
+        "subsystem": "PCR - Synthesis and Control Group",
+        "criticality": "HIGH",
+        "qty": 1,
+        "location": "PCR (3-2-4)"
+      },
+      {
+        "id": "ONB-009",
+        "item": "Frequency Synthesizer Unit",
+        "part_number": "104100002593",
+        "subsystem": "PCR - Synthesis and Control Group",
+        "criticality": "HIGH",
+        "qty": 1,
+        "location": "PCR (3-2-9)"
+      },
+      {
+        "id": "ONB-010",
+        "item": "Switch / Router",
+        "part_number": "104100002602",
+        "subsystem": "CPR - Central Processor Rack",
+        "criticality": "HIGH",
+        "qty": 1,
+        "location": "CPR (4-1)"
+      },
+      {
+        "id": "ONB-011",
+        "item": "Display and Keyboard Assembly",
+        "part_number": "104100002606",
+        "subsystem": "CPR - Central Processor Rack",
+        "criticality": "MEDIUM",
+        "qty": 1,
+        "location": "CPR (4-4)"
+      },
+      {
+        "id": "ONB-012",
+        "item": "Uninterrupted Power Supply (1KVA)",
+        "part_number": "104100002604",
+        "subsystem": "CPR / UPS Group",
+        "criticality": "HIGH",
+        "qty": 1,
+        "location": "CPR (4-3)"
+      },
+      {
+        "id": "ONB-013",
+        "item": "Contactor, 4 Pole, 60A, 440VAC",
+        "part_number": "456500000067",
+        "subsystem": "EDR - Switchgear",
+        "criticality": "MEDIUM",
+        "qty": 1,
+        "location": "EDR Panel"
+      },
+      {
+        "id": "ONB-014",
+        "item": "Contactor, 3 Pole (3NO), 65A, 440VAC",
+        "part_number": "456500000065",
+        "subsystem": "EDR - Switchgear",
+        "criticality": "MEDIUM",
+        "qty": 1,
+        "location": "EDR Panel"
+      },
+      {
+        "id": "ONB-015",
+        "item": "Miniature Circuit Breaker, D-Curve, 4 Pole, 440VAC, 40A",
+        "part_number": "456600000123",
+        "subsystem": "EDR - Circuit Protection",
+        "criticality": "MEDIUM",
+        "qty": 1,
+        "location": "EDR Panel"
+      },
+      {
+        "id": "ONB-016",
+        "item": "Miniature Circuit Breaker, D-Curve, 2 Pole, 240-415VAC, 25A",
+        "part_number": "456600000124",
+        "subsystem": "EDR - Circuit Protection",
+        "criticality": "MEDIUM",
+        "qty": 1,
+        "location": "EDR Panel"
+      },
+      {
+        "id": "ONB-017",
+        "item": "Miniature Circuit Breaker, D-Curve, 2 Pole, 240-415VAC, 40A",
+        "part_number": "456600000125",
+        "subsystem": "EDR - Circuit Protection",
+        "criticality": "MEDIUM",
+        "qty": 1,
+        "location": "EDR Panel"
+      },
+      {
+        "id": "ONB-018",
+        "item": "Miniature Circuit Breaker, D-Curve, 2 Pole, 240-415VAC, 20A",
+        "part_number": "456600000126",
+        "subsystem": "EDR - Circuit Protection",
+        "criticality": "MEDIUM",
+        "qty": 1,
+        "location": "EDR Panel"
+      },
+      {
+        "id": "ONB-019",
+        "item": "Miniature Circuit Breaker, DIN Rail Mount, C-Curve, 2-Pole, 415VAC & 60VDC, 6A",
+        "part_number": "456600000138",
+        "subsystem": "PCR / CPR Rack Protection",
+        "criticality": "MEDIUM",
+        "qty": 1,
+        "location": "Rack Panel"
+      },
+      {
+        "id": "ONB-020",
+        "item": "Miniature Circuit Breaker, C-Curve, 2-Pole, 415 VAC & 60VDC/Pole, 40A",
+        "part_number": "456600000209",
+        "subsystem": "EMCU - Circuit Protection",
+        "criticality": "MEDIUM",
+        "qty": 1,
+        "location": "EMCU Chassis"
+      },
+      {
+        "id": "ONB-021",
+        "item": "Circuit Breaker, 2 Pole, C60H-DC, Current: 50A, Voltage: 500VDC",
+        "part_number": "456610008572",
+        "subsystem": "Installation Material / DC Protection",
+        "criticality": "MEDIUM",
+        "qty": 1,
+        "location": "IM Panel"
+      },
+      {
+        "id": "ONB-022",
+        "item": "LED Indicator, Hyper Bright Red, 220VAC, 3mA",
+        "part_number": "446000001267",
+        "subsystem": "Console / Rack Indicators",
+        "criticality": "LOW",
+        "qty": 1,
+        "location": "Display Panel"
+      },
+      {
+        "id": "ONB-023",
+        "item": "LED Indicator, Hyper Bright Yellow, 220VAC, 3mA",
+        "part_number": "446000001268",
+        "subsystem": "Console / Rack Indicators",
+        "criticality": "LOW",
+        "qty": 1,
+        "location": "Display Panel"
+      },
+      {
+        "id": "ONB-024",
+        "item": "LED Indicator, Hyper Bright Green, 220VAC, 3mA",
+        "part_number": "446000001269",
+        "subsystem": "Console / Rack Indicators",
+        "criticality": "LOW",
+        "qty": 1,
+        "location": "Display Panel"
+      },
+      {
+        "id": "ONB-025",
+        "item": "LED Indicator, Super Bright Blue, 220VAC, 3mA",
+        "part_number": "446000001270",
+        "subsystem": "Console / Rack Indicators",
+        "criticality": "LOW",
+        "qty": 1,
+        "location": "Display Panel"
+      }
+    ]
+  },
+  "special_maintenance_tools": {
+    "description": "Special Mechanical Tools (SMTs) for antenna and pedestal servicing",
+    "total_line_items": 8,
+    "tools": [
+      {
+        "id": "SMT-001",
+        "tool_name": "Pedestal Lifting Elements",
+        "usage": "Lifting and positioning pedestal during installation and maintenance",
+        "safety_note": "Load test to 1.5x capacity required"
+      },
+      {
+        "id": "SMT-002",
+        "tool_name": "Antenna Horizontal Lifting Elements",
+        "usage": "Horizontal lifting of antenna spine assembly",
+        "safety_note": "Never go under suspended load"
+      },
+      {
+        "id": "SMT-003",
+        "tool_name": "Inclined Antenna Lifting Elements",
+        "usage": "Lifting antenna at specified tilt angles during assembly",
+        "safety_note": "Check sling condition before use"
+      },
+      {
+        "id": "SMT-004",
+        "tool_name": "Rotary Joint Extraction Jack",
+        "usage": "Extraction and installation of RJSRA from pedestal",
+        "safety_note": "Ensure proper mechanical alignment before extraction"
+      },
+      {
+        "id": "SMT-005",
+        "tool_name": "Bolt Extractor",
+        "usage": "Removal of seized or damaged tensioner bolts and lug pins",
+        "safety_note": "Use appropriate size sleeve"
+      },
+      {
+        "id": "SMT-006",
+        "tool_name": "Special 32 Key",
+        "usage": "Specialized wrench for interior row RF connectors",
+        "safety_note": "OEM specific tool"
+      },
+      {
+        "id": "SMT-007",
+        "tool_name": "Grease Injector Refilling Kit",
+        "usage": "Refilling grease in pedestal lubrication and bearing system",
+        "grease_type": "SKF LGHP 2 / AeroShell 7 as per technical manual"
+      },
+      {
+        "id": "SMT-008",
+        "tool_name": "Motor/Gearbox Maintenance Kit",
+        "usage": "Servicing and replacement of pedestal motors and variator gearboxes",
+        "includes": "Specialized pullers and alignment fixtures"
+      }
+    ]
+  },
+  "base_and_depot_spares": {
+    "description": "Cataloged spare parts for Base and Depot level maintenance ('B' & 'D' Level)",
+    "total_line_items": 97,
+    "categories": {
+      "antenna_components": {
+        "description": "Antenna array rows, blanking elements, and isolators",
+        "items": [
+          {
+            "item_id": "104100002507",
+            "description": "Antenna Array Rows",
+            "qty": 36
+          },
+          {
+            "item_id": "104100002512",
+            "description": "Sidelobe Blanking Antenna",
+            "qty": 12
+          },
+          {
+            "item_id": "104100002522",
+            "description": "Isolator",
+            "qty": 27
+          },
+          {
+            "item_id": "104100002523",
+            "description": "Phase Trimmer",
+            "qty": 27
+          }
+        ]
+      },
+      "beamforming_units": {
+        "description": "Beamforming network trays and sum/difference modules",
+        "items": [
+          {
+            "item_id": "104100002612",
+            "description": "Dual Beamforming Unit",
+            "qty": 12
+          },
+          {
+            "item_id": "104100002613",
+            "description": "Single Beamforming Unit",
+            "qty": 12
+          },
+          {
+            "item_id": "104100002516",
+            "description": "Row Front-End Sum",
+            "qty": 6
+          },
+          {
+            "item_id": "104100002517",
+            "description": "Row Front-End Diff",
+            "qty": 12
+          }
+        ]
+      },
+      "rf_components": {
+        "description": "RF splitters, combiners, and power distribution modules",
+        "items": [
+          {
+            "item_id": "104100002518",
+            "description": "4-Way RF Combiner",
+            "qty": 14
+          },
+          {
+            "item_id": "104100002520",
+            "description": "4 Way RF Splitter",
+            "qty": 12
+          },
+          {
+            "item_id": "104100002553",
+            "description": "4 Way RF Power Splitter N-SMA",
+            "qty": 6
+          }
+        ]
+      },
+      "transmitter_components": {
+        "description": "Transmitter power amplifiers, drivers, and module interface boards",
+        "items": [
+          {
+            "item_id": "104100002539",
+            "description": "Power Amplifier 1KW L Band",
+            "qty": 14
+          },
+          {
+            "item_id": "104100002543",
+            "description": "TX Power Supply",
+            "qty": 6
+          },
+          {
+            "item_id": "104100002541",
+            "description": "TX Module Interface Board",
+            "qty": 6
+          },
+          {
+            "item_id": "104100002538",
+            "description": "TX Rack",
+            "qty": 6
+          },
+          {
+            "item_id": "104100002542",
+            "description": "PA Front Assy",
+            "qty": 12
+          },
+          {
+            "item_id": "104100002551",
+            "description": "Intermediate Power Amplifier",
+            "qty": 6
+          },
+          {
+            "item_id": "104100002537",
+            "description": "Transmission Module 4KW",
+            "qty": 4
+          },
+          {
+            "item_id": "104100002540",
+            "description": "Power Amplifier PCB",
+            "qty": 16
+          }
+        ]
+      },
+      "control_bite_units": {
+        "description": "Row control, global BITE, and monitoring subassemblies",
+        "items": [
+          {
+            "item_id": "104100002527",
+            "description": "Row Control and BITE Unit",
+            "qty": 12
+          },
+          {
+            "item_id": "104100002529",
+            "description": "RCBU Control & Power Assembly",
+            "qty": 18
+          },
+          {
+            "item_id": "104100002530",
+            "description": "Row Control and BITE Unit with Loads",
+            "qty": 6
+          },
+          {
+            "item_id": "104100002547",
+            "description": "Global Control and BITE Unit",
+            "qty": 6
+          },
+          {
+            "item_id": "104100002528",
+            "description": "RCBU Connector Board",
+            "qty": 14
+          },
+          {
+            "item_id": "104100002531",
+            "description": "RCBLU Connector Board",
+            "qty": 2
+          }
+        ]
+      },
+      "signal_distribution": {
+        "description": "Channel combination, monitoring, and front-end assemblies",
+        "items": [
+          {
+            "item_id": "104100002548",
+            "description": "Channel Combination and Amplification Unit",
+            "qty": 12
+          },
+          {
+            "item_id": "104100002549",
+            "description": "SLB Amplification and Monitoring Unit",
+            "qty": 6
+          },
+          {
+            "item_id": "104100002550",
+            "description": "RF Distribution and Monitoring Unit",
+            "qty": 6
+          },
+          {
+            "item_id": "104100002535",
+            "description": "SLB Front-End Assy",
+            "qty": 6
+          }
+        ]
+      },
+      "power_supplies": {
+        "description": "DC power supply modules for below and above deck equipment",
+        "items": [
+          {
+            "item_id": "104100002555",
+            "description": "24V Power Supply Assembly",
+            "qty": 6
+          },
+          {
+            "item_id": "104100002556",
+            "description": "-65V Power Supply Assembly",
+            "qty": 6
+          },
+          {
+            "item_id": "104100002552",
+            "description": "SDR Power Supply Assy",
+            "qty": 12
+          },
+          {
+            "item_id": "104100002586",
+            "description": "Power Supply Assy RPG/SCG",
+            "qty": 14
+          }
+        ]
+      },
+      "environmental_control": {
+        "description": "Air pressurization, temperature/humidity sensors, heaters, and smoke detectors",
+        "items": [
+          {
+            "item_id": "104100002564",
+            "description": "Air Drying and Pressurizing Unit",
+            "qty": 6
+          },
+          {
+            "item_id": "104100003843",
+            "description": "Temperature and Humidity Sensor Board",
+            "qty": 7
+          },
+          {
+            "item_id": "104100002560",
+            "description": "Remote Thermostat 20/+60°C MOD KP",
+            "qty": 8
+          },
+          {
+            "item_id": "104100002561",
+            "description": "Remote Thermostat -5/+20°C MOD KP",
+            "qty": 8
+          },
+          {
+            "item_id": "104100002562",
+            "description": "Optical Smoke Detector 9/33V Series 65LED",
+            "qty": 8
+          },
+          {
+            "item_id": "104100002563",
+            "description": "Power Distribution Panel",
+            "qty": 6
+          },
+          {
+            "item_id": "474000000496",
+            "description": "Anti-Condensation Fan Heater",
+            "qty": 8
+          }
+        ]
+      },
+      "mechanical_assemblies": {
+        "description": "Rotary joint, slip ring, turning control, and motor variator drives",
+        "items": [
+          {
+            "item_id": "104100002567",
+            "description": "Rotary Joint and Slip Ring Assembly",
+            "qty": 6
+          },
+          {
+            "item_id": "104100002569",
+            "description": "Turning Control Unit",
+            "qty": 7
+          },
+          {
+            "item_id": "104100002570",
+            "description": "TCU Motor Drive (Variator-1)",
+            "qty": 7
+          },
+          {
+            "item_id": "104100002571",
+            "description": "TCU Motor Drive (Variator-2)",
+            "qty": 7
+          }
+        ]
+      },
+      "receiver_processor_group": {
+        "description": "Processor boards, receiver units, LO distribution, and STC cards",
+        "items": [
+          {
+            "item_id": "104100002575",
+            "description": "Generic Processor Board – RPG/SCG",
+            "qty": 31
+          },
+          {
+            "item_id": "104100002576",
+            "description": "Receiver Control Unit – RPG",
+            "qty": 8
+          },
+          {
+            "item_id": "104100002577",
+            "description": "Receiver Unit – RPG",
+            "qty": 12
+          },
+          {
+            "item_id": "104100002578",
+            "description": "Local Oscillators Distribution Unit - RPG",
+            "qty": 12
+          },
+          {
+            "item_id": "104100002579",
+            "description": "STC Unit - RPG",
+            "qty": 12
+          },
+          {
+            "item_id": "104100002580",
+            "description": "Digital Receiver Card",
+            "qty": 10
+          }
+        ]
+      },
+      "synthesis_control_group": {
+        "description": "Synthesizers, local oscillators, frequency up-converters, and control modules",
+        "items": [
+          {
+            "item_id": "104100002587",
+            "description": "Synchronism and Interface Control Unit",
+            "qty": 6
+          },
+          {
+            "item_id": "104100002588",
+            "description": "Equipment Control and BITE Unit",
+            "qty": 6
+          },
+          {
+            "item_id": "104100002589",
+            "description": "Intermediate Frequency Adaptation Unit",
+            "qty": 12
+          },
+          {
+            "item_id": "104100002590",
+            "description": "Frequency Up-Conversion Unit",
+            "qty": 12
+          },
+          {
+            "item_id": "104100002591",
+            "description": "Radio Frequency Output Unit",
+            "qty": 12
+          },
+          {
+            "item_id": "104100002592",
+            "description": "Local Oscillator Unit",
+            "qty": 12
+          },
+          {
+            "item_id": "104100002598",
+            "description": "Digital Synthesizer Card",
+            "qty": 7
+          },
+          {
+            "item_id": "104100002593",
+            "description": "Frequency Synthesizer Unit",
+            "qty": 6
+          },
+          {
+            "item_id": "104100002584",
+            "description": "Turning Signal Unit",
+            "qty": 12
+          },
+          {
+            "item_id": "104100002595",
+            "description": "ECMR Process Communication Control Module",
+            "qty": 12
+          },
+          {
+            "item_id": "104100002594",
+            "description": "RF ECMR Adaptation Distribution Module",
+            "qty": 12
+          },
+          {
+            "item_id": "104100002596",
+            "description": "ECMR Communication Control Module",
+            "qty": 12
+          },
+          {
+            "item_id": "104100002597",
+            "description": "ECMR Process Acquisition PMC Board",
+            "qty": 12
+          }
+        ]
+      },
+      "central_processor": {
+        "description": "Central processor rack, network routers, and processing units",
+        "items": [
+          {
+            "item_id": "104100002602",
+            "description": "Switch / Router",
+            "qty": 7
+          },
+          {
+            "item_id": "104100002601",
+            "description": "Central Processor Rack",
+            "qty": 8
+          },
+          {
+            "item_id": "104100002606",
+            "description": "Display & Keyboard Assembly",
+            "qty": 8
+          },
+          {
+            "item_id": "104100002604",
+            "description": "Uninterrupted Power Supply – 1KVA",
+            "qty": 9
+          },
+          {
+            "item_id": "104100002605",
+            "description": "Processing Unit",
+            "qty": 14
+          }
+        ]
+      },
+      "engineering_console": {
+        "description": "Rugged monitors, MFC PCs, video converters, and interface cards",
+        "items": [
+          {
+            "item_id": "458800001099",
+            "description": "24\" Rugged Monitor",
+            "qty": 6
+          },
+          {
+            "item_id": "458800001100",
+            "description": "MFC PC Assembly",
+            "qty": 6
+          },
+          {
+            "item_id": "458800001098",
+            "description": "Digital to Analog Video Convertor",
+            "qty": 6
+          },
+          {
+            "item_id": "470000000438",
+            "description": "MFC Power ON/OFF Toggle Switch",
+            "qty": 20
+          },
+          {
+            "item_id": "104100003851",
+            "description": "Keyboard and Trackball",
+            "qty": 10
+          },
+          {
+            "item_id": "458800001101",
+            "description": "NIU PC Assembly",
+            "qty": 6
+          },
+          {
+            "item_id": "446000001549",
+            "description": "8 Channel Serial Interface Card",
+            "qty": 6
+          },
+          {
+            "item_id": "458800001104",
+            "description": "Analog Signal Distribution Board",
+            "qty": 6
+          },
+          {
+            "item_id": "458700000276",
+            "description": "16 Port Ethernet Switch",
+            "qty": 6
+          }
+        ]
+      },
+      "power_units": {
+        "description": "Power adaptation units, 7KVA UPS assemblies, transformers, and switches",
+        "items": [
+          {
+            "item_id": "458800001029",
+            "description": "Power Adaptation Unit (PAU)",
+            "qty": 8
+          },
+          {
+            "item_id": "470000000440",
+            "description": "PAU Rotary Switch",
+            "qty": 8
+          },
+          {
+            "item_id": "456600000208",
+            "description": "PAU Circuit Breaker",
+            "qty": 8
+          },
+          {
+            "item_id": "458800001112",
+            "description": "7KVA UPS Assembly",
+            "qty": 6
+          },
+          {
+            "item_id": "104100003848",
+            "description": "7KVA UPS Power Board PCB",
+            "qty": 16
+          },
+          {
+            "item_id": "104100003849",
+            "description": "7KVA UPS Control Board PCB",
+            "qty": 16
+          },
+          {
+            "item_id": "495000000677",
+            "description": "Isolation Transformer",
+            "qty": 12
+          },
+          {
+            "item_id": "470000000437",
+            "description": "UPS Safety Switch",
+            "qty": 8
+          },
+          {
+            "item_id": "457500000208",
+            "description": "Battery for UPS (12V/26AH)",
+            "qty": 6
+          }
+        ]
+      },
+      "sensors_switches": {
+        "description": "Sensors, limit switches, proximity switches, and status lamps",
+        "items": [
+          {
+            "item_id": "457600000598",
+            "description": "Level Sensor",
+            "qty": 6
+          },
+          {
+            "item_id": "102200000432",
+            "description": "Proximity Switches",
+            "qty": 14
+          },
+          {
+            "item_id": "102200000433",
+            "description": "Mini Compact Limit Switches IP67",
+            "qty": 14
+          },
+          {
+            "item_id": "102200000434",
+            "description": "Diffused Lamp",
+            "qty": 14
+          },
+          {
+            "item_id": "104100003854",
+            "description": "Hooter",
+            "qty": 6
+          }
+        ]
+      },
+      "miscellaneous": {
+        "description": "Auxiliary communication boards, power distribution, and fans",
+        "items": [
+          {
+            "item_id": "104100003850",
+            "description": "Power Distribution System 24VDC, 150W",
+            "qty": 6
+          },
+          {
+            "item_id": "104100003852",
+            "description": "SMPS for NIU-PC",
+            "qty": 6
+          },
+          {
+            "item_id": "451500000173",
+            "description": "EMI EMC Filter",
+            "qty": 6
+          },
+          {
+            "item_id": "474000000497",
+            "description": "Fan for EC",
+            "qty": 6
+          },
+          {
+            "item_id": "104100002611",
+            "description": "PMC Starlink Communication Board",
+            "qty": 6
+          },
+          {
+            "item_id": "104100003844",
+            "description": "PMC LAN Switch Board",
+            "qty": 7
+          }
+        ]
+      }
+    }
+  },
+  "maintenance_installation_and_workshop_tools": {
+    "description": "General workshop tools, electrical meters, torque spanners, and crimping tools referenced in Technical Manuals, CMS, and Installation Manual",
+    "total_line_items": 42,
+    "tools": [
+      {
+        "id": "TL-001",
+        "tool_name": "Crimping and Removal Tool for Signal Contacts",
+        "spec_reference": "Harting 09 99 000 0501 (AWG 28-18) / Die 0502 / Inner Ferrule 0507",
+        "usage": "Crimping signal and co-axial inner contacts"
+      },
+      {
+        "id": "TL-002",
+        "tool_name": "Crimping and Removal Tool for Power Contacts",
+        "spec_reference": "Harting 09 99 000 0509 (AWG 20-8) / Die 0504",
+        "usage": "Crimping heavy power contacts"
+      },
+      {
+        "id": "TL-003",
+        "tool_name": "Insertion / Extraction Tool for Signal Contacts",
+        "spec_reference": "Harting Standard Insertion Tool",
+        "usage": "Inserting and extracting signal pin contacts"
+      },
+      {
+        "id": "TL-004",
+        "tool_name": "Insertion / Extraction Tool for Co-Axial, Power & HV Contacts",
+        "spec_reference": "Harting 09 99 000 0512",
+        "usage": "Extracting power and high-voltage contacts"
+      },
+      {
+        "id": "TL-005",
+        "tool_name": "Terminal Crimper for R58 Connectors",
+        "spec_reference": "R58 Connector Crimping Machine",
+        "usage": "Crimping R58 RF coaxial connectors"
+      },
+      {
+        "id": "TL-006",
+        "tool_name": "Digital Multimeter",
+        "spec_reference": "Fluke Model 179 / Fluke 117 True RMS Multimeter",
+        "usage": "Voltage, current, and resistance measurement"
+      },
+      {
+        "id": "TL-007",
+        "tool_name": "Digital Clamp Meter AC/DC",
+        "spec_reference": "Amprobe ACDC-400",
+        "usage": "Non-contact current measurement"
+      },
+      {
+        "id": "TL-008",
+        "tool_name": "Digital Insulation Tester",
+        "spec_reference": "Megger MIT220EN",
+        "usage": "High-voltage insulation resistance testing"
+      },
+      {
+        "id": "TL-009",
+        "tool_name": "Digital Earth Resistance Tester",
+        "spec_reference": "Peakmeter / Megger Earth Tester",
+        "usage": "Grounding and earthing bond verification"
+      },
+      {
+        "id": "TL-010",
+        "tool_name": "Phase Measurement Meter",
+        "spec_reference": "Fluke Phase Rotation Indicator",
+        "usage": "Verification of 3-phase AC power sequence"
+      },
+      {
+        "id": "TL-011",
+        "tool_name": "Network Cable Analyzer",
+        "spec_reference": "Fluke DSX-600 Cable Analyzer",
+        "usage": "Ethernet and LAN cable performance testing"
+      },
+      {
+        "id": "TL-012",
+        "tool_name": "32 mm Special Adapter Torque Wrench",
+        "spec_reference": "Spinner BN 238727",
+        "usage": "Torque tightening of RF connector adapters"
+      },
+      {
+        "id": "TL-013",
+        "tool_name": "Torque Wrench SMA (1 Nm)",
+        "spec_reference": "Huber Suhner 74Z-0-0-21",
+        "usage": "Precise 1 Nm torqueing of SMA coaxial connectors"
+      },
+      {
+        "id": "TL-014",
+        "tool_name": "Torque Wrench Set (2-20 Nm)",
+        "spec_reference": "Palmera Model 02000200",
+        "usage": "Precision low-torque mechanical fasteners"
+      },
+      {
+        "id": "TL-015",
+        "tool_name": "Torque Wrench Set (8-60 Nm)",
+        "spec_reference": "Palmera Model 02000540",
+        "usage": "Medium-torque mechanical fasteners"
+      },
+      {
+        "id": "TL-016",
+        "tool_name": "Torque Wrench Set (20-200 Nm)",
+        "spec_reference": "Palmera Model 02012000",
+        "usage": "Heavy cabinet and structural mounting bolts"
+      },
+      {
+        "id": "TL-017",
+        "tool_name": "Torque Wrench Set (60-340 Nm)",
+        "spec_reference": "Palmera Model 02003440",
+        "usage": "Pedestal and spine mounting bolts"
+      },
+      {
+        "id": "TL-018",
+        "tool_name": "Torque Wrench Set (160-800 Nm)",
+        "spec_reference": "Bahco 7445-800",
+        "usage": "High-capacity structural flange bolt tightening"
+      },
+      {
+        "id": "TL-019",
+        "tool_name": "Dynamometric Spanners (10Nm, 25Nm, 100Nm)",
+        "spec_reference": "Prime / Wera Dynamometric Set",
+        "usage": "Calibrated torque spanner operations"
+      },
+      {
+        "id": "TL-020",
+        "tool_name": "Spanner 18-inch Heavy Duty",
+        "spec_reference": "18-inch Adjustable Wrench",
+        "usage": "Large mechanical nut and bolt adjustment"
+      },
+      {
+        "id": "TL-021",
+        "tool_name": "T-Handle Hex Key Set (Allen Keys)",
+        "spec_reference": "Taparia TAKM 9 (1.5mm - 10mm)",
+        "usage": "Hex socket head screw adjustment"
+      },
+      {
+        "id": "TL-022",
+        "tool_name": "5-Drawer Tool Box",
+        "spec_reference": "Facom Facom5 Cantilever Box",
+        "usage": "Storage and transport of maintenance hand tools"
+      },
+      {
+        "id": "TL-023",
+        "tool_name": "Electronics Tool Set",
+        "spec_reference": "Facom CM.EL34 / CM.EL33",
+        "usage": "Precision electronic repair pliers, tweezers, and drivers"
+      },
+      {
+        "id": "TL-024",
+        "tool_name": "Regulated Dual DC Power Supply (0-32V, 0-10A)",
+        "spec_reference": "Benchtop DC Power Supply",
+        "usage": "DC voltage injection and bench testing"
+      },
+      {
+        "id": "TL-025",
+        "tool_name": "Triple DC Power Supply",
+        "spec_reference": "Promax FA-665",
+        "usage": "Multi-rail DC supply for PCB repair"
+      },
+      {
+        "id": "TL-026",
+        "tool_name": "Temperature-Controlled Soldering Station",
+        "spec_reference": "Bakon SBK936D (+60W ESD Safe)",
+        "usage": "Precision component soldering"
+      },
+      {
+        "id": "TL-027",
+        "tool_name": "Soldering Iron 25W 230VAC",
+        "spec_reference": "Soldron 25 / S125A",
+        "usage": "Portable wire and terminal soldering"
+      },
+      {
+        "id": "TL-028",
+        "tool_name": "Desoldering Vacuum Pump",
+        "spec_reference": "Weller 7874B Manual Pump",
+        "usage": "Solder removal during component rework"
+      },
+      {
+        "id": "TL-029",
+        "tool_name": "Hot Wire Stripper (240V)",
+        "spec_reference": "Thermal Wire Stripper",
+        "usage": "Stripping high-temperature PTFE wire insulation"
+      },
+      {
+        "id": "TL-030",
+        "tool_name": "Inspection Hand Lamp Assembly",
+        "spec_reference": "24V / 230V Inspection Lamp",
+        "usage": "Illumination of rack interiors and pedestal compartments"
+      },
+      {
+        "id": "TL-031",
+        "tool_name": "Power Distribution Unit (6-Socket Spike Guard)",
+        "spec_reference": "Anchor 22579 Universal Socket Shutter",
+        "usage": "Surge-protected power supply for test instruments"
+      },
+      {
+        "id": "TL-032",
+        "tool_name": "Bench Vice (Size 4.5 inch)",
+        "spec_reference": "Heavy-Duty Workshop Vice",
+        "usage": "Mechanical clamping for repair and modification"
+      },
+      {
+        "id": "TL-033",
+        "tool_name": "Dry Vacuum Cleaner",
+        "spec_reference": "Eureka Forbes Euroclean Bravo",
+        "usage": "Dust and debris extraction from electronic cabinets"
+      },
+      {
+        "id": "TL-034",
+        "tool_name": "Grease Hand Pump Filler",
+        "spec_reference": "Enerpac Model 141 (1/4\" Nozzle)",
+        "usage": "High-pressure grease transfer to pedestal nipples"
+      },
+      {
+        "id": "TL-035",
+        "tool_name": "Air Compressor / Mini Compressor",
+        "spec_reference": "Fenix Mini Compressor / Industrial Air Compressor",
+        "usage": "Pneumatic pressure supply for ADPU and cleaning"
+      },
+      {
+        "id": "TL-036",
+        "tool_name": "Roller Platform with Wheels",
+        "spec_reference": "Heavy Machinery Moving Dolly",
+        "usage": "Transport of PCR, CPR, and EDR racks"
+      },
+      {
+        "id": "TL-037",
+        "tool_name": "Crowbar",
+        "spec_reference": "Steel Pry Bar",
+        "usage": "Positioning heavy equipment bases during installation"
+      },
+      {
+        "id": "TL-038",
+        "tool_name": "Cordless Rotary Hammer Drill Kit",
+        "spec_reference": "Bosch Hammer 18V Cordless Drill",
+        "usage": "Concrete and deck mounting hole drilling"
+      },
+      {
+        "id": "TL-039",
+        "tool_name": "Screwdriver Bit & Socket Set",
+        "spec_reference": "Bosch Professional Bit Box",
+        "usage": "Multi-drive fast fastener installation"
+      },
+      {
+        "id": "TL-040",
+        "tool_name": "Ratchet Tie-Down Straps",
+        "spec_reference": "Cargo Securing Strap Set",
+        "usage": "Securing heavy equipment during sea transit and installation"
+      },
+      {
+        "id": "TL-041",
+        "tool_name": "Crowns with Spindle Set",
+        "spec_reference": "Special Spindle Cutter Tool",
+        "usage": "Gasket channel and flange surface preparation"
+      },
+      {
+        "id": "TL-042",
+        "tool_name": "General Mechanical Tool Set",
+        "spec_reference": "Stanley / Bahco Mechanics Set",
+        "usage": "Hammers, nylon hammers, screwdrivers, pliers, and scissors"
+      }
+    ]
+  },
+  "repair_facility_stes_and_ate": {
+    "description": "Special Test Equipment (STEs), Test Jigs, and Automatic Test Equipment (ATE) for 'I' and 'D' Level Repair Facilities in Dockyards",
+    "total_line_items": 17,
+    "test_equipment": [
+      {
+        "id": "STE-001",
+        "equipment_name": "Energy Distribution Rack (EDR) Test Jig",
+        "spec_reference": "Part No: 458800001227 / WO: 175747",
+        "function": "Functional testing of EDR unit under test (UUT) with circular connectors and toggle switches"
+      },
+      {
+        "id": "STE-002",
+        "equipment_name": "Process and Control Rack (PCR) Test Bench",
+        "spec_reference": "Custom Dedicated PCR Test Bench",
+        "function": "Module-level testing of RPG and SCG receiver cards"
+      },
+      {
+        "id": "STE-003",
+        "equipment_name": "Antenna Spine Group (ASG) Test Bench",
+        "spec_reference": "Custom ASG RF Test Setup",
+        "function": "Testing of beamforming trays, TR modules, and RCBU cards"
+      },
+      {
+        "id": "STE-004",
+        "equipment_name": "Power Adaptation Unit (PAU) Test Setup",
+        "spec_reference": "PAU Type-I & Type-II Test Bench",
+        "function": "High-current load testing and circuit breaker verification"
+      },
+      {
+        "id": "STE-005",
+        "equipment_name": "Uninterrupted Power Supply (UPS) Test Bench",
+        "spec_reference": "7KVA UPS Load Test Setup",
+        "function": "Battery discharge and inverter efficiency testing"
+      },
+      {
+        "id": "STE-006",
+        "equipment_name": "42U Server Rack System (600x1000)",
+        "spec_reference": "Depot ATE Rack Housing",
+        "function": "Enclosure for automated test equipment instruments"
+      },
+      {
+        "id": "STE-007",
+        "equipment_name": "PXI-1044 14-Slot 3U Chassis",
+        "spec_reference": "Universal AC Power Supply Chassis",
+        "function": "PXI bus instrument container for automated RF testing"
+      },
+      {
+        "id": "STE-008",
+        "equipment_name": "Tektronix TDS3054B Digital Oscilloscope",
+        "spec_reference": "4-Channel 500 MHz Oscilloscope",
+        "function": "Waveform analysis and pulse timing measurement"
+      },
+      {
+        "id": "STE-009",
+        "equipment_name": "Agilent E4419B Peak & Mean Power Analyzer",
+        "spec_reference": "Dual-Channel Power Meter",
+        "function": "RF peak transmitter power measurement"
+      },
+      {
+        "id": "STE-010",
+        "equipment_name": "Agilent 8481A Power Sensor (10MHz-18GHz)",
+        "spec_reference": "Coaxial Power Sensor Head",
+        "function": "Precision RF power sensing for L-Band signals"
+      },
+      {
+        "id": "STE-011",
+        "equipment_name": "Agilent E4420B RF Signal Generator",
+        "spec_reference": "Synthesized CW & Modulated Signal Source",
+        "function": "RF signal injection for receiver sensitivity testing"
+      },
+      {
+        "id": "STE-012",
+        "equipment_name": "Agilent E7405A EMC Spectrum Analyzer (9kHz)",
+        "spec_reference": "EMC / RF Spectrum Analyzer",
+        "function": "Spurious emission and harmonic distortion analysis"
+      },
+      {
+        "id": "STE-013",
+        "equipment_name": "Agilent N5230A PNA Series Network Analyzer",
+        "spec_reference": "Vector Network Analyzer",
+        "function": "S-parameter measurement of RF splitters and combiners"
+      },
+      {
+        "id": "STE-014",
+        "equipment_name": "Agilent USB / GPIB Interface Controller",
+        "spec_reference": "Instrument Control Interface",
+        "function": "Computer control of laboratory test instruments"
+      },
+      {
+        "id": "STE-015",
+        "equipment_name": "Power Cord 240V 10A Euro Right Angle",
+        "spec_reference": "Heavy Duty ATE Mains Cable",
+        "function": "AC mains connection for ATE rack"
+      },
+      {
+        "id": "STE-016",
+        "equipment_name": "ATE Test Harnesses & Mating Cables Set",
+        "spec_reference": "Dockyard Repair Facility Harness Set",
+        "function": "Interface cables connecting ATE to radar LRUs"
+      },
+      {
+        "id": "STE-017",
+        "equipment_name": "PC Workstation (Windows OS)",
+        "spec_reference": "Industrial Control Computer",
+        "function": "Automated test script execution and data logging"
+      }
+    ]
+  },
+  "consumables_and_safety_gear": {
+    "description": "Maintenance chemicals, sealants, lubricants, cleaning supplies, and personal protective equipment (PPE)",
+    "total_line_items": 26,
+    "items": [
+      {
+        "id": "CON-001",
+        "item_name": "MG Chemicals 8461 White Lithium Grease Set",
+        "category": "Lubricants",
+        "purpose": "Corrosion protection and lubrication of mechanical joints"
+      },
+      {
+        "id": "CON-002",
+        "item_name": "SKF LGHP 2/1 High Temp Polyurea Bearing Grease (1 Kg / 20 Kg)",
+        "category": "Lubricants",
+        "purpose": "Pedestal main bearing lubrication"
+      },
+      {
+        "id": "CON-003",
+        "item_name": "AeroShell Grease 7 Synthetic Grease (MIL-PRF-23827)",
+        "category": "Lubricants",
+        "purpose": "High-performance airframe and antenna pivot lubrication"
+      },
+      {
+        "id": "CON-004",
+        "item_name": "TS-21 / WD-40 Corrosion Protection Spray",
+        "category": "Corrosion Inhibitors",
+        "purpose": "Moisture displacement and corrosion prevention on exposed fasteners"
+      },
+      {
+        "id": "CON-005",
+        "item_name": "Trichloroethylene Solvent (500 ml bottle)",
+        "category": "Chemical Solvents",
+        "purpose": "Degreasing mechanical parts and RF flange surfaces"
+      },
+      {
+        "id": "CON-006",
+        "item_name": "CERO 99% Pure Isopropyl Alcohol (250 ml / 1 L)",
+        "category": "Chemical Solvents",
+        "purpose": "Cleaning optical sensors, slip rings, and PCB contacts"
+      },
+      {
+        "id": "CON-007",
+        "item_name": "SikaFlex 221 Polyurethane Adhesive Sealant (Black)",
+        "category": "Adhesives & Sealants",
+        "purpose": "Weatherproof sealing of rack entries and antenna seams"
+      },
+      {
+        "id": "CON-008",
+        "item_name": "SikaFlex 222 UV Resistant Sealant",
+        "category": "Adhesives & Sealants",
+        "purpose": "UV-exposed above-deck sealant applications"
+      },
+      {
+        "id": "CON-009",
+        "item_name": "Loctite AA 330 Multibond Structural Adhesive Kit",
+        "category": "Adhesives & Sealants",
+        "purpose": "High-strength bonding of metal and composite brackets"
+      },
+      {
+        "id": "CON-010",
+        "item_name": "Tecknit 881337 Electromagnetic Shielding Gasket",
+        "category": "EM Shielding",
+        "purpose": "RF enclosure joint sealing for EMI/EMC compliance"
+      },
+      {
+        "id": "CON-011",
+        "item_name": "Kester 22 Gauge Solder Wire 60/40 Tin/Lead (24-6040-0026)",
+        "category": "Soldering Consumables",
+        "purpose": "Rework and wire termination soldering"
+      },
+      {
+        "id": "CON-012",
+        "item_name": "SAFRAN 23093-1300 Cleaning Brushes (12 mm & 230 mm)",
+        "category": "Cleaning Supplies",
+        "purpose": "Dusting and cleaning intricate electronic chassis"
+      },
+      {
+        "id": "CON-013",
+        "item_name": "Hermes Sandpaper WS Flex 16 (P1200)",
+        "category": "Abrasives",
+        "purpose": "Surface smoothing and oxide removal from grounding pads"
+      },
+      {
+        "id": "CON-014",
+        "item_name": "Kimberly-Clark Heavy Duty Soft Low-Linting Cloths (KIM9523866H)",
+        "category": "Cleaning Supplies",
+        "purpose": "Lint-free wiping of waveguides, lenses, and monitors"
+      },
+      {
+        "id": "CON-015",
+        "item_name": "Kitchen Paper Towels / Industrial Paper Wipes",
+        "category": "Cleaning Supplies",
+        "purpose": "General workshop oil and grease cleanup"
+      },
+      {
+        "id": "CON-016",
+        "item_name": "Silica Gel Desiccant Packs (1 Kg)",
+        "category": "Desiccants",
+        "purpose": "Moisture absorption inside sealed equipment cabinets"
+      },
+      {
+        "id": "CON-017",
+        "item_name": "Justrite Steel Safety Drip Can",
+        "category": "Workshop Safety",
+        "purpose": "Safe storage and disposal of flammable cleaning solvents"
+      },
+      {
+        "id": "CON-018",
+        "item_name": "Osram Dulux L18W Fluorescent Tubes",
+        "category": "Lighting Spares",
+        "purpose": "Replacement lamps for equipment room and console lighting"
+      },
+      {
+        "id": "CON-019",
+        "item_name": "Lindy Anti-Static ESD Kit 43080",
+        "category": "ESD Protection",
+        "purpose": "Workstation ESD mat and grounding lead setup"
+      },
+      {
+        "id": "CON-020",
+        "item_name": "Belkin F8E093 Anti-Static Wristband",
+        "category": "ESD Protection",
+        "purpose": "Personal grounding during handling of sensitive PCB cards"
+      },
+      {
+        "id": "CON-021",
+        "item_name": "Miguel Miranda Mira 20A Dual-Point Safety Harness Set",
+        "category": "Safety Gear",
+        "purpose": "Fall protection during above-deck antenna mast maintenance"
+      },
+      {
+        "id": "CON-022",
+        "item_name": "MSA V-Gard 500 Industrial Safety Helmets",
+        "category": "Safety Gear",
+        "purpose": "Head protection during overhead crane and mast operations"
+      },
+      {
+        "id": "CON-023",
+        "item_name": "Climax Safety Security Glasses",
+        "category": "Safety Gear",
+        "purpose": "Eye protection against chemical splashes and metal debris"
+      },
+      {
+        "id": "CON-024",
+        "item_name": "Lawson Products KT11026 Nitrile Protective Gloves",
+        "category": "Safety Gear",
+        "purpose": "Hand protection during handling of greases and solvents"
+      },
+      {
+        "id": "CON-025",
+        "item_name": "3M 8810 FFP2 Disposable Respirator Masks",
+        "category": "Safety Gear",
+        "purpose": "Respiratory protection against airborne dust and spray fumes"
+      },
+      {
+        "id": "CON-026",
+        "item_name": "Bosch SOLO851 Maintenance Kit for Smoke Alarm",
+        "category": "Safety Gear",
+        "purpose": "Testing and functional check of optical smoke detectors"
+      }
+    ]
+  }
+}

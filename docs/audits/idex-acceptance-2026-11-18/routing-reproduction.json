@@ -1,0 +1,26 @@
+[
+  {
+    "question": "What is FSU Global Failure?",
+    "routing_mode": "corrective",
+    "fault_id": "fault_001",
+    "animation_trigger": "fault_1"
+  },
+  {
+    "question": "What is TXPS replacement?",
+    "routing_mode": "corrective",
+    "fault_id": "aag_002",
+    "animation_trigger": "fault_3"
+  },
+  {
+    "question": "How do I fix FSU Global Failure?",
+    "routing_mode": "corrective",
+    "fault_id": "fault_001",
+    "animation_trigger": "fault_1"
+  },
+  {
+    "question": "What is QZX-999?",
+    "routing_mode": "informational",
+    "fault_id": null,
+    "animation_trigger": null
+  }
+]

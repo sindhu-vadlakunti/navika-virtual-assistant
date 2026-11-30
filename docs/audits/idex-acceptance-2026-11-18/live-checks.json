@@ -1,0 +1,1383 @@
+{
+  "date": "2026-11-18",
+  "checks": [
+    {
+      "path": "/health",
+      "status": 200,
+      "seconds": 0.03,
+      "expected_status": 200,
+      "passed": true,
+      "keys": [
+        "status",
+        "chunks_in_db",
+        "faults_loaded",
+        "fixed_tts_cache"
+      ],
+      "list_counts": {},
+      "response": {
+        "status": "ok",
+        "chunks_in_db": 12381,
+        "faults_loaded": 203,
+        "fixed_tts_cache": {
+          "english": {
+            "cached": 3,
+            "total": 203
+          },
+          "hindi": {
+            "mode": "live_rani_streaming"
+          }
+        }
+      }
+    },
+    {
+      "path": "/admin/users/list",
+      "status": 401,
+      "seconds": 0.0,
+      "expected_status": 401,
+      "passed": true,
+      "keys": [
+        "detail"
+      ],
+      "list_counts": {}
+    },
+    {
+      "path": "/admin/users/list",
+      "method": "POST",
+      "status": 401,
+      "expected_status": 401,
+      "passed": true
+    },
+    {
+      "path": "/login",
+      "scenario": "invalid nonexistent account",
+      "passed": true
+    },
+    {
+      "path": "/login",
+      "scenario": "valid admin",
+      "passed": true,
+      "role": "admin"
+    },
+    {
+      "path": "/visual/subsystem-details",
+      "scenario": "cookie mutation without Origin denied",
+      "status": 403,
+      "expected_status": 403,
+      "passed": true
+    },
+    {
+      "path": "/reference/subsystems",
+      "status": 200,
+      "seconds": 0.03,
+      "expected_status": 200,
+      "passed": true,
+      "keys": [
+        "success",
+        "subsystems"
+      ],
+      "list_counts": {
+        "subsystems": 11
+      }
+    },
+    {
+      "path": "/reference/tools",
+      "status": 200,
+      "seconds": 0.11,
+      "expected_status": 200,
+      "passed": true,
+      "keys": [
+        "success",
+        "data"
+      ],
+      "list_counts": {}
+    },
+    {
+      "path": "/reference/safety",
+      "status": 200,
+      "seconds": 0.07,
+      "expected_status": 200,
+      "passed": true,
+      "keys": [
+        "success",
+        "data"
+      ],
+      "list_counts": {}
+    },
+    {
+      "path": "/reference/specs",
+      "status": 200,
+      "seconds": 0.05,
+      "expected_status": 200,
+      "passed": true,
+      "keys": [
+        "success",
+        "data"
+      ],
+      "list_counts": {}
+    },
+    {
+      "path": "/reference/spares",
+      "status": 200,
+      "seconds": 0.13,
+      "expected_status": 200,
+      "passed": true,
+      "keys": [
+        "success",
+        "items"
+      ],
+      "list_counts": {
+        "items": 215
+      }
+    },
+    {
+      "path": "/reference/spares/analytics",
+      "status": 200,
+      "seconds": 0.08,
+      "expected_status": 200,
+      "passed": true,
+      "keys": [
+        "success",
+        "by_part",
+        "by_subsystem"
+      ],
+      "list_counts": {
+        "by_part": 6,
+        "by_subsystem": 3
+      }
+    },
+    {
+      "path": "/documents",
+      "status": 200,
+      "seconds": 0.2,
+      "expected_status": 200,
+      "passed": true,
+      "keys": [
+        "success",
+        "files",
+        "allowed_extensions"
+      ],
+      "list_counts": {
+        "files": 22,
+        "allowed_extensions": 16
+      }
+    },
+    {
+      "path": "/maintenance/schedule",
+      "status": 200,
+      "seconds": 0.5,
+      "expected_status": 200,
+      "passed": true,
+      "keys": [
+        "success",
+        "initialized",
+        "baseline_date",
+        "initialized_by",
+        "tasks",
+        "reminders",
+        "critical_reminders",
+        "counts"
+      ],
+      "list_counts": {
+        "tasks": 38,
+        "reminders": 2,
+        "critical_reminders": 16
+      }
+    },
+    {
+      "path": "/visual/subsystem-names",
+      "status": 200,
+      "seconds": 0.04,
+      "expected_status": 200,
+      "passed": true,
+      "keys": [
+        "success",
+        "schema_version",
+        "subsystems"
+      ],
+      "list_counts": {
+        "subsystems": 11
+      }
+    },
+    {
+      "path": "/quest-gateway/status",
+      "status": 200,
+      "seconds": 0.03,
+      "expected_status": 200,
+      "passed": true,
+      "keys": [
+        "success",
+        "state",
+        "cast_state",
+        "connected",
+        "device_id",
+        "device_name",
+        "active_reverse_connections",
+        "fps",
+        "dropped_frames",
+        "diagnostic_code",
+        "diagnostic_message",
+        "adb_source",
+        "external_tools",
+        "last_error",
+        "lastFrameAt",
+        "framesThisSecond",
+        "fpsWindowAt",
+        "reverseConfigured",
+        "adb_server_owned",
+        "desired_connection",
+        "desired_stream",
+        "adb_daemon_detected",
+        "build_id",
+        "cast_clients",
+        "gateway_running",
+        "gateway_port",
+        "navika_cast"
+      ],
+      "list_counts": {
+        "external_tools": 0
+      },
+      "response": {
+        "success": true,
+        "state": "error",
+        "cast_state": "stopped",
+        "connected": false,
+        "device_id": "",
+        "device_name": "",
+        "active_reverse_connections": 0,
+        "fps": 0,
+        "dropped_frames": 0,
+        "diagnostic_code": "adb_bundle_missing",
+        "diagnostic_message": "Offline Android Platform Tools are missing. Add Tools/quest-gateway/bin/adb.exe.",
+        "adb_source": "missing",
+        "external_tools": [],
+        "last_error": "",
+        "lastFrameAt": 0,
+        "framesThisSecond": 0,
+        "fpsWindowAt": 1794974032280,
+        "reverseConfigured": false,
+        "adb_server_owned": false,
+        "desired_connection": true,
+        "desired_stream": false,
+        "adb_daemon_detected": false,
+        "build_id": "2026-11-03-app-install",
+        "cast_clients": 0,
+        "gateway_running": true,
+        "gateway_port": 8765,
+        "navika_cast": {
+          "cast_state": "stopped",
+          "diagnostic_code": "",
+          "diagnostic_message": "Cast is stopped.",
+          "pipeline": "navika-cast",
+          "target": {
+            "width": 1920,
+            "height": 1080,
+            "fps": 30,
+            "bitrate": 12000000,
+            "gopSeconds": 1
+          },
+          "actual": null,
+          "encoder": null,
+          "device": null,
+          "app": null,
+          "session_id": null,
+          "started_at": null,
+          "viewers": 0,
+          "frames": 0,
+          "dropped_frames": 0,
+          "recording": {
+            "active": false
+          },
+          "last_recording": null
+        }
+      }
+    },
+    {
+      "path": "/usb/bridge/status",
+      "status": 200,
+      "seconds": 0.03,
+      "expected_status": 200,
+      "passed": true,
+      "keys": [
+        "success",
+        "state",
+        "cast_state",
+        "connected",
+        "device_id",
+        "device_name",
+        "active_reverse_connections",
+        "fps",
+        "dropped_frames",
+        "diagnostic_code",
+        "diagnostic_message",
+        "adb_source",
+        "external_tools",
+        "last_error",
+        "lastFrameAt",
+        "framesThisSecond",
+        "fpsWindowAt",
+        "reverseConfigured",
+        "adb_server_owned",
+        "desired_connection",
+        "desired_stream",
+        "adb_daemon_detected",
+        "build_id",
+        "cast_clients",
+        "gateway_running",
+        "gateway_port",
+        "navika_cast"
+      ],
+      "list_counts": {
+        "external_tools": 0
+      },
+      "response": {
+        "success": true,
+        "state": "error",
+        "cast_state": "stopped",
+        "connected": false,
+        "device_id": "",
+        "device_name": "",
+        "active_reverse_connections": 0,
+        "fps": 0,
+        "dropped_frames": 0,
+        "diagnostic_code": "adb_bundle_missing",
+        "diagnostic_message": "Offline Android Platform Tools are missing. Add Tools/quest-gateway/bin/adb.exe.",
+        "adb_source": "missing",
+        "external_tools": [],
+        "last_error": "",
+        "lastFrameAt": 0,
+        "framesThisSecond": 0,
+        "fpsWindowAt": 1794974032280,
+        "reverseConfigured": false,
+        "adb_server_owned": false,
+        "desired_connection": true,
+        "desired_stream": false,
+        "adb_daemon_detected": false,
+        "build_id": "2026-11-03-app-install",
+        "cast_clients": 0,
+        "gateway_running": true,
+        "gateway_port": 8765,
+        "navika_cast": {
+          "cast_state": "stopped",
+          "diagnostic_code": "",
+          "diagnostic_message": "Cast is stopped.",
+          "pipeline": "navika-cast",
+          "target": {
+            "width": 1920,
+            "height": 1080,
+            "fps": 30,
+            "bitrate": 12000000,
+            "gopSeconds": 1
+          },
+          "actual": null,
+          "encoder": null,
+          "device": null,
+          "app": null,
+          "session_id": null,
+          "started_at": null,
+          "viewers": 0,
+          "frames": 0,
+          "dropped_frames": 0,
+          "recording": {
+            "active": false
+          },
+          "last_recording": null
+        }
+      }
+    },
+    {
+      "path": "/superadmin/settings/values",
+      "scenario": "ordinary admin denied superadmin settings",
+      "status": 403,
+      "expected_status": 403,
+      "passed": true
+    },
+    {
+      "path": "/visual/subsystem-details",
+      "status": 200,
+      "subsystem": "Antenna Array Group (Active Antenna Group)",
+      "response": {
+        "success": true,
+        "requested_name": "Antenna Array Group (Active Antenna Group)",
+        "subsystem_code": "AAG",
+        "data": {
+          "id": "AAG",
+          "name": "Antenna Array Group (Active Antenna Group)",
+          "description": "The AAG (Spine) is the main above-deck component housing the phased-array antenna, power amplifiers, beamforming electronics, and signal distribution. Includes primary radar antenna, SLB antenna, SSR/IFF antenna, 16 RFEA/S, 16 RFEA/D, 16 Power Amplifiers, pedestal, and RJSRA. Maintenance involves cleaning surfaces, RFI filters, connectors, and lubricating the pedestal and spine attachments.",
+          "specifications": [
+            {
+              "name": "Dimensions",
+              "values": [
+                {
+                  "label": "Length",
+                  "value": "4300",
+                  "unit": "mm"
+                },
+                {
+                  "label": "Width",
+                  "value": "4290",
+                  "unit": "mm"
+                },
+                {
+                  "label": "Height",
+                  "value": "2520",
+                  "unit": "mm"
+                }
+              ]
+            },
+            {
+              "name": "Weight",
+              "values": [
+                {
+                  "label": "Weight",
+                  "value": "4535",
+                  "unit": "kg"
+                }
+              ]
+            },
+            {
+              "name": "Components",
+              "values": [
+                {
+                  "label": "Antenna Rows",
+                  "value": "16"
+                },
+                {
+                  "label": "Elements Per Row",
+                  "value": "28"
+                },
+                {
+                  "label": "Power Amplifiers",
+                  "value": "16 x 1kW L-Band"
+                },
+                {
+                  "label": "Rfea Sum",
+                  "value": "16"
+                },
+                {
+                  "label": "Rfea Diff",
+                  "value": "16"
+                },
+                {
+                  "label": "Phase Shifters",
+                  "value": "16"
+                },
+                {
+                  "label": "Rcbu Units",
+                  "value": "16"
+                },
+                {
+                  "label": "Tx Power Supplies",
+                  "value": "4"
+                },
+                {
+                  "label": "Single Beamforming Unit",
+                  "value": "16"
+                },
+                {
+                  "label": "Dual Beamforming Unit",
+                  "value": "16"
+                }
+              ]
+            },
+            {
+              "name": "Rotation",
+              "values": [
+                {
+                  "label": "Rotation",
+                  "value": "360° azimuth, variable RPM"
+                }
+              ]
+            },
+            {
+              "name": "Beam Steering",
+              "values": [
+                {
+                  "label": "Beam Steering",
+                  "value": "Electronic elevation scanning via phase shifters"
+                }
+              ]
+            },
+            {
+              "name": "Antenna Group",
+              "values": [
+                {
+                  "label": "Description",
+                  "value": "Primary Surveillance Radar planar array with 16 vertically stacked linear rows, separated by isolators."
+                },
+                {
+                  "label": "Rows",
+                  "value": "16"
+                },
+                {
+                  "label": "Elements Per Row",
+                  "value": "28"
+                }
+              ]
+            },
+            {
+              "name": "IFF Antenna",
+              "values": [
+                {
+                  "label": "Type",
+                  "value": "Passive monopulse IFF antenna meeting MK-XII(S)"
+                },
+                {
+                  "label": "Mounting",
+                  "value": "Co-mounted on the spine top surface"
+                }
+              ]
+            },
+            {
+              "name": "SLB Antenna",
+              "values": [
+                {
+                  "label": "Role",
+                  "value": "Side lobe blanking (SLB) for suppression of unwanted sidelobes."
+                },
+                {
+                  "label": "Mounting",
+                  "value": "Mounted on top of the spine."
+                }
+              ]
+            }
+          ],
+          "rawSpecifications": {
+            "dimensions": {
+              "length_mm": 4300,
+              "width_mm": 4290,
+              "height_mm": 2520
+            },
+            "weight_kg": 4535,
+            "components": {
+              "antenna_rows": 16,
+              "elements_per_row": 28,
+              "power_amplifiers": "16 x 1kW L-Band",
+              "rfea_sum": 16,
+              "rfea_diff": 16,
+              "phase_shifters": 16,
+              "rcbu_units": 16,
+              "tx_power_supplies": 4,
+              "single_beamforming_unit": 16,
+              "dual_beamforming_unit": 16
+            },
+            "rotation": "360° azimuth, variable RPM",
+            "beam_steering": "Electronic elevation scanning via phase shifters",
+            "antenna_group": {
+              "description": "Primary Surveillance Radar planar array with 16 vertically stacked linear rows, separated by isolators.",
+              "rows": 16,
+              "elements_per_row": 28
+            },
+            "iff_antenna": {
+              "type": "Passive monopulse IFF antenna meeting MK-XII(S)",
+              "mounting": "Co-mounted on the spine top surface"
+            },
+            "slb_antenna": {
+              "role": "Side lobe blanking (SLB) for suppression of unwanted sidelobes.",
+              "mounting": "Mounted on top of the spine."
+            }
+          },
+          "maintenanceSchedule": {
+            "daily": [],
+            "weekly": [],
+            "monthly": [],
+            "quarterly": [
+              {
+                "task_id": "QUARTERLY-001",
+                "task_name": "Spine Sealing and Rivets Inspection",
+                "description": "Visual inspection of spine sealing, rivets and external structure.",
+                "tools_required": [
+                  "Inspection torch",
+                  "Soft cloth"
+                ],
+                "duration_minutes": 15
+              }
+            ],
+            "half_yearly": [
+              {
+                "task_id": "HALFYEARLY-010",
+                "task_name": "Periodic Review of Pedestal",
+                "description": "Comprehensive inspection of pedestal components, including motors, gears, encoders and lubrication points.",
+                "tools_required": [
+                  "Standard tool set",
+                  "Grease gun",
+                  "Inspection checklist"
+                ],
+                "duration_minutes": 120
+              },
+              {
+                "task_id": "HALFYEARLY-AAG-CONNECTORS",
+                "task_name": "Internal Connectors Inspection (Spine)",
+                "description": "Inspect and tighten RF and control connectors inside Spine, focusing on RFEA/S, RFEA/D, SDR and antenna rows.",
+                "tools_required": [
+                  "Torque wrench for SMA (20 N·m)",
+                  "Standard tool set"
+                ],
+                "duration_minutes": 45
+              },
+              {
+                "task_id": "HALFYEARLY-AAG-SMOKE",
+                "task_name": "Smoke Sensor Inspection (Spine)",
+                "description": "Verify operation of smoke sensors inside the Spine using a smoke detector tester.",
+                "tools_required": [
+                  "Smoke detector tester"
+                ],
+                "duration_minutes": 20
+              },
+              {
+                "task_id": "HALFYEARLY-AAG-LIGHTING",
+                "task_name": "Spine Lighting Inspection",
+                "description": "Inspect and test internal Spine lighting for proper operation and safety.",
+                "tools_required": [
+                  "Standard tool set"
+                ],
+                "duration_minutes": 20
+              }
+            ],
+            "annual": [
+              {
+                "task_id": "ANNUAL-001",
+                "task_name": "Inside and External Labels Cleaning",
+                "description": "Clean all identification labels and markings.",
+                "tools_required": [
+                  "Soft cloth",
+                  "Mild cleaning solution"
+                ],
+                "duration_minutes": 30
+              },
+              {
+                "task_id": "ANNUAL-002",
+                "task_name": "Internal Ground Connections Inspection",
+                "description": "Check integrity of all grounding connections.",
+                "tools_required": [
+                  "Earth continuity tester",
+                  "Torque wrench"
+                ],
+                "acceptance": "< 2 Ω resistance",
+                "duration_minutes": 45
+              },
+              {
+                "task_id": "ANNUAL-003",
+                "task_name": "External Connectors Inspection",
+                "description": "Inspect and clean all external RF and power connectors.",
+                "tools_required": [
+                  "Contact cleaner",
+                  "Soft brush"
+                ],
+                "duration_minutes": 45
+              },
+              {
+                "task_id": "ANNUAL-004",
+                "task_name": "Internal Connectors Inspection",
+                "description": "Inspect and clean all internal connectors.",
+                "tools_required": [
+                  "Contact cleaner",
+                  "Soft brush"
+                ],
+                "duration_minutes": 60
+              },
+              {
+                "task_id": "ANNUAL-005",
+                "task_name": "Light Inspection",
+                "description": "Comprehensive inspection of all lighting systems.",
+                "tools_required": [
+                  "Replacement bulbs",
+                  "Multimeter"
+                ],
+                "duration_minutes": 30
+              },
+              {
+                "task_id": "ANNUAL-006",
+                "task_name": "Checking Pedestal Emergency Switches",
+                "description": "Test all emergency stop and safety switches on pedestal and related assemblies.",
+                "tools_required": [
+                  "Multimeter",
+                  "Function test tools"
+                ],
+                "duration_minutes": 30
+              }
+            ]
+          },
+          "faults": [
+            {
+              "fault_name": "Detailed Procedure for Cleaning and Protecting Surface",
+              "tools_required": [
+                "Ladder",
+                "Soft Low Linting Cloth (KIMBERLY CLARK)",
+                "Isopropyl Alcohol (CERO 250mg)",
+                "Cleaning Brush (SAFRAN)",
+                "Dry Vaccum Cleaner (EUREKA FORBES)",
+                "Compressor (UNICA)"
+              ],
+              "safety_warnings": [
+                "Stop the turn of the Antenna",
+                "Remove Turning Interlock Key",
+                "Set Circuit Breakers to OFF"
+              ],
+              "remedy": "Step 1: Go to the Operator Room and find the Console.\nStep 2: Stop the turn of the Antenna.\nStep 3: Go to the Equipment Room and find the TCU.\nStep 4: Remove and keep the Turning Interlock Key from the TCU.\nStep 5: Go to the Spine, install a ladder, and get access to the Spine platform.\nStep 6: Go into the Spine platform and open the Spine door.\nStep 7: Set the Circuit Breakers of the PDP to the \"OFF\" position from right to left and from down to up.\nStep 8: Continue with the related corrective task.\nStep 9: Find the SDR-EMA in SDR.\nStep 10: Set the GCBU switch OFF.\nStep 11: Clean the external structural parts of the SDR-EMA with a lint-free cloth. If you cannot remove the dirt, use a lint-free cloth moistened with water and detergent.\nStep 12: If necessary, dry the surfaces with a lint-free cloth.\nStep 13: Clean the electronic equipment of the SDR (ECUIB, GCBU, CCAU, SAMU, RDMU, IPA, SDRSA).\nStep 14: Clean the surface of the electronic equipment with a lint-free cloth slightly moistened with isopropyl alcohol and then dry it with another lint-free cloth.\nStep 15: Dry the surface of the electronic equipment with a dry lint-free cloth.\nStep 16: Remove foreign elements of the electronic equipment with a brush.\nStep 17: Clean the receptacles, rack plates and air intake of the electronic equipment using a vacuum cleaner or a mini compressor with a blow gun.\nStep 18: Check that the electronic equipment is correctly installed.\nStep 19: Get access to the upper rear panel of the SDR-EMA to clean the blowers.\nStep 20: Clean the upper rear panel of the SDR-EMA with a lint-free cloth.\nStep 21: Remove foreign elements of the blowers with a brush.\nStep 22: Clean the protection grids of the blowers with a lint-free cloth.\nStep 23: Clean the dust from the blowers with a low-pressure air compressor and blow gun.\nStep 24: If blowers have been removed, check correct installation.\nStep 25: Set the ON switch of the GCBU.\nStep 26: Set the circuit breaker of the PDP to ON position.\nStep 27: Go out from the Spine to the Spine platform and close the Spine door.\nStep 28: Go down from the Spine platform and remove the ladder.\nStep 29: Go to the Equipment Room and find the TCU.\nStep 30: Install the Turning Interlock Key in the TCU.\nStep 31: Go to the Operator Room and find the Console.\nStep 32: Start the antenna rotation."
+            },
+            {
+              "fault_name": "Tx Power Supply (TXPS) Replacement",
+              "tools_required": [
+                "Ladder",
+                "Standard Tool Set (FACOM CM.EL33)"
+              ],
+              "safety_warnings": [
+                "Stop the turn of the Antenna",
+                "Remove Turning Interlock Key",
+                "Set Circuit Breakers to OFF",
+                "Two people recommended for lifting"
+              ],
+              "remedy": "Step 1: Go to the Operator Room and find the Console.\nStep 2: Stop the turn of the Antenna.\nStep 3: Go to the Equipment Room and find the TCU.\nStep 4: Remove and keep the Turning Interlock Key from the TCU.\nStep 5: Go to the Spine, install a ladder and get access to the Spine platform.\nStep 6: Go into the Spine platform and open the Spine door.\nStep 7: Set the Circuit Breakers of the PDP to the \"OFF\" position (CB7, CB6, CB5, CB4, CB12, CB13, CB14).\nStep 8: Place the spare where the defective TXPS is installed.\nStep 9: Find the defective TXPS at the PAG.\nStep 10: Loosen and remove the E1 bolt that attaches the neutral wire to the TXPS.\nStep 11: Disconnect the J1 thread-locking power connector from the TXPS.\nStep 12: Remove the 3 Sub-D connectors (P2, P3, P4).\nStep 13: Loosen the 12 screws that attach the TXPS.\nStep 14: Carefully hold the handles, move down and remove the defective TXPS (2 people recommended).\nStep 15: Carefully move down the defective TXPS to the entrance platform of the Spine Radar.\nStep 16: Disengage the defective TXPS from the hoist.\nStep 17: Place the spare where the defective TXPS is installed.\nStep 18: Tighten the 12 screws that attach the TXPS to the structure.\nStep 19: Check connectors P4, P3, P2 and connect them.\nStep 20: Install and tighten the E1 bolt (neutral wire).\nStep 21: Connect the J1 thread-locking power connector.\nStep 22: Set the Circuit Breakers of the PDP to the \"ON\" position.\nStep 23: Wait until all equipment boots. Close door, remove ladder.\nStep 24: Install Interlock Key in TCU.\nStep 25: Go to Operator Room.\nStep 26: Start antenna rotation.\nStep 27: Do the System Detailed Diagnostic (SDD)."
+            },
+            {
+              "fault_name": "Spine Locking System Mechanism Inspection",
+              "tools_required": [],
+              "safety_warnings": [
+                "Ensure mechanism synchronism"
+              ],
+              "remedy": "Step 1: Open the Spine access door and find the locking mechanism.\nStep 2: Visually examine all mechanism elements of the locking system to check they are in good condition without oxidation or damage.\nStep 3: With the door opened, turn the door handle to the open position and then to the close position while visually examining the synchronism of the system.\nStep 4: Complete the procedure by closing the door correctly."
+            },
+            {
+              "fault_name": "RFI Filters, Inspection, Cleaning and Painting Control",
+              "tools_required": [
+                "Ladder",
+                "Soft Low Linting Cloth (KIMBERLY CLARK)",
+                "Isopropyl Alcohol (CERO 250mg)",
+                "Cleaning Brush (SAFRAN)",
+                "Paint (Matte polyurethane) / Brush"
+              ],
+              "safety_warnings": [],
+              "remedy": "Step 1: Get access with the ladder to the RFI filters in the Spine.\nStep 2: Examine the condition of wear of the RFI filters and check the filters are clean (not clogged) and the paint is intact.\nStep 3: Perform general cleaning by applying alcohol on a cloth and cleaning the filter surface.\nStep 4: If necessary, apply matte polyurethane paint on them with a brush.\nStep 5: Dry the surface with a dry cloth."
+            },
+            {
+              "fault_name": "Inspection of Spine Lights",
+              "tools_required": [
+                "Ladder",
+                "Standard Tool Set (FACOM CM.EL33)"
+              ],
+              "safety_warnings": [
+                "Stop antenna usage",
+                "Remove interlock key",
+                "Set breakers to OFF"
+              ],
+              "remedy": "Step 1: Stop antenna usage.\nStep 2: Remove interlock key.\nStep 3: Access the spine platform.\nStep 4: Open the door.\nStep 5: Set breakers to OFF.\nStep 6: Check CB3 (LIGHTING) is ON when required and verify spine lights illuminate.\nStep 7: If a light is defective, replace it.\nStep 8: Restore breakers to ON."
+            },
+            {
+              "fault_name": "GCBU A Simultaneous Control Activation Failure (BITE Critical)",
+              "bite_code": "AAG_ACT_SIMULTANEA_GCBU_A",
+              "criticality": "CRITICAL",
+              "tools_required": [
+                "Soft Low Linting Cloth (KIMBERLY CLARK)"
+              ],
+              "safety_warnings": [],
+              "remedy": "Potential Reason: ECBU, SICU, or GCBU failure.\nAction 1: Check SCG/PCR cabinet. Remove, clean and re-insert SICU and ECBU.\nAction 2: Check GCBU in AAG. Remove, clean and re-insert.\nAction 3: Replace SICU/ECBU/GCBU if failure persists and escalate to OEM if BITE remains."
+            },
+            {
+              "fault_name": "GCBU Data Line Transceiver Failure (BITE Critical)",
+              "criticality": "CRITICAL",
+              "tools_required": [
+                "Soft Low Linting Cloth (KIMBERLY CLARK)"
+              ],
+              "safety_warnings": [],
+              "remedy": "Potential Reason: GCBU failure.\nAction 1: Clean and re-insert GCBU.\nAction 2: Replace GCBU if problem persists."
+            },
+            {
+              "fault_name": "RDMU Presence Failure (BITE Critical)",
+              "criticality": "CRITICAL",
+              "tools_required": [
+                "Soft Low Linting Cloth (KIMBERLY CLARK)"
+              ],
+              "safety_warnings": [],
+              "remedy": "Potential Reason: RDMU or GCBU failure.\nAction 1: Check RDMU and GCBU in SDR. Remove, clean and re-insert both.\nAction 2: Replace cards if faulty and escalate to OEM if BITE persists."
+            },
+            {
+              "fault_name": "IPA A/B Control Board / RF Power Failure (BITE Critical)",
+              "criticality": "CRITICAL",
+              "tools_required": [
+                "Soft Low Linting Cloth (KIMBERLY CLARK)"
+              ],
+              "safety_warnings": [],
+              "remedy": "Potential Reason: IPA or GCBU failure.\nAction 1: Clean and re-insert IPA modules and GCBU.\nAction 2: Replace cards if faulty."
+            },
+            {
+              "fault_name": "Grinding Noise in Rotary Joint",
+              "tools_required": [],
+              "safety_warnings": [],
+              "remedy": "Potential Reason: Defective bearing.\nAction: Coordinate with OEM for rotary joint repair."
+            },
+            {
+              "fault_name": "Squealing Noise in Slip-Ring",
+              "tools_required": [],
+              "safety_warnings": [],
+              "remedy": "Potential Reason: Misaligned or worn brush blocks.\nAction: Coordinate with OEM for inspection and repair."
+            },
+            {
+              "fault_name": "No/Poor Slip-Ring Output",
+              "tools_required": [
+                "Standard Tool Set (FACOM CM.EL33)"
+              ],
+              "safety_warnings": [],
+              "remedy": "Potential Reason: Loose connectors or defective cables.\nAction 1: Tighten slip-ring connectors.\nAction 2: Check standard cabling continuity.\nAction 3: Contact OEM for cable repair or replacement if required."
+            },
+            {
+              "fault_name": "Beamforming Calibration",
+              "description": "Automatic calibration of the Rx front-end to ensure correct beam patterns.",
+              "tools_required": [
+                "RPET",
+                "Monitoring Network"
+              ],
+              "safety_warnings": [],
+              "remedy": "Step 1: Initiation of automatic calibration from the System Control Processor.\nStep 2: Injection of known signals into the Monitoring Network.\nStep 3: Analysis of the receiver response (amplitude and phase) via Single and Dual Beamforming Units.\nStep 4: Update 6-bit control codes for phase-shifters and attenuators based on calibration results."
+            }
+          ],
+          "startupProcedure": {
+            "sequence": 11,
+            "estimated_time_minutes": 10,
+            "steps": [
+              {
+                "step": 1,
+                "action": "Remove the K1 key from TCU turning it to the Left",
+                "verification": "K1 key removed, turning now possible",
+                "note": "This releases the turning inhibit"
+              },
+              {
+                "step": 2,
+                "action": "Switch ON CB1 in the PDP of Spine to extend Main Power",
+                "verification": "Main power available in Spine"
+              },
+              {
+                "step": 3,
+                "action": "Switch ON CB2 in the PDP of Spine to extend power to Auxiliary devices",
+                "verification": "Auxiliary devices powered"
+              },
+              {
+                "step": 4,
+                "action": "Switch ON CB3 in the PDP of Spine to extend power to lighting/sockets",
+                "verification": "Spine interior lights ON"
+              },
+              {
+                "step": 5,
+                "action": "Switch ON CB12 in the PDP of Spine to extend power to left fans",
+                "verification": "Left fans running"
+              },
+              {
+                "step": 6,
+                "action": "Switch ON CB13 in the PDP of Spine to extend power to Right fans",
+                "verification": "Right fans running"
+              },
+              {
+                "step": 7,
+                "action": "Switch ON CB14 in the PDP of Spine to extend power to heaters",
+                "verification": "Heaters active (anti-condensation)"
+              },
+              {
+                "step": 8,
+                "action": "Switch ON CB15 in the PDP of Spine to extend power to Heat Exchangers",
+                "verification": "Heat exchangers operating"
+              },
+              {
+                "step": 9,
+                "action": "Switch ON CB4 in the PDP of Spine to extend power to Main PSU's",
+                "verification": "Main power supplies active"
+              },
+              {
+                "step": 10,
+                "action": "Switch ON CB8 of ASG-EMA to extend power to TXPS 1",
+                "verification": "Transmitter power supply 1 ON"
+              },
+              {
+                "step": 11,
+                "action": "Switch ON CB9 of ASG-EMA to extend power to TXPS 2",
+                "verification": "Transmitter power supply 2 ON"
+              },
+              {
+                "step": 12,
+                "action": "Switch ON CB10 of ASG-EMA to extend power to TXPS 3",
+                "verification": "Transmitter power supply 3 ON"
+              },
+              {
+                "step": 13,
+                "action": "Switch ON CB11 of ASG-EMA to extend power to TXPS 4",
+                "verification": "Transmitter power supply 4 ON"
+              },
+              {
+                "step": 14,
+                "action": "Switch ON CB5 of PDP of Spine to extend PSU's 24 V power supply",
+                "verification": "24V beamforming power ON"
+              },
+              {
+                "step": 15,
+                "action": "Switch ON CB6 of PDP of Spine to extend PSU's -65 V power supply",
+                "verification": "-65V phase shifter power ON"
+              },
+              {
+                "step": 16,
+                "action": "Switch ON CB7 of PDP of Spine to extend power supply to SDR",
+                "verification": "Signal Distribution Rack powered"
+              },
+              {
+                "step": 17,
+                "action": "Insert the K1 key and turn it to the Right",
+                "verification": "Turning inhibit released, antenna rotation enabled",
+                "note": "This completes the Spine power-up sequence"
+              }
+            ],
+            "safety_warnings": [
+              "Access to Spine requires coordination with deck personnel",
+              "Verify no personnel on maintenance platform before enabling antenna rotation",
+              "CB sequence is critical - follow order exactly"
+            ],
+            "note": "Usually all CBs are kept ON - this is the initial startup sequence"
+          },
+          "testProcedures": [
+            {
+              "test_id": "AAG-001",
+              "test_name": "Beamforming Calibration",
+              "purpose": "Verify and calibrate phased-array beam patterns",
+              "procedure": [
+                "Initiate automatic calibration from System Control Processor",
+                "Inject known signals into the Monitoring Network",
+                "Analyze receiver response (amplitude/phase)",
+                "Update control codes for phase-shifters and attenuators"
+              ],
+              "acceptance": "Beam side-lobes within -30dB, main beam deviation < 0.1°"
+            },
+            {
+              "test_id": "AAG-002",
+              "test_name": "RJSRA Continuity Test",
+              "purpose": "Verify RF and data transfer through rotary joint",
+              "procedure": [
+                "Disconnect RF cables at both ends of RJSRA",
+                "Measure insertion loss and VSWR for each channel while rotating antenna",
+                "Check digital link continuity and data error rate"
+              ],
+              "acceptance": "Insertion loss < 1.5dB, VSWR < 1.3, zero data errors"
+            }
+          ],
+          "images": [
+            {
+              "category": "AAG",
+              "name": "Above Deck Equipment",
+              "url": "/static/subsystem-media/AAG%20IMAGES/Above%20Deck%20Equipment.png"
+            },
+            {
+              "category": "AAG",
+              "name": "Active Array Antenna Group (AAG) Clearances-1728641000220",
+              "url": "/static/subsystem-media/AAG%20IMAGES/Active%20Array%20Antenna%20Group%20%28AAG%29%20Clearances-1728641000220.png"
+            },
+            {
+              "category": "AAG",
+              "name": "Active Array Antenna Group (AAG) Envelop-1728641000229",
+              "url": "/static/subsystem-media/AAG%20IMAGES/Active%20Array%20Antenna%20Group%20%28AAG%29%20Envelop-1728641000229.png"
+            },
+            {
+              "category": "AAG",
+              "name": "Active Array Antenna Group (AAG) Maintenance Envelop-1728641000236",
+              "url": "/static/subsystem-media/AAG%20IMAGES/Active%20Array%20Antenna%20Group%20%28AAG%29%20Maintenance%20Envelop-1728641000236.png"
+            },
+            {
+              "category": "AAG",
+              "name": "Active Array Antenna Group (AAG) Maintenance Positions-1728641000248",
+              "url": "/static/subsystem-media/AAG%20IMAGES/Active%20Array%20Antenna%20Group%20%28AAG%29%20Maintenance%20Positions-1728641000248.png"
+            },
+            {
+              "category": "AAG",
+              "name": "Active Array Antenna Group (AAG) Specification-1728639957410",
+              "url": "/static/subsystem-media/AAG%20IMAGES/Active%20Array%20Antenna%20Group%20%28AAG%29%20Specification-1728639957410.png"
+            },
+            {
+              "category": "AAG",
+              "name": "Active Array Antenna Group (AAG) Top view-1728641091379",
+              "url": "/static/subsystem-media/AAG%20IMAGES/Active%20Array%20Antenna%20Group%20%28AAG%29%20Top%20view-1728641091379.png"
+            },
+            {
+              "category": "AAG",
+              "name": "components",
+              "url": "/static/subsystem-media/AAG%20IMAGES/components.png"
+            },
+            {
+              "category": "AAG",
+              "name": "Dimensions",
+              "url": "/static/subsystem-media/AAG%20IMAGES/Dimensions.png"
+            },
+            {
+              "category": "AAG",
+              "name": "over the deck equipment",
+              "url": "/static/subsystem-media/AAG%20IMAGES/over%20the%20deck%20equipment.png"
+            },
+            {
+              "category": "AAG",
+              "name": "spine",
+              "url": "/static/subsystem-media/AAG%20IMAGES/spine.png"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "/assistant/conversations/{audit-id}",
+      "scenario": "remove only the conversation created by this audit",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "path": "/logout",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "path": "/admin/users/list",
+      "scenario": "terminated session rejected",
+      "status": 401,
+      "expected_status": 401,
+      "passed": true
+    }
+  ],
+  "queries": [
+    {
+      "question": "What is PCR?",
+      "context": "same audit-owned conversation; removed through the normal API after checks",
+      "status": 200,
+      "response": {
+        "answer": "PCR - Process and Control Rack: The Process and Control Rack (PCR) is responsible for signal generation, reception, and initial signal processing. It houses the Signal Generation Unit (SCG) and the Radar Processing Group (RPG). Key functions include generating RF pulses, local oscillator signals, and performing digital down-conversion. Maintenance involves cleaning the RPG/SCG modules, checking EMI gaskets, and replacing faulty boards like GPB, RCU, and RXU.",
+        "related_videos": [],
+        "related_resources": {
+          "order": [],
+          "sections": {},
+          "intents": [
+            "reference"
+          ],
+          "primary": "reference"
+        },
+        "language": "en",
+        "animation_trigger": null,
+        "logbook_ser": null,
+        "is_fixed_fault": false,
+        "fault_id": null,
+        "validation_available": false,
+        "validation_workflow_id": null,
+        "clarification_required": false,
+        "clarification_options": [],
+        "clarification_fault_name": null,
+        "clarification_question": null,
+        "visual_guide_available": false,
+        "visual_guide_id": null,
+        "visual_guide_title": null,
+        "visual_guide_step_count": 0,
+        "animation_details": {
+          "mode": "none",
+          "animation_required": false,
+          "animation_trigger": null,
+          "guide_id": null,
+          "total_steps": 0,
+          "steps": [],
+          "reason": "No approved mixed-reality animation is mapped to this response."
+        },
+        "work_answer": {
+          "version": 1,
+          "answer_type": "reference",
+          "title": "What is PCR?",
+          "summary": "PCR - Process and Control Rack: The Process and Control Rack (PCR) is responsible for signal generation, reception, and initial signal processing. It houses the Signal Generation Unit (SCG) and the Radar Processing Group (RPG). Key functions include generating RF pulses, local oscillator signals, and performing digital down-conversion. Maintenance involves cleaning the RPG/SCG modules, checking EMI gaskets, and replacing faulty boards like GPB, RCU, and RXU.",
+          "steps": [],
+          "safety_notices": [],
+          "tools": [],
+          "verification_checks": [],
+          "escalation_rule": "",
+          "sources": [],
+          "work_record": {
+            "eligible": false,
+            "auto_created": false,
+            "logbook_ser": null,
+            "record_type": "maintenance",
+            "requires_technician_confirmation": false
+          },
+          "visual_guide": {
+            "eligible": false,
+            "mode": "not_mapped",
+            "reason": "An ordered procedure is needed before it can be sent to Quest."
+          }
+        },
+        "conversation_id": "a4713e3febe1449b97aa76495ac9c055"
+      },
+      "seconds": 0.74
+    },
+    {
+      "question": "What is the function of the Digital Receiver Card (DRC) in PCR?",
+      "context": "same audit-owned conversation; removed through the normal API after checks",
+      "status": 200,
+      "response": {
+        "answer": "The Digital Receiver Card (DRCU) in PCR is involved in maintenance actions that include cleaning with a lint-free cloth and checking if the SCP controlling the DRCU of the Master and Slave Variac is working correctly. If issues persist, replacement or further debugging may be required.",
+        "related_videos": [],
+        "related_resources": {
+          "order": [],
+          "sections": {},
+          "intents": [
+            "reference"
+          ],
+          "primary": "reference"
+        },
+        "language": "en",
+        "animation_trigger": null,
+        "logbook_ser": null,
+        "is_fixed_fault": false,
+        "fault_id": null,
+        "validation_available": false,
+        "validation_workflow_id": null,
+        "clarification_required": false,
+        "clarification_options": [],
+        "clarification_fault_name": null,
+        "clarification_question": null,
+        "visual_guide_available": false,
+        "visual_guide_id": null,
+        "visual_guide_title": null,
+        "visual_guide_step_count": 0,
+        "animation_details": {
+          "mode": "none",
+          "animation_required": false,
+          "animation_trigger": null,
+          "guide_id": null,
+          "total_steps": 0,
+          "steps": [],
+          "reason": "No approved mixed-reality animation is mapped to this response."
+        },
+        "work_answer": {
+          "version": 1,
+          "answer_type": "reference",
+          "title": "What is the function of the Digital Receiver Card (DRC) in PCR?",
+          "summary": "The Digital Receiver Card (DRCU) in PCR is involved in maintenance actions that include cleaning with a lint-free cloth and checking if the SCP controlling the DRCU of the Master and Slave Variac is working correctly. If issues persist, replacement or further debugging may be required.",
+          "steps": [],
+          "safety_notices": [],
+          "tools": [],
+          "verification_checks": [],
+          "escalation_rule": "",
+          "sources": [
+            {
+              "name": "spare parts catalog",
+              "subsystem": "",
+              "section": ""
+            },
+            {
+              "name": "User Handbook ASR#6",
+              "subsystem": "",
+              "section": ""
+            },
+            {
+              "name": "Technical Manual Part II ASR#6",
+              "subsystem": "",
+              "section": ""
+            }
+          ],
+          "work_record": {
+            "eligible": false,
+            "auto_created": false,
+            "logbook_ser": null,
+            "record_type": "maintenance",
+            "requires_technician_confirmation": false
+          },
+          "visual_guide": {
+            "eligible": false,
+            "mode": "not_mapped",
+            "reason": "An ordered procedure is needed before it can be sent to Quest."
+          }
+        },
+        "conversation_id": "a4713e3febe1449b97aa76495ac9c055"
+      },
+      "seconds": 11.34
+    },
+    {
+      "question": "What is its function?",
+      "context": "same audit-owned conversation; removed through the normal API after checks",
+      "status": 200,
+      "response": {
+        "answer": "The Digital Receiver Card (DRC) in PCR performs analogue-to-digital conversion on the IF outputs from the RXUs (Receiver Units). It is a critical component for signal processing and is part of maintenance actions that include cleaning with a lint-free cloth and checking for functionality.",
+        "related_videos": [],
+        "related_resources": {
+          "order": [],
+          "sections": {},
+          "intents": [
+            "reference"
+          ],
+          "primary": "reference"
+        },
+        "language": "en",
+        "animation_trigger": null,
+        "logbook_ser": null,
+        "is_fixed_fault": false,
+        "fault_id": null,
+        "validation_available": false,
+        "validation_workflow_id": null,
+        "clarification_required": false,
+        "clarification_options": [],
+        "clarification_fault_name": null,
+        "clarification_question": null,
+        "visual_guide_available": false,
+        "visual_guide_id": null,
+        "visual_guide_title": null,
+        "visual_guide_step_count": 0,
+        "animation_details": {
+          "mode": "none",
+          "animation_required": false,
+          "animation_trigger": null,
+          "guide_id": null,
+          "total_steps": 0,
+          "steps": [],
+          "reason": "No approved mixed-reality animation is mapped to this response."
+        },
+        "work_answer": {
+          "version": 1,
+          "answer_type": "reference",
+          "title": "What is its function?",
+          "summary": "The Digital Receiver Card (DRC) in PCR performs analogue-to-digital conversion on the IF outputs from the RXUs (Receiver Units). It is a critical component for signal processing and is part of maintenance actions that include cleaning with a lint-free cloth and checking for functionality.",
+          "steps": [],
+          "safety_notices": [],
+          "tools": [],
+          "verification_checks": [],
+          "escalation_rule": "",
+          "sources": [
+            {
+              "name": "User Handbook ASR#6",
+              "subsystem": "",
+              "section": ""
+            },
+            {
+              "name": "Technical Manual Part II ASR#6",
+              "subsystem": "",
+              "section": ""
+            },
+            {
+              "name": "spare parts catalog",
+              "subsystem": "",
+              "section": ""
+            }
+          ],
+          "work_record": {
+            "eligible": false,
+            "auto_created": false,
+            "logbook_ser": null,
+            "record_type": "maintenance",
+            "requires_technician_confirmation": false
+          },
+          "visual_guide": {
+            "eligible": false,
+            "mode": "not_mapped",
+            "reason": "An ordered procedure is needed before it can be sent to Quest."
+          }
+        },
+        "conversation_id": "a4713e3febe1449b97aa76495ac9c055"
+      },
+      "seconds": 10.55
+    },
+    {
+      "question": "What is today's weather at the radar site?",
+      "context": "same audit-owned conversation; removed through the normal API after checks",
+      "status": 200,
+      "response": {
+        "answer": "The knowledge base does not contain information about the weather at the radar site.",
+        "related_videos": [],
+        "related_resources": {
+          "order": [],
+          "sections": {},
+          "intents": [
+            "reference"
+          ],
+          "primary": "reference"
+        },
+        "language": "en",
+        "animation_trigger": null,
+        "logbook_ser": null,
+        "is_fixed_fault": false,
+        "fault_id": null,
+        "validation_available": false,
+        "validation_workflow_id": null,
+        "clarification_required": false,
+        "clarification_options": [],
+        "clarification_fault_name": null,
+        "clarification_question": null,
+        "visual_guide_available": false,
+        "visual_guide_id": null,
+        "visual_guide_title": null,
+        "visual_guide_step_count": 0,
+        "animation_details": {
+          "mode": "none",
+          "animation_required": false,
+          "animation_trigger": null,
+          "guide_id": null,
+          "total_steps": 0,
+          "steps": [],
+          "reason": "No approved mixed-reality animation is mapped to this response."
+        },
+        "work_answer": {
+          "version": 1,
+          "answer_type": "reference",
+          "title": "What is today's weather at the radar site?",
+          "summary": "The knowledge base does not contain information about the weather at the radar site.",
+          "steps": [],
+          "safety_notices": [],
+          "tools": [],
+          "verification_checks": [],
+          "escalation_rule": "",
+          "sources": [
+            {
+              "name": "User Handbook ASR#6",
+              "subsystem": "",
+              "section": ""
+            },
+            {
+              "name": "Technical Manual Part II ASR#6",
+              "subsystem": "",
+              "section": ""
+            },
+            {
+              "name": "Comp Maint Schedule ASR#6",
+              "subsystem": "",
+              "section": ""
+            }
+          ],
+          "work_record": {
+            "eligible": false,
+            "auto_created": false,
+            "logbook_ser": null,
+            "record_type": "maintenance",
+            "requires_technician_confirmation": false
+          },
+          "visual_guide": {
+            "eligible": false,
+            "mode": "not_mapped",
+            "reason": "An ordered procedure is needed before it can be sent to Quest."
+          }
+        },
+        "conversation_id": "a4713e3febe1449b97aa76495ac9c055"
+      },
+      "seconds": 4.39
+    }
+  ],
+  "speech": [
+    {
+      "language": "en",
+      "text": "DRC supply is 5 volts DC. Check pin 2.",
+      "human_comprehension": "not assessed",
+      "status": 200,
+      "success": true,
+      "bytes": 57888,
+      "format": "mp3",
+      "error": null,
+      "artifact": "tts-en.mp3",
+      "decoded_audio_frames": 201,
+      "seconds": 0.29
+    },
+    {
+      "language": "hi",
+      "text": "DRC ki supply 5 volt DC hai. Pin 2 check karein.",
+      "human_comprehension": "not assessed",
+      "status": 200,
+      "success": true,
+      "bytes": 51722,
+      "format": "mp3",
+      "error": null,
+      "artifact": "tts-hi.mp3",
+      "decoded_audio_frames": 165,
+      "seconds": 0.08
+    }
+  ],
+  "scope": "Software smoke checks; no approved radar truth, physical Quest, or human speech sample set."
+}

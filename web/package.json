@@ -1,0 +1,15 @@
+{
+  "name": "navika-web",
+  "private": true,
+  "scripts": {
+    "build:subsystem-viewer": "esbuild subsystem-model-viewer.source.js --bundle --format=esm --target=es2022 --outfile=assets/subsystem-model-viewer.js",
+    "build:radar-map-viewer": "esbuild radar-map-viewer.source.js --bundle --format=esm --target=es2022 --outfile=assets/radar-map-viewer.js",
+    "build": "npm run build:subsystem-viewer && npm run build:radar-map-viewer"
+  },
+  "dependencies": {
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.1"
+  }
+}

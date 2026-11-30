@@ -1,0 +1,569 @@
+[
+  {
+    "id": 1,
+    "status": "TRIAL REQUIRED",
+    "owner": "Shared: delivery / UI / AI / Unity",
+    "verified": "Recorded the actual Windows/Python/GPU environment, running model, reference counts and deployed software paths.",
+    "remaining": "No approved bill of materials, radar serial identity, complete software release manifest or headset/accessory inventory was supplied. Reconcile actual delivery against those records.",
+    "evidence": [
+      "source-inventory.json",
+      "live-checks.json"
+    ],
+    "priority": "P2"
+  },
+  {
+    "id": 2,
+    "status": "GAP",
+    "owner": "UI / AI + headset integration",
+    "verified": "Start_NAVIKA.exe starts after repairing its copied Python environment. The web page and /health respond; 12,381 chunks and 203 faults load. English/Hindi TTS returns decodable MP3.",
+    "remaining": "Overall service readiness is not achieved: /health reports ok while the Quest gateway reports adb_bundle_missing and connected=false. Supply the offline Android Platform Tools bundle, then verify communication and headset services as well as AI. Two legacy home media URLs also return 404, although the current home screen remains visible through other assets.",
+    "evidence": [
+      "live-checks.json",
+      "live-ui.json",
+      "source-inventory.json"
+    ],
+    "priority": "P1"
+  },
+  {
+    "id": 3,
+    "status": "SOFTWARE VERIFIED",
+    "owner": "UI / backend",
+    "verified": "Real UI sign-in/sign-out succeeds; invalid account is rejected; an unauthenticated protected request returns 401; ordinary admin is denied superadmin settings with 403; a logged-out bearer token is rejected with 401. Cookie mutations without Origin are rejected.",
+    "remaining": "Witness the approved operator/admin role matrix. Existing account-management regression failures are listed separately; successful sign-in does not certify every account-management operation.",
+    "evidence": [
+      "live-checks.json",
+      "live-ui.json",
+      "backend-tests.xml"
+    ],
+    "priority": "P2"
+  },
+  {
+    "id": 4,
+    "status": "PARTIAL",
+    "owner": "AI data / UI + radar SME",
+    "verified": "The real Documents page displays 22 records. All 22 document URLs respond successfully; all 21 PDF responses have valid PDF headers.",
+    "remaining": "File availability is not source approval or full readability. No signed source/revision/applicability register was supplied. Titles such as Manual 0 and Manual 102600000542 remain in the library. An SME must inspect representative sections and diagrams and confirm completeness/revisions for the nominated radar.",
+    "evidence": [
+      "document-file-checks.json",
+      "live-ui.json",
+      "screenshots/live-documents.png"
+    ],
+    "priority": "P1"
+  },
+  {
+    "id": 5,
+    "status": "PARTIAL",
+    "owner": "AI asset identity / UI + Unity / radar SME",
+    "verified": "The live subsystem API lists 11 subsystems; the active visual catalogue contains 10 machines and 149 parts. Generated component-catalogue activation is false; the legacy parts catalogue is active.",
+    "remaining": "Different subsystem and machine counts are not automatically a defect, but must be reconciled against the agreed component list. No approved dimensional/label/identity comparison was available. Verify every in-scope asset and record deliberate omissions/proxies.",
+    "evidence": [
+      "source-inventory.json",
+      "live-checks.json"
+    ],
+    "priority": "P1"
+  },
+  {
+    "id": 6,
+    "status": "TRIAL REQUIRED",
+    "owner": "UI / AI speech",
+    "verified": "Offline Whisper implementation and STT regression tests were inspected/executed. This is software-path evidence, not a spoken-query accuracy measurement.",
+    "remaining": "No approved recorded users, accents/noise conditions, radar vocabulary transcripts or agreed scoring threshold were supplied. Run actual audio through the deployed STT, score exact terminology and transcription errors, and verify microphone behavior in the browser/headset.",
+    "evidence": [
+      "backend-tests.xml",
+      "../../../backend/stt_module.py",
+      "../../../backend/test_stt_module.py"
+    ],
+    "priority": "P1"
+  },
+  {
+    "id": 7,
+    "status": "PARTIAL",
+    "owner": "UI / AI speech",
+    "verified": "Live English and Hindi requests returned successful, non-empty MP3s; PyAV decoded both. Samples include an acronym, a quantity/unit and a pin number.",
+    "remaining": "Human pronunciation/comprehension and consistency with approved instructions were not assessed. The saved phrases are synthetic speech test sentences, not assertions of actual DRC electrical specifications. Use SME-approved texts and listener scoring.",
+    "evidence": [
+      "live-checks.json",
+      "tts-en.mp3",
+      "tts-hi.mp3",
+      "backend-tests.xml"
+    ],
+    "priority": "P1"
+  },
+  {
+    "id": 8,
+    "status": "PARTIAL",
+    "owner": "UI / AI; Unity for action commands",
+    "verified": "Fault/resource intent routing and domain handling have automated tests; browser text submission works. Known component acronyms are represented in the knowledge base.",
+    "remaining": "No approved custom-command/action list was supplied. Natural-language question answering does not prove commands such as next/back/open/recenter invoke the required UI or MR function. DRC/DRCU confusion also demonstrates a domain-identity weakness. Create a command-to-action test table and test every required command.",
+    "evidence": [
+      "backend-tests.xml",
+      "live-checks.json",
+      "../../../backend/assistant_intents.py"
+    ],
+    "priority": "P1"
+  },
+  {
+    "id": 9,
+    "status": "PARTIAL",
+    "owner": "UI / AI",
+    "verified": "A real multi-turn conversation was exercised. The follow-up 'What is its function?' retained DRC/PCR context and produced a DRC signal-processing answer. Conversation persistence/ownership have regression coverage.",
+    "remaining": "The immediately preceding answer substituted DRCU/variac content for the DRC request, so this dialogue cannot be accepted as a correct sequence. No approved dialogue suite was supplied. Test pronouns, subsystem changes, step references, language changes and safety-critical follow-ups against approved expected answers.",
+    "evidence": [
+      "live-checks.json",
+      "backend-tests.xml"
+    ],
+    "priority": "P1"
+  },
+  {
+    "id": 10,
+    "status": "GAP",
+    "owner": "UI / AI retrieval and citations",
+    "verified": "Live answers expose document-name source labels. Retrieval preserves source/unit metadata internally, but work_answer.evidence_sources only emits name/subsystem/section; the browser renders labels rather than source links.",
+    "remaining": "The operator cannot reliably open the exact cited manual/page from an answer. The DRC request also returned content about another component. Preserve document ID, revision, page/section and an authorized source URL through retrieval, API and UI; then validate technical relevance against an approved question/source set.",
+    "evidence": [
+      "live-checks.json",
+      "../../../backend/work_answer.py",
+      "../../../backend/retrieval.py",
+      "../../../web/script.js"
+    ],
+    "priority": "P1"
+  },
+  {
+    "id": 11,
+    "status": "PARTIAL",
+    "owner": "UI / AI",
+    "verified": "Real text queries return responses, and the Assistant UI fixture suite passes keyboard/send/answer-card checks. Out-of-domain weather was refused rather than invented.",
+    "remaining": "Input fallback exists, but corresponding technical guidance is not consistently correct: the DRC sample drifted to DRCU. Verify explicit radar/component/task selection remains attached to the query and run the approved maintenance question set.",
+    "evidence": [
+      "live-checks.json",
+      "test_assistant_answer.cjs.log"
+    ],
+    "priority": "P1"
+  },
+  {
+    "id": 12,
+    "status": "TRIAL REQUIRED",
+    "owner": "Unity / headset team; UI / AI support",
+    "verified": "A distributed Unity APK and server subsystem/assistant interfaces exist. Their presence does not establish headset rendering.",
+    "remaining": "No connected headset trial was performed, and ADB is missing. Verify delivered headset model, installed APK identity, radar scene, annotations and assistant canvas on the actual device.",
+    "evidence": [
+      "live-checks.json",
+      "../../../visual_guide_apk/README.md"
+    ],
+    "priority": "P1"
+  },
+  {
+    "id": 13,
+    "status": "TRIAL REQUIRED",
+    "owner": "Unity / spatial mapping; AI support if identification is used",
+    "verified": "Backend QR/subsystem identification interfaces exist. Camera validation is explicitly a marker-based POC.",
+    "remaining": "QR identity and a digital model do not prove surveyed physical spatial mapping. No physical radar, reference points, lighting/position trials or alignment measurements were available. Validate the exact agreed identification/mapping method with the Unity team.",
+    "evidence": [
+      "../../../backend/visual_transport.py",
+      "../../../backend/validation_service.py",
+      "backend-tests.xml"
+    ],
+    "priority": "P1"
+  },
+  {
+    "id": 14,
+    "status": "TRIAL REQUIRED",
+    "owner": "Unity / MR presentation",
+    "verified": "The PDF expressly describes user-relative placement/recentering and makes replacement of persistent physical anchoring conditional on formal approval.",
+    "remaining": "Obtain that scope approval. Test model/panel stability during head movement, viewing angles and recentering on the delivered headset. Backend tests cannot establish comfort, stability or persistence.",
+    "evidence": [
+      "test-cases.json"
+    ],
+    "priority": "P1"
+  },
+  {
+    "id": 15,
+    "status": "TRIAL REQUIRED",
+    "owner": "Unity MR UI; AI server integration",
+    "verified": "Server guide state is authoritative and the browser/server expose subsystem and assistant functions; guide-state tests exist.",
+    "remaining": "This case concerns the MR main menu, Subsystem Explorer, assistant panel and return to an active guide, not the web sidebar. Execute the exact headset navigation storyboard and verify component/step state survives every transition.",
+    "evidence": [
+      "backend-tests.xml",
+      "../../../backend/visual_guide_service.py"
+    ],
+    "priority": "P1"
+  },
+  {
+    "id": 16,
+    "status": "TRIAL REQUIRED",
+    "owner": "Unity / headset interaction",
+    "verified": "No physical hand-tracking test was performed; browser click tests do not cover this criterion.",
+    "remaining": "On the delivered headset test close poke, far ray, parts/procedure controls and representative working positions without controllers. Record success/retry rates against the agreed criterion.",
+    "evidence": [
+      "test-cases.json"
+    ],
+    "priority": "P1"
+  },
+  {
+    "id": 17,
+    "status": "PARTIAL",
+    "owner": "AI component mapping + Unity cues",
+    "verified": "Current guide mapping was enumerated: 1,211 steps; 192 full matches, 301 machine_part matches and 718 machine_only matches. Unsafe context-derived animations have dedicated tests. All 20 visual-guide test functions in the corrected fixture pass; the initial missing-catalogue fixture failures are superseded.",
+    "remaining": "A machine_only step does not establish a specific component cue. Some steps legitimately describe subsystem-wide actions; review them against the approved storyboard rather than marking all as defects. Physically verify required outline/X-Ray/label/callout/pulse behavior and cue changes for every in-scope mapped step.",
+    "evidence": [
+      "source-inventory.json",
+      "backend-tests.xml",
+      "../../../backend/test_visual_guide_animation_safety.py"
+    ],
+    "priority": "P1"
+  },
+  {
+    "id": 18,
+    "status": "PARTIAL",
+    "owner": "Unity Digital Twin + AI catalogue / UI",
+    "verified": "The active parts catalogue provides 10 machines, 149 parts and 146 authored catalogue actions. Server model/part lookup and mapping tests exist.",
+    "remaining": "Catalogue membership is not proof of a selectable mesh or authored animation in the installed APK. Reconcile the configured parts list with the headset asset export, confirm labels/X-Ray/highlights and narration, and identify deliberate logical/proxy parts.",
+    "evidence": [
+      "source-inventory.json",
+      "backend-tests.xml",
+      "../../../backend/parts_catalog.py"
+    ],
+    "priority": "P1"
+  },
+  {
+    "id": 19,
+    "status": "BLOCKED",
+    "owner": "UI / AI + Unity integration",
+    "verified": "Server state/events, request identities and step sequencing have automated coverage. Approved fault guides are generated for all 203 faults.",
+    "remaining": "Live Web-to-MR synchronization was not established: ADB is absent and no headset is connected. After fixing deployment, trace one case through several steps and compare instruction, component ID, audio, labels, highlight and actual animation on both sides. Mapping coverage alone is insufficient.",
+    "evidence": [
+      "live-checks.json",
+      "source-inventory.json",
+      "backend-tests.xml"
+    ],
+    "priority": "P1"
+  },
+  {
+    "id": 20,
+    "status": "PARTIAL",
+    "owner": "AI routing / vision + UI",
+    "verified": "The deterministic fault-catalogue and safety-routing suites were executed. The vision implementation and UI explicitly label service-marker validation as POC; its model classes include substitute marker/pen objects.",
+    "remaining": "The deterministic release gate currently fails (92 catalogue failure events and two safety-routing failures). Correct that routing defect and execute approved known/unknown fault trials. Camera validation remains a declared marker/pen POC; do not claim radar-trained production recognition. Formal POC scope approval and representative camera cases were not supplied.",
+    "evidence": [
+      "backend-tests.xml",
+      "../../../backend/validation_service.py",
+      "../../../data/validation_workflows.json",
+      "../../../web/index.html"
+    ],
+    "priority": "P1"
+  },
+  {
+    "id": 21,
+    "status": "BLOCKED",
+    "owner": "AI output contract + Unity integration",
+    "verified": "AI responses carry guide/component/fault metadata, and direct subsystem detail lookup succeeds in the live API. Unit tests cover visual output contracts.",
+    "remaining": "No live AR consumption was observed. Verify selected case identity, component and model/APK version through the assistant and actual overlay, including unmapped or ambiguous outputs. Missing ADB prevents this deployment trial.",
+    "evidence": [
+      "live-checks.json",
+      "backend-tests.xml",
+      "../../../backend/visual_guide_service.py"
+    ],
+    "priority": "P1"
+  },
+  {
+    "id": 22,
+    "status": "PARTIAL",
+    "owner": "UI / AI maintenance guidance + radar SME",
+    "verified": "The UI renders ordered procedure cards with safety/tool/check sections; its fixture suite passes. Fixed fault answers and structured guide sequences exist.",
+    "remaining": "No SME-approved storyboard/tool/test-equipment comparison was performed for every branch/step. General generated guidance cannot be accepted while component drift remains. Review source-grounded step order, required safety checks and exact tool recommendations; do not equate an available numbered list with approved guidance.",
+    "evidence": [
+      "test_assistant_answer.cjs.log",
+      "backend-tests.xml",
+      "../../../backend/work_answer.py"
+    ],
+    "priority": "P1"
+  },
+  {
+    "id": 23,
+    "status": "PARTIAL",
+    "owner": "UI / backend / AI data + radar SME",
+    "verified": "The live scheduler exposes 38 tasks and supports daily, weekly, monthly, quarterly, half-yearly and annual date recurrence. Maintenance UI fixture checks and backend date/completion tests were executed.",
+    "remaining": "The scheduler is calendar-based; an operating-hours/counter-driven path was not found. Task-to-manual revision/section traceability and approved due/not-due examples are still required. Implement counter support if the approved intervals require it; do not assume it is required for every task.",
+    "evidence": [
+      "live-checks.json",
+      "source-inventory.json",
+      "test_maintenance_page.cjs.log",
+      "../../../backend/maintenance_schedule.py"
+    ],
+    "priority": "P1"
+  },
+  {
+    "id": 24,
+    "status": "GAP",
+    "owner": "UI / backend interface; radar / instrumentation input owner",
+    "verified": "Reference specifications and subsystem parameter rows can display voltage/current units. Logbook forms accept descriptions of measurements.",
+    "remaining": "No authorized measurement-feed/import workflow with point identity, acquisition time and stale/disconnected indication was found. Static specifications are not the full requested measurement behavior. Define the approved input contract and implement/reference-test units, selected component, timestamp and feed interruption.",
+    "evidence": [
+      "../../../backend/subsystem_detail_service.py",
+      "../../../backend/rag_server.py",
+      "../../../web/index.html"
+    ],
+    "priority": "P1"
+  },
+  {
+    "id": 25,
+    "status": "PARTIAL",
+    "owner": "UI / backend / AI records + recording integration",
+    "verified": "Known fault and eligible procedure responses create Logbook drafts; conversations and guide/validation state have persistence. Logbook UI fixture checks pass and backend record tests were executed.",
+    "remaining": "A complete case-to-radar/component/session-to-recording replay was not demonstrated. Creating a draft is not evidence that physical maintenance was completed. Verify identity links, actor/time, completion behavior and playback using a witnessed approved task; headset recording is currently blocked.",
+    "evidence": [
+      "test_logbook_page.cjs.log",
+      "backend-tests.xml",
+      "../../../backend/rag_server.py"
+    ],
+    "priority": "P1"
+  },
+  {
+    "id": 26,
+    "status": "BLOCKED",
+    "owner": "UI / AI transport + Unity / deployment",
+    "verified": "The local gateway process responds and provides diagnostic status.",
+    "remaining": "It explicitly reports state=error, diagnostic_code=adb_bundle_missing, connected=false and zero active reverse connections. Add the correct offline ADB bundle and test simultaneous inputs/results/annotations/state traffic, continuity, delay and error recovery on the actual link.",
+    "evidence": [
+      "live-checks.json",
+      "source-inventory.json"
+    ],
+    "priority": "P1"
+  },
+  {
+    "id": 27,
+    "status": "PARTIAL",
+    "owner": "UI / backend archive",
+    "verified": "Local Logbook/history/library storage and search/filter APIs exist. Logbook fixture checks and archive/import/storage tests were executed.",
+    "remaining": "No witnessed archive/retrieve/replay comparison of the complete radar/component/session/evidence metadata was performed. Confirm the approved case search fields, date/status filtering, retention and recording association against original records. Company-history preservation checks also fail in isolated recovery rechecks; resolve that discrepancy before claiming complete archival recovery.",
+    "evidence": [
+      "backend-tests.xml",
+      "test_logbook_page.cjs.log",
+      "../../../backend/logbook.py",
+      "../../../backend/conversations.py"
+    ],
+    "priority": "P2"
+  },
+  {
+    "id": 28,
+    "status": "PARTIAL",
+    "owner": "UI / AI content updates + deployment",
+    "verified": "Controlled local fault/reference editing, backups, content reload and offline import/export mechanisms exist. Storage/import suites were executed on disposable data.",
+    "remaining": "The PDF makes replacement of private-cloud synchronization conditional on contractual approval. Imported archive data is not automatically a RAG knowledge update. Produce the approved versioned knowledge-package process, prove local records are preserved and verify newly ingested content reaches the in-memory retriever. The reingest endpoint reloads the fault router but does not visibly rebuild the retriever's in-memory snapshot.",
+    "evidence": [
+      "backend-tests.xml",
+      "../../../backend/rag_server.py",
+      "../../../backend/retrieval.py",
+      "../../../backend/import_store.py"
+    ],
+    "priority": "P1"
+  },
+  {
+    "id": 29,
+    "status": "GAP",
+    "owner": "UI / AI release and deployment",
+    "verified": "Content backup/recovery and storage lifecycle rollback exist; the Quest APK installer can compare/install a local build.",
+    "remaining": "No complete workstation/server application-version package install, recorded version and rollback workflow was evidenced. Storage reset rollback and an APK reinstall do not establish whole-application version management. Deliver and test a versioned offline application release/update/rollback procedure preserving working configuration and records.",
+    "evidence": [
+      "../../../backend/platform_recovery.py",
+      "../../../backend/visual_guide_app.py",
+      "../../../Tools/NavikaLauncher/Program.cs"
+    ],
+    "priority": "P1"
+  },
+  {
+    "id": 30,
+    "status": "PARTIAL",
+    "owner": "UI / backend security + approved deployment architecture",
+    "verified": "Live protected access, superadmin denial, same-origin mutation checks and logout revocation work. Loopback-only server binding, role/device controls and security tests exist.",
+    "remaining": "Not every security regression passed; inspect the failure appendix. No approved security architecture/role matrix was supplied. Verify actual exposed interfaces and the local-loopback trust policy against that design. Do not add a remote/network deployment assumption to a localhost-only result.",
+    "evidence": [
+      "live-checks.json",
+      "backend-tests.xml",
+      "../../../backend/runtime_security.py",
+      "../../../backend/rag_server.py"
+    ],
+    "priority": "P1"
+  },
+  {
+    "id": 31,
+    "status": "PARTIAL",
+    "owner": "UI / backend recovery + Unity transport",
+    "verified": "Guide state persistence, request-id handling, reconnect/resync and lifecycle recovery have software tests. Conversation history is durable rather than only browser memory.",
+    "remaining": "A real interruption/restart/reopen trial with a saved maintenance case and headset was not performed. Review recovery-test failures; then demonstrate UI disconnection indication, restored task state and intact records across the delivered-process restart. Four targeted storage/history checks reproduce in a fresh fixture: unsafe-root expectation, approved guide-image preservation, company history after migration/rollback and company history after reset. These are unresolved regression/contract discrepancies; this audit did not demonstrate live operational data loss.",
+    "evidence": [
+      "backend-tests.xml",
+      "../../../backend/visual_guide_service.py",
+      "../../../backend/visual_transport.py",
+      "../../../backend/platform_recovery.py"
+    ],
+    "priority": "P1"
+  },
+  {
+    "id": 32,
+    "status": "PARTIAL",
+    "owner": "UI / backend operations",
+    "verified": "Application logs, privileged-action audit records, account/reference backups and journalled lifecycle operations exist. Logs include timestamps and selected actor/target details.",
+    "remaining": "The audit event shape does not require a structured outcome and normal login failures are not comprehensively appended by the login route. Several failure returns bypass an audit append. A single trace proving every agreed login/task/update/archive/backup/error event and backup status was not demonstrated. Define the required event matrix and close coverage gaps.",
+    "evidence": [
+      "../../../backend/audit_log.py",
+      "../../../backend/rag_server.py",
+      "../../../backend/platform_recovery.py",
+      "backend-tests.xml"
+    ],
+    "priority": "P1"
+  },
+  {
+    "id": 33,
+    "status": "EXTERNAL",
+    "owner": "Training / project delivery",
+    "verified": "This requires onsite delivery for five Navy/BEL personnel over five days; application source cannot establish it.",
+    "remaining": "Supply the agreed programme, attendance, issued materials and completion sign-off. UI/AI team should provide its operator and troubleshooting training material.",
+    "evidence": [
+      "test-cases.json"
+    ],
+    "priority": "P2"
+  },
+  {
+    "id": 34,
+    "status": "PARTIAL",
+    "owner": "UI / AI documentation + project delivery",
+    "verified": "README, architecture/security/storage guides, knowledge-transfer material and PDF technical guides exist in the repository.",
+    "remaining": "An assembled version-matched operator/training PDF set and printed English manual handover were not verified. Existing documents contain historical behavior alongside current behavior; reconcile with the delivered version and document limitations, recovery, interfaces and the current login/headset workflow.",
+    "evidence": [
+      "../../../README.md",
+      "../../../AI Project KT.md",
+      "../../../docs/PHASE1_SECURITY.md",
+      "test-cases.json"
+    ],
+    "priority": "P2"
+  },
+  {
+    "id": 35,
+    "status": "EXTERNAL",
+    "owner": "Commercial / project delivery",
+    "verified": "The criterion requests a 12-month warranty; this is not established by UI or AI code.",
+    "remaining": "Supply signed scope, commencement event, exclusions, support contact and agreed warranty terms.",
+    "evidence": [
+      "test-cases.json"
+    ],
+    "priority": "P2"
+  },
+  {
+    "id": 36,
+    "status": "EXTERNAL",
+    "owner": "Commercial / lifecycle support",
+    "verified": "The criterion requests a five-year AMC/lifecycle-support arrangement; application functionality does not establish it.",
+    "remaining": "Supply the agreed contract covering software/dependencies, maintenance responsibilities, spares and obsolescence/service provisions.",
+    "evidence": [
+      "test-cases.json"
+    ],
+    "priority": "P2"
+  },
+  {
+    "id": 37,
+    "status": "PARTIAL",
+    "owner": "QA / project lead + UI / AI / Unity",
+    "verified": "All 44 supplied cases were extracted into a traceable matrix, with reproducible software evidence and explicit limitations.",
+    "remaining": "This audit is not a mutually approved QAP/ATP or acceptance sign-off. Approve the configuration, reference baselines, sample data, thresholds and conditional scope changes, assign witnesses/owners and resolve blockers before the trial. The PDF's TC-28 reference to TC-35 for application rollback appears inconsistent: TC-35 is warranty, while TC-29 covers version management.",
+    "evidence": [
+      "test-cases.json",
+      "acceptance-criteria-extracted.txt"
+    ],
+    "priority": "P1"
+  },
+  {
+    "id": 38,
+    "status": "BLOCKED",
+    "owner": "Joint UI / AI / Unity / radar trial",
+    "verified": "Individual software paths are implemented and several UI/live API checks succeed.",
+    "remaining": "No end-to-end identification > question > MR guide > maintenance record > archive/replay trial was completed. Missing ADB, absent physical trial evidence and the demonstrated AI component mismatch prevent an integrated acceptance claim. Execute with approved scenario/users/witnesses after closing those issues.",
+    "evidence": [
+      "live-checks.json",
+      "live-ui.json",
+      "backend-tests.xml"
+    ],
+    "priority": "P1"
+  },
+  {
+    "id": 39,
+    "status": "PARTIAL",
+    "owner": "UI / backend privileged controls",
+    "verified": "Ordinary admin is denied privileged settings in the live API; protected control-room routes and append-mode audit storage exist. Superadmin regression tests were executed.",
+    "remaining": "Several privileged-control tests cannot exercise their intended assertions because old AST fixtures omit current runtime/request dependencies and return setup errors or HTTP 500. Repair those fixtures and rerun authorized/unauthorized actions with identity/time/outcome evidence. Live ordinary-admin denial is confirmed. Append-mode logging is not tamper-proof; stronger immutability is only required if the approved design demands it.",
+    "evidence": [
+      "live-checks.json",
+      "backend-tests.xml",
+      "../../../backend/audit_log.py",
+      "../../../backend/rag_server.py"
+    ],
+    "priority": "P1"
+  },
+  {
+    "id": 40,
+    "status": "PARTIAL",
+    "owner": "UI / backend configuration",
+    "verified": "Runtime schema/value settings, feature flags, announcements and branding upload/reset routes are implemented; values are loaded through settings_store. The live application renders branding and operational pages.",
+    "remaining": "Approved setting/flag/logo values were not supplied and live configuration was intentionally preserved during this audit. Complete the isolated privileged save/reopen/apply tests, investigate current regressions, and distinguish settings that require restart from changes expected immediately.",
+    "evidence": [
+      "backend-tests.xml",
+      "../../../backend/settings_store.py",
+      "../../../backend/rag_server.py",
+      "live-ui.json"
+    ],
+    "priority": "P2"
+  },
+  {
+    "id": 41,
+    "status": "PARTIAL",
+    "owner": "UI / backend spares analytics + reference-data owner",
+    "verified": "The live reference API returns 215 spares and analytics returns six part groups / three subsystem groups; the real Spares page opens. Catalogue/stock/analytics suites were executed.",
+    "remaining": "Counts are availability evidence, not an approved catalogue match. Reconcile part identities/quantities and each usage aggregation against the approved fault/procedure and maintenance records. Investigate any spares-related regression failures in the test appendix.",
+    "evidence": [
+      "live-checks.json",
+      "live-ui.json",
+      "backend-tests.xml",
+      "../../../backend/spare_parts.py"
+    ],
+    "priority": "P2"
+  },
+  {
+    "id": 42,
+    "status": "GAP",
+    "owner": "UI / backend logbook import",
+    "verified": "An isolated real import function accepted valid rows and reported invalid date, missing description and non-record rows. Two identical valid input rows were both imported, with no duplicate warning. The Logbook UI fixture suite passes.",
+    "remaining": "Duplicate detection/reporting is not implemented in this bulk-import path. Agree whether identical records are duplicates or legitimate repeated events, then implement the approved warning/rejection/idempotency rule. Also witness actual template/header mapping at the HTTP upload boundary; the direct-function check does not certify the whole upload path.",
+    "evidence": [
+      "bulk-import-probe.json",
+      "test_logbook_page.cjs.log",
+      "../../../backend/logbook.py"
+    ],
+    "priority": "P2"
+  },
+  {
+    "id": 43,
+    "status": "BLOCKED",
+    "owner": "UI casting + gateway / headset integration",
+    "verified": "The Screen Cast browser fixture suite passes using generated H.264 and mocked device responses; it exercises the browser decoder/renderer without a headset.",
+    "remaining": "Real display/record/replay continuity is blocked by missing ADB and no connected Quest. Restore the approved USB path, verify actual frame continuity and recording/playback, and confirm casting remains separate from the MR instruction/state contract.",
+    "evidence": [
+      "test_screen_cast_page.cjs.log",
+      "live-checks.json",
+      "../../../screen_copy_web/gateway/quest-gateway.mjs"
+    ],
+    "priority": "P1"
+  },
+  {
+    "id": 44,
+    "status": "GAP",
+    "owner": "AI catalogue / routing QA",
+    "verified": "Release gate executed and failed: 92 fault-catalogue failure events plus two safety-routing failures remain in the corrected fixture. Direct production-catalogue reproduction classifies informational FSU/TXPS questions as corrective and returns maintenance/animation identity.",
+    "remaining": "Do not accept TC-44. Correct leading informational versus corrective intent, preserve genuine compound repair requests, and rerun the complete catalogue/alias/safety gate. These failures are independent of the separate DRC/DRCU generated-answer defect.",
+    "evidence": [
+      "backend-tests-rechecks.xml",
+      "backend-tests-rechecks.log",
+      "routing-reproduction.json"
+    ],
+    "priority": "P1"
+  }
+]

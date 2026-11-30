@@ -1,0 +1,49 @@
+{
+  "success": true,
+  "message": "Imported 2 historical defect record(s), skipped 3",
+  "added_count": 2,
+  "skipped": [
+    "Row 3 (bad date): missing or invalid date_occurred (expected YYYY-MM-DD)",
+    "Row 4: missing a defect description",
+    "Row 5: not a valid record"
+  ],
+  "duplicate_input_rows": 2,
+  "duplicate_records_added": 2,
+  "records": [
+    {
+      "ser": "01",
+      "fault_id": null,
+      "record_type": "defect",
+      "date_occurred": "2026-01-15",
+      "defect": "AUDIT synthetic connector fault",
+      "cause": "Synthetic cause",
+      "action_taken": "Synthetic action",
+      "undertaken_by": "audit-fixture",
+      "dart_no": "",
+      "spares_used": "",
+      "taken_on_hand": "",
+      "completed_on": "",
+      "remarks": "",
+      "video": "",
+      "source": "historical_import"
+    },
+    {
+      "ser": "02",
+      "fault_id": null,
+      "record_type": "defect",
+      "date_occurred": "2026-01-15",
+      "defect": "AUDIT synthetic connector fault",
+      "cause": "Synthetic cause",
+      "action_taken": "Synthetic action",
+      "undertaken_by": "audit-fixture",
+      "dart_no": "",
+      "spares_used": "",
+      "taken_on_hand": "",
+      "completed_on": "",
+      "remarks": "",
+      "video": "",
+      "source": "historical_import"
+    }
+  ],
+  "finding": "Duplicate identical rows are accepted without a duplicate warning; invalid date/missing defect/non-dict are reported."
+}

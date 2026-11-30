@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="4" skipped="0" tests="4" time="20.394" timestamp="2026-11-18T09:57:57.109202+05:30" hostname="Edgeforce"><testcase classname="test_phase2_platform" name="test_bad_root_and_immutable_defaults" time="0.378"><failure message="Failed: DID NOT RAISE ValueError">C:\Users\ajay\Development\AI Projects\navika-virtual-assistant\backend\test_phase2_platform.py:256: in test_bad_root_and_immutable_defaults
+    ???
+E   Failed: DID NOT RAISE ValueError</failure></testcase><testcase classname="test_phase2_platform" name="test_approved_guide_audio_and_pictures_survive_new_deployment" time="7.265"><failure message="AssertionError: assert False&#10; +  where False = exists()&#10; +    where exists = (WindowsPath('C:/Users/tharu/AppData/Local/Temp/pytest-of-tharu/pytest-1/test_approved_guide_audio_and_0/managed/ships/e1d56e62-1386-4cc9-b53b-4ca0d3af9142/images') / 'Processed_Dataset/3d asr images/3d asr images/images/Guide_images/manual.png').exists&#10; +      where WindowsPath('C:/Users/tharu/AppData/Local/Temp/pytest-of-tharu/pytest-1/test_approved_guide_audio_and_0/managed/ships/e1d56e62-1386-4cc9-b53b-4ca0d3af9142/images') = &lt;function resolve at 0x00000257377CDA80&gt;('image_base')&#10; +        where &lt;function resolve at 0x00000257377CDA80&gt; = storage.resolve&#10; +      and   'Processed_Dataset/3d asr images/3d asr images/images/Guide_images/manual.png' = &lt;built-in method removeprefix of str object at 0x0000025736B2F730&gt;('data/')&#10; +        where &lt;built-in method removeprefix of str object at 0x0000025736B2F730&gt; = 'data/Processed_Dataset/3d asr images/3d asr images/images/Guide_images/manual.png'.removeprefix">C:\Users\ajay\Development\AI Projects\navika-virtual-assistant\backend\test_phase2_platform.py:696: in test_approved_guide_audio_and_pictures_survive_new_deployment
+    ???
+E   AssertionError: assert False
+E    +  where False = exists()
+E    +    where exists = (WindowsPath('C:/Users/tharu/AppData/Local/Temp/pytest-of-tharu/pytest-1/test_approved_guide_audio_and_0/managed/ships/e1d56e62-1386-4cc9-b53b-4ca0d3af9142/images') / 'Processed_Dataset/3d asr images/3d asr images/images/Guide_images/manual.png').exists
+E    +      where WindowsPath('C:/Users/tharu/AppData/Local/Temp/pytest-of-tharu/pytest-1/test_approved_guide_audio_and_0/managed/ships/e1d56e62-1386-4cc9-b53b-4ca0d3af9142/images') = &lt;function resolve at 0x00000257377CDA80&gt;('image_base')
+E    +        where &lt;function resolve at 0x00000257377CDA80&gt; = storage.resolve
+E    +      and   'Processed_Dataset/3d asr images/3d asr images/images/Guide_images/manual.png' = &lt;built-in method removeprefix of str object at 0x0000025736B2F730&gt;('data/')
+E    +        where &lt;built-in method removeprefix of str object at 0x0000025736B2F730&gt; = 'data/Processed_Dataset/3d asr images/3d asr images/images/Guide_images/manual.png'.removeprefix</failure></testcase><testcase classname="test_phase2_remediation" name="test_company_conversations_survive_migration_reset_and_rollback" time="9.225"><failure message="KeyError: 'Conversation not found'">C:\Users\ajay\Development\AI Projects\navika-virtual-assistant\backend\test_phase2_remediation.py:148: in test_company_conversations_survive_migration_reset_and_rollback
+    ???
+conversations.py:147: in get
+    return _owned(_load(username), conversation_id, username)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+conversations.py:52: in _owned
+    raise KeyError("Conversation not found")
+E   KeyError: 'Conversation not found'</failure></testcase><testcase classname="test_phase2_remediation" name="test_company_history_http_after_reset" time="2.784"><failure message="IndexError: list index out of range">C:\Users\ajay\Development\AI Projects\navika-virtual-assistant\backend\test_phase2_remediation.py:227: in test_company_history_http_after_reset
+    ???
+E   IndexError: list index out of range</failure></testcase></testsuite></testsuites>

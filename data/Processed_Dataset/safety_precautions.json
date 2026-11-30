@@ -1,0 +1,253 @@
+{
+    "document_title": "3D ASR Safety Precautions and Warnings",
+    "source": "3D ASR Technical Manual Part III - Chapter V",
+    "document_number": "INBR 4715 (VII)",
+    "critical_warnings": [
+        {
+            "warning_id": "SAFETY-001",
+            "category": "Electrical Hazard",
+            "severity": "CRITICAL",
+            "warning": "The voltages employed in this Equipment are sufficiently high to endanger human life.",
+            "requirement": "POWER MUST BE SWITCHED OFF before servicing the equipment",
+            "additional_precaution": "GREAT CARE taken when making internal adjustments"
+        },
+        {
+            "warning_id": "SAFETY-002",
+            "category": "Electrical Hazard",
+            "severity": "CRITICAL",
+            "warning": "Voltages of more than 30V RMS or 50 VDC are fatal",
+            "requirement": "Always work in buddy pairs",
+            "additional_precaution": "If possible, electrical supply must be disconnected before doing task on equipment"
+        },
+        {
+            "warning_id": "SAFETY-003",
+            "category": "RF Radiation",
+            "severity": "HIGH",
+            "warning": "Radiation can cause injury to personnel",
+            "requirement": "Check that system is not radiating while personnel do maintenance",
+            "additional_precaution": "Transmission action does not operate when antenna is stopped for maintenance"
+        },
+        {
+            "warning_id": "SAFETY-004",
+            "category": "RF Radiation",
+            "severity": "HIGH",
+            "warning": "Risk of transmitting hazardous radiation when 3D-ASR Subsystem is operating",
+            "requirement": "Transmission action must not operate when antenna is stopped",
+            "additional_precaution": "To avoid injury to persons"
+        },
+        {
+            "warning_id": "SAFETY-005",
+            "category": "Mechanical Hazard",
+            "severity": "HIGH",
+            "warning": "Maintenance tasks in ASG Subsystem require access to Spine or Platform",
+            "requirement": "Access is dangerous when ASG Subsystem is operating",
+            "additional_precaution": "Know safety precautions and access protocol. Remove Interlock Key and keep it safe during maintenance"
+        },
+        {
+            "warning_id": "SAFETY-006",
+            "category": "Mechanical Hazard",
+            "severity": "HIGH",
+            "warning": "Maintenance tasks are dangerous if Subsystem is operating and antenna is rotating",
+            "requirement": "Rotation action does not operate when antenna is stopped",
+            "additional_precaution": "Wind can cause radar rotation - use turning blocking system"
+        },
+        {
+            "warning_id": "SAFETY-007",
+            "category": "Chemical Hazard",
+            "severity": "MEDIUM",
+            "warning": "Detergent is flammable and can cause irritation",
+            "requirement": "Use Nitrile Gloves and Safety glasses when using detergent",
+            "additional_precaution": "Know safety precautions and first aid instructions before use"
+        },
+        {
+            "warning_id": "SAFETY-008",
+            "category": "Chemical Hazard",
+            "severity": "HIGH",
+            "warning": "Cobalt dichloride (11% w/w) in humidity indicator is hazardous",
+            "requirement": "Do not disassemble indicator. Replace and treat as hazardous waste",
+            "additional_precaution": "Possibly carcinogenic. Can cause skin sensitization, asthma. May affect heart, thyroid, bone marrow"
+        },
+        {
+            "warning_id": "SAFETY-009",
+            "category": "Equipment Damage",
+            "severity": "MEDIUM",
+            "warning": "Contact between liquids and electrical equipment can cause damage",
+            "requirement": "Be careful with contact between liquids and electrical equipment",
+            "additional_precaution": "Liquids can cause internal damage or malfunction"
+        },
+        {
+            "warning_id": "SAFETY-010",
+            "category": "Equipment Damage",
+            "severity": "MEDIUM",
+            "warning": "Hanging overhead cables can be damaged",
+            "requirement": "Be careful with overhead hanging cables connected to adjacent components",
+            "additional_precaution": "They can be damaged during maintenance"
+        },
+        {
+            "warning_id": "SAFETY-011",
+            "category": "Weather Hazard",
+            "severity": "MEDIUM",
+            "warning": "Bad weather conditions dangerous for external work",
+            "requirement": "Check weather is good before external maintenance",
+            "additional_precaution": "Wind >10 knots, rain, excessive wet, extreme temperatures are dangerous. Follow local regulations"
+        },
+        {
+            "warning_id": "SAFETY-012",
+            "category": "Mechanical Hazard",
+            "severity": "CRITICAL",
+            "warning": "Suspended loads during Spine/Antenna disassembly",
+            "requirement": "Take precautionary measures for accidental sling breakage",
+            "additional_precaution": "NEVER go under suspended spine. Use structure supports during lug manipulation"
+        },
+        {
+            "warning_id": "SAFETY-013",
+            "category": "Mechanical Hazard",
+            "severity": "CRITICAL",
+            "warning": "Suspended loads during Pedestal disassembly",
+            "requirement": "Take precautionary measures for accidental sling breakage",
+            "additional_precaution": "NEVER go under suspended pedestal"
+        },
+        {
+            "warning_id": "SAFETY-014",
+            "category": "Equipment Protection",
+            "severity": "MEDIUM",
+            "warning": "Water and debris entry into threaded holes",
+            "requirement": "Cover threaded holes during maintenance",
+            "additional_precaution": "Use fixing screws or other protection means"
+        },
+        {
+            "warning_id": "SAFETY-015",
+            "category": "Grounding",
+            "severity": "HIGH",
+            "warning": "Improper earthing can cause electrical hazards",
+            "requirement": "Always check for appropriate earthing connection",
+            "additional_precaution": "Body should be earthed with braided wire of length < 3m"
+        },
+        {
+            "warning_id": "SAFETY-016",
+            "category": "Equipment Access",
+            "severity": "HIGH",
+            "warning": "Opening equipment with power ON",
+            "requirement": "Never open equipment door when Input supply is ON",
+            "additional_precaution": "Switch OFF and verify zero voltage before opening"
+        },
+        {
+            "warning_id": "SAFETY-017",
+            "category": "Cleaning",
+            "severity": "MEDIUM",
+            "warning": "Wet cloth or water can damage equipment",
+            "requirement": "Never use wet cloth or water for cleaning electrical components",
+            "additional_precaution": "Use dry lint-free cloth or specified cleaning agents"
+        }
+    ],
+    "safety_equipment_required": [
+        {
+            "equipment": "Nitrile Gloves",
+            "purpose": "Hand protection, chemical handling",
+            "mandatory_for": [
+                "Chemical handling",
+                "Cleaning with detergents"
+            ]
+        },
+        {
+            "equipment": "Safety Glasses",
+            "purpose": "Eye protection",
+            "mandatory_for": [
+                "Chemical handling",
+                "Compressed air use",
+                "Mechanical work"
+            ]
+        },
+        {
+            "equipment": "Safety Helmet",
+            "purpose": "Head protection",
+            "mandatory_for": [
+                "Elevated work",
+                "Overhead work",
+                "External maintenance"
+            ]
+        },
+        {
+            "equipment": "Safety Harness",
+            "purpose": "Fall protection",
+            "mandatory_for": [
+                "Elevated work",
+                "Spine platform access"
+            ]
+        },
+        {
+            "equipment": "Insulated Gloves and Shoes",
+            "purpose": "Electrical protection",
+            "mandatory_for": [
+                "Electrical work",
+                "Equipment testing"
+            ]
+        },
+        {
+            "equipment": "ESD Kit",
+            "purpose": "Electrostatic discharge protection",
+            "mandatory_for": [
+                "Electronic component handling"
+            ]
+        },
+        {
+            "equipment": "Disposable Mask FFP2",
+            "purpose": "Respiratory protection",
+            "mandatory_for": [
+                "Chemical handling",
+                "Dusty environments"
+            ]
+        }
+    ],
+    "first_aid_electric_shock": [
+        {
+            "step": 1,
+            "action": "SWITCH OFF power immediately",
+            "details": "If not possible, protect yourself with dry insulating material and pull victim clear. DO NOT TOUCH victim with bare hands until clear of conductor. DO NOT WASTE TIME."
+        },
+        {
+            "step": 2,
+            "action": "Position victim",
+            "details": "Place victim in supine position. Keep air passages clear by turning head to one side, opening mouth and clearing it of water, saline, mucus or blood."
+        },
+        {
+            "step": 3,
+            "action": "Clear airways",
+            "details": "If jaw is rigid, force mouth open by pressure on gum behind last molar tooth. Tilt head backward and force jaw forward to prevent airway obstruction."
+        },
+        {
+            "step": 4,
+            "action": "Begin rescue breathing",
+            "details": "Hold chin up and forward, pinch nostrils. Take deep breath and blow into victim's mouth until chest moves up. NEVER ALLOW CHIN TO SAG."
+        },
+        {
+            "step": 5,
+            "action": "Continue rescue breathing",
+            "details": "When chest moves up, withdraw mouth and allow chest to sink back. REPEAT every 3-4 seconds until victim breathes or medical help arrives."
+        },
+        {
+            "step": 6,
+            "action": "Alert medical help",
+            "details": "Have someone else send for doctor. Keep patient warm, loosen clothing. DO NOT give liquids until patient is conscious."
+        }
+    ],
+    "general_safety_practices": [
+        "Always follow General Safety Precautions",
+        "Work in buddy pairs for electrical tasks",
+        "Verify equipment is clean and free from foreign material",
+        "Remove all introduced materials after task completion",
+        "Collect all tools after work and organize back in toolbox",
+        "All wires have labels - verify labels before disconnecting",
+        "Keep and care for every released screw, nut and piece for reassembly",
+        "Check equipment dry and free from dirt",
+        "Keep protective ground wires in good condition",
+        "Clean surfaces with soft cloth - never use trichloroethylene or alcoholic agents on sensitive equipment",
+        "Ensure ladders and access equipment are stable",
+        "Never exceed weight limits of lifting equipment",
+        "Verify zero voltage before touching any electrical connection",
+        "Follow lockout/tagout procedures",
+        "Use appropriate tools for the task",
+        "Store hazardous materials properly",
+        "Dispose of waste according to regulations"
+    ]
+}

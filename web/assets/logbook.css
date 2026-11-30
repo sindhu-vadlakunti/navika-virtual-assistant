@@ -1,0 +1,176 @@
+/* NAVIKA Logbook page layout. The shared page shell and components (header,
+   buttons, summary cards, toolbar, chips, side panel, toast) are in
+   work-pages.css; this file holds what only the Logbook uses. Scoped to
+   #logbook-screen and the record details panel, which script.js moves to
+   <body>. */
+
+/* Raise the page above the sidebar while the import pop-up is open, so its
+   dimmed backdrop covers the whole window. */
+body.logbook-import-open #logbook-screen { z-index:125; }
+
+/* ---------- Month switcher ---------- */
+#logbook-screen .lb-month { display:flex;align-items:center;gap:4px;padding:4px;border:1px solid var(--wp-line);border-radius:13px;background:#fff; }
+#logbook-screen .lb-month button,
+#logbook-screen #logbook-prev-month,
+#logbook-screen #logbook-next-month {
+  display:grid;place-items:center;width:32px;height:32px;min-height:32px;margin:0;padding:0;
+  border:0 !important;border-radius:9px;background:var(--wp-tint) !important;color:var(--wp-blue) !important;box-shadow:none !important;
+  font:800 16px/1 var(--wp-font);letter-spacing:0;cursor:pointer;transition:background .15s,color .15s;transform:none;
+}
+#logbook-screen .lb-month button:hover,
+#logbook-screen #logbook-prev-month:hover,
+#logbook-screen #logbook-next-month:hover { background:var(--wp-blue) !important;color:#fff !important;transform:none; }
+#logbook-screen #logbook-month-label { min-width:112px;color:var(--wp-ink);font-size:12px;font-weight:800;letter-spacing:.08em;line-height:1;text-align:center;text-transform:uppercase; }
+
+#logbook-screen #logbook-message:empty { display:none; }
+#logbook-screen #logbook-message { margin:0 0 16px; }
+
+/* ---------- Records card + right column ---------- */
+#logbook-screen .lb-grid { display:grid;grid-template-columns:minmax(0,1fr) 310px;align-items:start;gap:18px;margin-top:18px; }
+#logbook-screen .lb-records { min-width:0; }
+
+/* Table */
+#logbook-screen .lb-table-wrap { overflow-x:auto; }
+#logbook-screen .lb-table { width:100%;min-width:760px;margin:0;border:0;border-collapse:collapse;background:none; }
+#logbook-screen .lb-table th { padding:12px 16px;border:0;background:var(--wp-head-bg);color:var(--wp-label);font-size:10.5px;font-weight:800;letter-spacing:.14em;text-align:left;text-transform:uppercase;white-space:nowrap; }
+#logbook-screen .lb-table td { padding:14px 16px;border:0;border-top:1px solid var(--wp-row-line);background:none;color:var(--wp-ink);font-size:13px;line-height:1.4;vertical-align:middle; }
+#logbook-screen .lb-table tbody tr { background:none;transition:background .15s; }
+#logbook-screen .lb-table tbody tr:hover,
+#logbook-screen .lb-table tbody tr:hover td { background:var(--wp-hover-bg); }
+#logbook-screen .lb-table tbody tr.lb-empty-row:hover td { background:none; }
+#logbook-screen .lb-table td small { display:block;margin-top:3px;color:var(--wp-muted);font-size:11px;font-weight:600; }
+#logbook-screen .lb-ref { color:var(--wp-blue);font-weight:800;white-space:nowrap; }
+#logbook-screen .lb-ref-content { display:flex;align-items:center;flex-wrap:wrap;gap:5px 7px;min-width:0; }
+#logbook-screen .lb-ref-id { flex:none; }
+#logbook-screen .lb-ref .provenance-badge { flex:none;margin:0;padding:2px 7px;font-size:10px;line-height:1.35;white-space:nowrap; }
+/* Ref, date and status may wrap so the table fits its card; when it overflows,
+   the pinned actions column would otherwise sit on top of the status. */
+#logbook-screen .lb-table td.lb-ref { min-width:0; }
+#logbook-screen .lb-ref small.lb-historical { color:var(--wp-blue); }
+#logbook-screen .lb-date { white-space:normal; }
+#logbook-screen .lb-title { min-width:150px; }
+#logbook-screen .lb-title b { display:block;font-size:13.5px;font-weight:700; }
+#logbook-screen .lb-title span { display:block;margin-top:3px;color:var(--wp-muted);font-size:12px; }
+#logbook-screen .lb-text { max-width:260px;color:#33507a;font-size:12.5px; }
+#logbook-screen .lb-muted { color:var(--wp-muted);font-size:12.5px; }
+#logbook-screen .lb-by { display:flex;align-items:center;gap:9px;font-weight:600;white-space:nowrap; }
+#logbook-screen .lb-av { display:grid;place-items:center;flex:none;width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,var(--wp-blue-2),var(--wp-blue-deep));color:#fff;font-size:11px;font-weight:800;text-transform:uppercase; }
+#logbook-screen .lb-status-date { white-space:nowrap; }
+/* A long status ("Draft — needs confirmation") wraps inside its own cell instead of running under the row actions. */
+#logbook-screen .lb-table td:nth-child(6) > .wp-chip { min-width:0;max-width:100%;white-space:normal;line-height:1.3; }
+
+/* Keep View/Edit/Delete visible while a narrow table scrolls sideways. */
+#logbook-screen .lb-row-actions { white-space:nowrap; }
+#logbook-screen .lb-table th:last-child,
+#logbook-screen .lb-table td.lb-row-actions { position:sticky;right:0;z-index:1;background:#fff;box-shadow:-12px 0 14px -14px rgba(15,62,130,.45); }
+#logbook-screen .lb-table th:last-child { background:var(--wp-head-bg); }
+#logbook-screen .lb-table tbody tr:hover td.lb-row-actions { background:var(--wp-hover-bg); }
+#logbook-screen .lb-row-actions > * + * { margin-left:8px; }
+
+#logbook-screen .lb-pager { display:flex;align-items:center;gap:8px; }
+#logbook-screen .lb-pager button {
+  display:grid;place-items:center;width:30px;height:30px;min-height:30px;margin:0;padding:0;
+  border:1.5px solid var(--wp-line);border-radius:9px;background:#fff;color:var(--wp-blue);box-shadow:none;font:800 16px/1 var(--wp-font);letter-spacing:0;cursor:pointer;
+}
+#logbook-screen .lb-pager button:hover:not(:disabled) { border-color:var(--wp-blue);background:var(--wp-blue);color:#fff;transform:none; }
+#logbook-screen .lb-pager button:disabled { opacity:.4; }
+#logbook-screen #logbook-page-label { color:var(--wp-muted);font-size:12px;font-weight:600; }
+
+/* Right column charts */
+#logbook-screen .lb-rail { display:grid;gap:18px; }
+#logbook-screen .lb-rail-charts { display:grid;gap:18px; }
+#logbook-screen .lb-mini { padding:18px; }
+#logbook-screen .lb-mini h3 { margin:0;color:var(--wp-ink);font-size:14px;font-weight:800; }
+#logbook-screen .lb-mini p { margin:3px 0 0;color:var(--wp-muted);font-size:12px;line-height:1.45; }
+#logbook-screen .lb-donut-row { display:flex;align-items:center;gap:18px;margin-top:16px; }
+#logbook-screen .lb-donut { position:relative;display:block;flex:none;width:104px;height:104px;border-radius:50%;background:var(--pie-gradient);box-shadow:none; }
+#logbook-screen .lb-donut::after { display:none; }
+#logbook-screen .lb-donut strong { position:absolute;inset:14px;display:grid;place-items:center;border-radius:50%;background:#fff;color:var(--wp-ink);font-size:26px;font-weight:800; }
+#logbook-screen .lb-legend { display:grid;flex:1;gap:9px;min-width:0;font-size:12.5px;font-weight:600; }
+#logbook-screen .lb-legend div { display:flex;align-items:center;gap:8px; }
+#logbook-screen .lb-legend i { flex:none;width:9px;height:9px;border-radius:50%; }
+#logbook-screen .lb-legend b { margin-left:auto; }
+#logbook-screen .lb-link-btn {
+  justify-self:start;min-height:0;margin:-6px 0 0 4px;padding:4px 2px;border:0;background:none;box-shadow:none;
+  color:var(--wp-blue);font:700 12.5px var(--wp-font);letter-spacing:0;text-transform:none;text-decoration:underline;text-underline-offset:3px;cursor:pointer;
+}
+#logbook-screen .lb-link-btn:hover { background:none;color:var(--wp-blue-deep);box-shadow:none;transform:none; }
+
+/* ---------- Import pop-up ---------- */
+#logbook-screen .lb-overlay { position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(8,30,70,.45);backdrop-filter:blur(4px);animation:wp-fade .2s; }
+#logbook-screen .lb-overlay[hidden] { display:none; }
+#logbook-screen .lb-modal { width:min(720px,100%);max-height:92vh;overflow:auto;padding:28px;border-radius:26px;background:#fff;box-shadow:0 40px 90px -30px rgba(8,30,70,.7); }
+#logbook-screen .lb-steps { display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0;padding:0;list-style:none; }
+#logbook-screen .lb-steps li { padding:14px;border:1px solid var(--wp-line);border-radius:16px;background:#f4f9ff;color:var(--wp-muted);font-size:12.5px;line-height:1.5; }
+#logbook-screen .lb-steps li b { display:flex;align-items:center;gap:8px;margin-bottom:5px;color:var(--wp-ink);font-size:13.5px; }
+#logbook-screen .lb-steps li b span { display:grid;place-items:center;flex:none;width:22px;height:22px;border-radius:50%;background:var(--wp-blue);color:#fff;font-size:11px; }
+#logbook-screen .lb-steps strong { color:var(--wp-ink);font-weight:700; }
+#logbook-screen .lb-drop { position:relative;display:grid;place-items:center;gap:6px;padding:34px 16px;border:2px dashed #a9c8f3;border-radius:18px;background:var(--wp-soft);text-align:center;cursor:pointer;transition:border-color .18s,background .18s; }
+#logbook-screen .lb-drop:hover,
+#logbook-screen .lb-drop.is-dragging,
+#logbook-screen .lb-drop.has-file { border-color:var(--wp-blue);background:#eef6ff; }
+#logbook-screen .lb-drop:focus-within { border-color:var(--wp-blue-2);box-shadow:0 0 0 4px rgba(42,139,255,.14); }
+/* The real file input covers the whole drop area, so a click browses and a
+   dropped file lands on it natively. */
+#logbook-screen .lb-drop input { position:absolute;inset:0;width:100%;height:100%;min-height:0;margin:0;opacity:0;cursor:pointer; }
+#logbook-screen .lb-drop svg { width:34px;height:34px;fill:none;stroke:var(--wp-blue);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round; }
+#logbook-screen .lb-drop b { color:var(--wp-ink);font-size:14px; }
+#logbook-screen .lb-drop small { color:var(--wp-muted);font-size:12px; }
+#logbook-screen #logbook-import-message { margin-top:12px;font-size:12.5px;font-weight:600; }
+#logbook-screen #logbook-import-message:empty { display:none; }
+#logbook-screen #logbook-import-message.success { color:var(--wp-green); }
+#logbook-screen #logbook-import-message.error { color:#c0392b; }
+#logbook-screen .lb-modal-foot { display:flex;justify-content:flex-end;flex-wrap:wrap;gap:10px;margin-top:20px; }
+
+/* ---------- Record details content ---------- */
+#logbook-detail-overlay #logbook-detail-content { display:grid;gap:14px;margin-top:20px;padding:0; }
+#logbook-detail-overlay #logbook-detail-content .logbook-detail-status { display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;text-align:left;gap:10px;color:var(--wp-muted);font-size:12px;font-weight:700; }
+#logbook-detail-overlay #logbook-detail-content .logbook-detail-section,
+#logbook-detail-overlay #logbook-detail-content .logbook-detail-video,
+#logbook-detail-overlay #logbook-detail-content .logbook-summary-modal-row { margin:0;padding:14px;border:1px solid var(--wp-line);border-radius:14px;background:var(--wp-head-bg); }
+#logbook-detail-overlay #logbook-detail-content .logbook-detail-section > span,
+#logbook-detail-overlay #logbook-detail-content .logbook-detail-video > span { display:block;margin-bottom:8px;color:var(--wp-label);font-size:10.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase; }
+#logbook-detail-overlay #logbook-detail-content dl { display:grid;gap:10px;margin:0; }
+#logbook-detail-overlay #logbook-detail-content dl div { display:block;padding:0;border:0;background:none; }
+#logbook-detail-overlay #logbook-detail-content dt { margin:0;color:var(--wp-muted);font-size:11.5px;font-weight:700; }
+#logbook-detail-overlay #logbook-detail-content dd { margin:2px 0 0;color:var(--wp-ink);font-size:14px;font-weight:600;line-height:1.45;overflow-wrap:anywhere; }
+#logbook-detail-overlay #logbook-detail-content .logbook-summary-modal-list { display:grid;gap:12px; }
+/* Status badge inside the panel reuses the table chip look. */
+#logbook-detail-overlay #logbook-detail-content .logbook-status { display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border:0;border-radius:999px;background:var(--wp-orange-bg);color:var(--wp-orange);font-size:10.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase; }
+#logbook-detail-overlay #logbook-detail-content .logbook-status::before { content:"";width:6px;height:6px;border-radius:50%;background:currentColor; }
+#logbook-detail-overlay #logbook-detail-content .logbook-status--resolved { background:var(--wp-green-bg);color:var(--wp-green); }
+#logbook-detail-overlay #logbook-detail-content .logbook-status--reported { background:var(--wp-blue-bg);color:var(--wp-blue); }
+#logbook-detail-overlay #logbook-detail-content .logbook-status--draft { background:var(--wp-grey-bg);color:var(--wp-grey); }
+
+/* ---------- Responsive ---------- */
+/* Between 1400px and 1600px the table shares the row with the chart column,
+   so tighten its spacing to keep all seven columns in view. */
+@media (min-width:1401px) and (max-width:1600px) {
+  #logbook-screen .lb-grid { grid-template-columns:minmax(0,1fr) 280px;gap:16px; }
+  #logbook-screen .lb-donut-row { gap:14px; }
+  #logbook-screen .lb-table { min-width:0; }
+  #logbook-screen .lb-table th,
+  #logbook-screen .lb-table td { padding-inline:10px; }
+  #logbook-screen .lb-table th:first-child,
+  #logbook-screen .lb-table td:first-child { padding-left:16px; }
+  #logbook-screen .lb-table td { font-size:12.5px; }
+  #logbook-screen .lb-title b { font-size:13px; }
+  #logbook-screen .wp-chip { gap:5px;padding:4px 9px;font-size:10px;letter-spacing:.05em; }
+  #logbook-screen .lb-row-actions > * + * { margin-left:6px; }
+  #logbook-screen .lb-row-actions .wp-ib { width:32px;height:32px;min-height:32px; }
+  #logbook-screen .lb-row-actions .wp-ib--text { width:auto;padding:0 12px; }
+  #logbook-screen .lb-by { gap:7px; }
+  #logbook-screen .lb-av { width:26px;height:26px; }
+}
+/* At laptop widths (1366, 1280) seven table columns and the chart column do
+   not fit side by side, so the charts move below the table to keep the table
+   whole. The summary cards stay four across until 1200px (work-pages.css). */
+@media (max-width:1400px) {
+  #logbook-screen .lb-grid { grid-template-columns:minmax(0,1fr); }
+  #logbook-screen .lb-rail-charts { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media (max-width:860px) {
+  #logbook-screen .lb-rail-charts { grid-template-columns:minmax(0,1fr); }
+  #logbook-screen .lb-steps { grid-template-columns:minmax(0,1fr); }
+  #logbook-screen .lb-modal { padding:22px; }
+}

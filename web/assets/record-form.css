@@ -1,0 +1,117 @@
+/* NAVIKA maintenance record form (Logbook New entry / Edit, Maintenance
+   completion, Assistant Record work): one dialog shown in four steps.
+   Scoped to #logbook-add-card so it outranks the earlier form layers.
+   Colours come from the shared work-page variables (work-pages.css). */
+body.app-shell-active #logbook-add-card.logbook-form-overlay {
+  position:fixed;inset:0;z-index:1200;align-items:center;justify-content:center;margin:0;padding:20px;
+  border:0;border-radius:0;background:rgba(8,30,70,.45) !important;backdrop-filter:blur(4px);box-shadow:none;
+}
+#logbook-add-card .logbook-form-backdrop { position:absolute;inset:0;background:none; }
+#logbook-add-card .lb-record {
+  position:relative;display:flex;flex-direction:column;width:min(880px,100%);max-width:none;max-height:94vh;margin:0;padding:0;overflow:hidden;
+  border:0;border-radius:26px;background:#fff;color:var(--wp-ink);box-shadow:0 40px 90px -30px rgba(8,30,70,.7);
+  font-family:var(--wp-font);animation:wp-fade .2s;
+}
+#logbook-add-card .lb-record * { font-family:var(--wp-font); }
+
+/* Heading, intro and step tabs */
+#logbook-add-card .lb-record-head { flex:none;padding:24px 28px 0; }
+#logbook-add-card .logbook-form-header { display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin:0;padding:0;border:0; }
+#logbook-add-card .logbook-form-header .logbook-eyebrow { display:block;color:var(--wp-blue);font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase; }
+#logbook-add-card .logbook-form-header h2 { margin:4px 0 0;color:var(--wp-ink);font-size:21px;font-weight:800;letter-spacing:0;line-height:1.3;text-transform:none; }
+#logbook-add-card .logbook-form-close {
+  display:grid;place-items:center;flex:none;width:36px;height:36px;min-height:36px;margin:0;padding:0;
+  border:1.5px solid var(--wp-line) !important;border-radius:10px;background:#fff !important;color:var(--wp-muted) !important;box-shadow:none !important;font-size:18px;cursor:pointer;
+}
+#logbook-add-card .logbook-form-close:hover { border-color:var(--wp-blue) !important;color:var(--wp-blue) !important;transform:none; }
+#logbook-add-card .logbook-form-intro { margin:10px 0 0;color:var(--wp-muted);font-size:13px;line-height:1.6; }
+#logbook-add-card .req { margin-left:4px;color:var(--wp-red-text);font-size:inherit;font-weight:800;font-style:normal;letter-spacing:0; }
+#logbook-add-card .lb-record-steps { display:flex;gap:8px;margin-top:18px;padding-bottom:2px;overflow-x:auto; }
+#logbook-add-card .lb-record-steps button {
+  display:flex;align-items:center;gap:9px;flex:none;height:auto;min-height:0;margin:0;padding:10px 14px;
+  border:1.5px solid var(--wp-line);border-radius:12px;background:#fff;color:var(--wp-muted);box-shadow:none;
+  font-size:12.5px;font-weight:800;letter-spacing:0;text-transform:none;white-space:nowrap;cursor:pointer;transition:background .15s,border-color .15s,color .15s;
+}
+#logbook-add-card .lb-record-steps button span { display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--wp-tint);color:var(--wp-blue);font-size:11px; }
+#logbook-add-card .lb-record-steps button:hover { border-color:#a9c8f3;color:var(--wp-blue);background:#fff;transform:none; }
+#logbook-add-card .lb-record-steps button.is-active { border-color:#a9c8f3;background:#eaf3ff;color:var(--wp-blue); }
+#logbook-add-card .lb-record-steps button.is-active span { background:var(--wp-blue);color:#fff; }
+#logbook-add-card .lb-record-steps button.is-invalid { border-color:#f0b5b0;background:#fff5f4;color:var(--wp-red-text); }
+#logbook-add-card .lb-record-steps button.is-invalid span { background:var(--wp-red-bg);color:var(--wp-red-text); }
+
+/* Step content */
+#logbook-add-card .lb-record-body { flex:1;min-height:0;overflow-y:auto;padding:20px 28px; }
+#logbook-add-card .lb-record-pane[hidden] { display:none; }
+#logbook-add-card .lb-record-pane { animation:wp-fade .2s; }
+#logbook-add-card .logbook-form-grid { display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:0; }
+#logbook-add-card .logbook-form-span-2 { grid-column:span 2; }
+#logbook-add-card .logbook-form-span-3 { grid-column:1/-1; }
+#logbook-add-card .field { display:grid;align-content:start;gap:7px;min-width:0;margin:0; }
+#logbook-add-card .field label { margin:0;color:#4f648a;font-size:11px;font-weight:800;letter-spacing:.1em;line-height:1.3;text-transform:uppercase; }
+#logbook-add-card .field label .req-conditional { letter-spacing:0;text-transform:none; }
+#logbook-add-card .field input,
+#logbook-add-card .field select,
+#logbook-add-card .field textarea {
+  box-sizing:border-box;width:100%;min-height:46px;margin:0;padding:12px 14px;
+  border:1.5px solid var(--wp-line);border-radius:12px;background:var(--wp-soft);color:var(--wp-ink);box-shadow:none;outline:0;
+  font-size:14px;font-weight:500;letter-spacing:0;transition:border-color .15s,background .15s,box-shadow .15s;
+}
+#logbook-add-card .field select { padding-right:32px; }
+#logbook-add-card .field textarea { min-height:96px;line-height:1.5;resize:vertical; }
+#logbook-add-card .field input:focus,
+#logbook-add-card .field select:focus,
+#logbook-add-card .field textarea:focus { border-color:var(--wp-blue-2);background:#fff;box-shadow:0 0 0 4px rgba(42,139,255,.14);outline:0; }
+#logbook-add-card .field.field-invalid input,
+#logbook-add-card .field.field-invalid select,
+#logbook-add-card .field.field-invalid textarea { border-color:var(--wp-red);background:#fff7f6;box-shadow:0 0 0 3px rgba(229,52,45,.12); }
+#logbook-add-card .field.field-invalid label { color:var(--wp-red-text); }
+#logbook-add-card .logbook-form-hint { color:var(--wp-muted);font-size:11.5px;line-height:1.5; }
+
+/* Parts and close-out boxes */
+#logbook-add-card .logbook-parts-editor,
+#logbook-add-card .logbook-verification-editor { margin:0;padding:18px;border:1px solid var(--wp-line);border-radius:18px;background:var(--wp-soft);box-shadow:none; }
+#logbook-add-card .logbook-parts-editor.field-invalid { outline:2px solid var(--wp-red);outline-offset:4px; }
+#logbook-add-card .logbook-form-section-heading { display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin:0 0 14px; }
+#logbook-add-card .logbook-form-section-heading span { display:block;color:var(--wp-blue);font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase; }
+#logbook-add-card .logbook-form-section-heading h3 { margin:4px 0 0;color:var(--wp-ink);font-size:15px;font-weight:800;letter-spacing:0;text-transform:none; }
+#logbook-add-card #lb-add-part-btn {
+  height:38px;min-height:38px;margin:0;padding:0 14px;border:1.5px solid var(--wp-line);border-radius:12px;background:#fff;color:var(--wp-ink);box-shadow:none;
+  font-size:13px;font-weight:700;letter-spacing:0;text-transform:none;cursor:pointer;
+}
+#logbook-add-card #lb-add-part-btn:hover { border-color:var(--wp-blue-2);color:var(--wp-blue);background:#f4f9ff;transform:none; }
+#logbook-add-card .logbook-no-parts { display:flex;align-items:center;gap:10px;margin:0 0 4px;color:var(--wp-ink);font-size:13px;font-weight:700;letter-spacing:0;text-transform:none;cursor:pointer; }
+#logbook-add-card .logbook-no-parts input { width:18px;height:18px;min-height:0;accent-color:var(--wp-blue); }
+
+/* Footer: Back | Step n of 4 | Save as draft | Next / Save entry */
+#logbook-add-card #logbook-form-message { margin:16px 0 0; }
+#logbook-add-card #logbook-form-message:empty { display:none; }
+#logbook-add-card .lb-record-foot { display:flex;align-items:center;gap:10px;flex:none;margin:0;padding:16px 28px;border-top:1px solid var(--wp-line);background:#fff; }
+#logbook-add-card .lb-record-spacer { flex:1; }
+#logbook-add-card .lb-record-note { color:var(--wp-muted);font-size:12px;font-weight:600; }
+#logbook-add-card .lb-record-foot button {
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;width:auto;height:42px;min-height:42px;margin:0;padding:0 18px;
+  border:1.5px solid var(--wp-line) !important;border-radius:12px;background:#fff !important;color:var(--wp-ink) !important;box-shadow:none !important;
+  font-size:13px;font-weight:700;letter-spacing:0;text-transform:none;white-space:nowrap;cursor:pointer;transition:border-color .18s,color .18s,background .18s,transform .18s;
+}
+#logbook-add-card .lb-record-foot button[hidden] { display:none; }
+#logbook-add-card .lb-record-foot button:hover { border-color:var(--wp-blue-2) !important;background:#f4f9ff !important;color:var(--wp-blue) !important;transform:none; }
+#logbook-add-card .lb-record-foot button.primary {
+  border-color:var(--wp-blue-deep) !important;background:linear-gradient(135deg,var(--wp-blue-2),var(--wp-blue-deep)) !important;color:#fff !important;
+  box-shadow:0 12px 22px -12px rgba(11,91,211,.85) !important;
+}
+#logbook-add-card .lb-record-foot button.primary:hover { background:linear-gradient(135deg,#3a96ff,var(--wp-blue-deep)) !important;color:#fff !important;transform:translateY(-1px); }
+#logbook-add-card .lb-record-foot button:disabled { opacity:.55;cursor:not-allowed; }
+
+@media (max-width:860px) {
+  #logbook-add-card .logbook-form-grid { grid-template-columns:minmax(0,1fr); }
+  #logbook-add-card .logbook-form-span-2 { grid-column:auto; }
+  #logbook-add-card .lb-record-head { padding:20px 20px 0; }
+  #logbook-add-card .lb-record-body { padding:18px 20px; }
+  #logbook-add-card .lb-record-foot { flex-direction:row !important;flex-wrap:wrap;align-items:center;padding:14px 20px; }
+  #logbook-add-card .lb-record-foot button { width:auto !important;padding:0 14px; }
+  #logbook-add-card .lb-record-note { order:-1;flex-basis:100%; }
+}
+@media (prefers-reduced-motion:reduce) {
+  #logbook-add-card .lb-record,
+  #logbook-add-card .lb-record-pane { animation:none; }
+}

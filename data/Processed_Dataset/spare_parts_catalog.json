@@ -1,0 +1,674 @@
+{
+    "document_title": "3D ASR Spare Parts Reference",
+    "source": "3D-ASR Brochure D Level",
+    "critical_onboard_spares": {
+        "description": "Essential spare parts to be kept onboard for immediate replacement",
+        "quantity_per_system": 1,
+        "spares": [
+            {
+                "id": "ONB-001",
+                "item": "TX Power Supply",
+                "subsystem": "AAG - Power Amplifier Group",
+                "criticality": "HIGH",
+                "qty": 1
+            },
+            {
+                "id": "ONB-002",
+                "item": "Generic Processor Board – RPG",
+                "subsystem": "PCR - Receiver and Processing Group",
+                "criticality": "HIGH",
+                "qty": 1
+            },
+            {
+                "id": "ONB-003",
+                "item": "Digital Synthesiser Card",
+                "subsystem": "PCR - Synthesis and Control Group",
+                "criticality": "HIGH",
+                "qty": 1
+            },
+            {
+                "id": "ONB-004",
+                "item": "Digital Receiver Card",
+                "subsystem": "PCR - Receiver and Processing Group",
+                "criticality": "HIGH",
+                "qty": 1
+            },
+            {
+                "id": "ONB-005",
+                "item": "Frequency Synthesiser Unit",
+                "subsystem": "PCR - Synthesis and Control Group",
+                "criticality": "HIGH",
+                "qty": 1
+            },
+            {
+                "id": "ONB-006",
+                "item": "Receiver Control Unit",
+                "subsystem": "PCR - Receiver and Processing Group",
+                "criticality": "HIGH",
+                "qty": 1
+            },
+            {
+                "id": "ONB-007",
+                "item": "Receiver Unit",
+                "subsystem": "PCR - Receiver and Processing Group",
+                "criticality": "HIGH",
+                "qty": 1
+            },
+            {
+                "id": "ONB-008",
+                "item": "Power Supply SCG/RPG",
+                "subsystem": "PCR",
+                "criticality": "HIGH",
+                "qty": 1
+            },
+            {
+                "id": "ONB-009",
+                "item": "Synchronism and Interface Control Unit",
+                "subsystem": "PCR - Synthesis and Control Group",
+                "criticality": "HIGH",
+                "qty": 1
+            },
+            {
+                "id": "ONB-010",
+                "item": "Equipment Control and Bite Unit",
+                "subsystem": "PCR - Synthesis and Control Group",
+                "criticality": "HIGH",
+                "qty": 1
+            },
+            {
+                "id": "ONB-011",
+                "item": "Switch / Router",
+                "subsystem": "CPR",
+                "criticality": "HIGH",
+                "qty": 1
+            },
+            {
+                "id": "ONB-012",
+                "item": "Display and Keyboard Assembly",
+                "subsystem": "CPR",
+                "criticality": "MEDIUM",
+                "qty": 1
+            },
+            {
+                "id": "ONB-013",
+                "item": "Uninterrupted Power Supply",
+                "subsystem": "UPS",
+                "criticality": "HIGH",
+                "qty": 1
+            }
+        ]
+    },
+    "special_maintenance_tools": {
+        "description": "Special tools and test equipment for onboard maintenance",
+        "tools": [
+            {
+                "id": "SMT-001",
+                "tool_name": "Pedestal Lifting Elements",
+                "usage": "Lifting and positioning pedestal during installation/maintenance",
+                "safety_note": "Load test to 1.5x capacity required"
+            },
+            {
+                "id": "SMT-002",
+                "tool_name": "Antenna Horizontal Lifting Elements",
+                "usage": "Horizontal lifting of antenna spine",
+                "safety_note": "Never go under suspended load"
+            },
+            {
+                "id": "SMT-003",
+                "tool_name": "Inclined Antenna Lifting Elements",
+                "usage": "Lifting antenna at angles during assembly",
+                "safety_note": "Check sling condition before use"
+            },
+            {
+                "id": "SMT-004",
+                "tool_name": "Rotary Joint Extraction Jack",
+                "usage": "Extraction and installation of RJSRA",
+                "safety_note": "Ensure proper alignment before extraction"
+            },
+            {
+                "id": "SMT-005",
+                "tool_name": "Bolt Extractor",
+                "usage": "Remove seized or damaged bolts",
+                "safety_note": "Use appropriate size"
+            },
+            {
+                "id": "SMT-006",
+                "tool_name": "Special 32 Key",
+                "usage": "Special wrench for specific fasteners",
+                "safety_note": "OEM specific tool"
+            },
+            {
+                "id": "SMT-007",
+                "tool_name": "Grease Injector Refilling Kit",
+                "usage": "Refill grease in pedestal lubrication system",
+                "grease_type": "As per technical manual specification"
+            },
+            {
+                "id": "SMT-008",
+                "tool_name": "Motor/Gearbox Maintenance Kit",
+                "usage": "Maintenance and repair of pedestal motors and gearbox",
+                "includes": "Specialized tools for motor removal and servicing"
+            }
+        ]
+    },
+    "base_and_depot_spares": {
+        "description": "Comprehensive spare parts list for base/depot level repairs",
+        "total_line_items": 97,
+        "categories": {
+            "antenna_components": {
+                "items": [
+                    {
+                        "item_id": "104100002507",
+                        "description": "Antenna Array Rows",
+                        "qty": 36
+                    },
+                    {
+                        "item_id": "104100002512",
+                        "description": "Sidelobe Blanking Antenna",
+                        "qty": 12
+                    },
+                    {
+                        "item_id": "104100002522",
+                        "description": "Isolator",
+                        "qty": 27
+                    },
+                    {
+                        "item_id": "104100002523",
+                        "description": "Phase Trimmer",
+                        "qty": 27
+                    }
+                ]
+            },
+            "beamforming_units": {
+                "items": [
+                    {
+                        "item_id": "104100002612",
+                        "description": "Dual Beamforming Unit",
+                        "qty": 12
+                    },
+                    {
+                        "item_id": "104100002613",
+                        "description": "Single Beamforming Unit",
+                        "qty": 12
+                    },
+                    {
+                        "item_id": "104100002516",
+                        "description": "Row Front-End Sum",
+                        "qty": 6
+                    },
+                    {
+                        "item_id": "104100002517",
+                        "description": "Row Front-End Diff",
+                        "qty": 12
+                    }
+                ]
+            },
+            "rf_components": {
+                "items": [
+                    {
+                        "item_id": "104100002518",
+                        "description": "4-Way RF Combiner",
+                        "qty": 14
+                    },
+                    {
+                        "item_id": "104100002520",
+                        "description": "4 Way RF Splitter",
+                        "qty": 12
+                    },
+                    {
+                        "item_id": "104100002553",
+                        "description": "4 Way RF Power Splitter N-SMA",
+                        "qty": 6
+                    }
+                ]
+            },
+            "transmitter_components": {
+                "items": [
+                    {
+                        "item_id": "104100002539",
+                        "description": "Power Amplifier 1KW L Band",
+                        "qty": 14
+                    },
+                    {
+                        "item_id": "104100002543",
+                        "description": "TX Power Supply",
+                        "qty": 6
+                    },
+                    {
+                        "item_id": "104100002541",
+                        "description": "TX Module Interface Board",
+                        "qty": 6
+                    },
+                    {
+                        "item_id": "104100002538",
+                        "description": "TX Rack",
+                        "qty": 6
+                    },
+                    {
+                        "item_id": "104100002542",
+                        "description": "PA Front Assy",
+                        "qty": 12
+                    },
+                    {
+                        "item_id": "104100002551",
+                        "description": "Intermediate Power Amplifier",
+                        "qty": 6
+                    }
+                ]
+            },
+            "control_bite_units": {
+                "items": [
+                    {
+                        "item_id": "104100002527",
+                        "description": "Row Control and BITE Unit",
+                        "qty": 12
+                    },
+                    {
+                        "item_id": "104100002529",
+                        "description": "RCBU Control & Power Assembly",
+                        "qty": 18
+                    },
+                    {
+                        "item_id": "104100002530",
+                        "description": "Row Control and BITE Unit with Loads",
+                        "qty": 6
+                    },
+                    {
+                        "item_id": "104100002547",
+                        "description": "Global Control and BITE Unit",
+                        "qty": 6
+                    }
+                ]
+            },
+            "signal_distribution": {
+                "items": [
+                    {
+                        "item_id": "104100002548",
+                        "description": "Channel Combination and Amplification Unit",
+                        "qty": 12
+                    },
+                    {
+                        "item_id": "104100002549",
+                        "description": "SLB Amplification and Monitoring Unit",
+                        "qty": 6
+                    },
+                    {
+                        "item_id": "104100002550",
+                        "description": "RF Distribution and Monitoring Unit",
+                        "qty": 6
+                    },
+                    {
+                        "item_id": "104100002535",
+                        "description": "SLB Front-End Assy",
+                        "qty": 6
+                    }
+                ]
+            },
+            "power_supplies": {
+                "items": [
+                    {
+                        "item_id": "104100002555",
+                        "description": "24V Power Supply Assembly",
+                        "qty": 6
+                    },
+                    {
+                        "item_id": "104100002556",
+                        "description": "-65V Power Supply Assembly",
+                        "qty": 6
+                    },
+                    {
+                        "item_id": "104100002552",
+                        "description": "SDR Power Supply Assy",
+                        "qty": 12
+                    },
+                    {
+                        "item_id": "104100002586",
+                        "description": "Power Supply Assy RPG/SCG",
+                        "qty": 14
+                    }
+                ]
+            },
+            "environmental_control": {
+                "items": [
+                    {
+                        "item_id": "104100002564",
+                        "description": "Air Drying and Pressurizing Unit",
+                        "qty": 6
+                    },
+                    {
+                        "item_id": "104100003843",
+                        "description": "Temperature and Humidity Sensor Board",
+                        "qty": 7
+                    },
+                    {
+                        "item_id": "104100002560",
+                        "description": "Remote Thermostat 20/+60°C MOD KP",
+                        "qty": 8
+                    },
+                    {
+                        "item_id": "104100002561",
+                        "description": "Remote Thermostat -5/+20°C MOD KP",
+                        "qty": 8
+                    },
+                    {
+                        "item_id": "104100002562",
+                        "description": "Optical Smoke Detector 9/33V Series 65LED",
+                        "qty": 8
+                    },
+                    {
+                        "item_id": "104100002563",
+                        "description": "Power Distribution Panel",
+                        "qty": 6
+                    },
+                    {
+                        "item_id": "474000000496",
+                        "description": "Anti-Condensation Fan Heater",
+                        "qty": 8
+                    }
+                ]
+            },
+            "mechanical_assemblies": {
+                "items": [
+                    {
+                        "item_id": "104100002567",
+                        "description": "Rotary Joint and Slip Ring Assembly",
+                        "qty": 6
+                    },
+                    {
+                        "item_id": "104100002569",
+                        "description": "Turning Control Unit",
+                        "qty": 7
+                    },
+                    {
+                        "item_id": "104100002570",
+                        "description": "TCU Motor Drive (Variator-1)",
+                        "qty": 7
+                    },
+                    {
+                        "item_id": "104100002571",
+                        "description": "TCU Motor Drive (Variator-2)",
+                        "qty": 7
+                    }
+                ]
+            },
+            "receiver_processor_group": {
+                "items": [
+                    {
+                        "item_id": "104100002575",
+                        "description": "Generic Processor Board – RPG/SCG",
+                        "qty": 31
+                    },
+                    {
+                        "item_id": "104100002576",
+                        "description": "Receiver Control Unit – RPG",
+                        "qty": 8
+                    },
+                    {
+                        "item_id": "104100002577",
+                        "description": "Receiver Unit – RPG",
+                        "qty": 12
+                    },
+                    {
+                        "item_id": "104100002578",
+                        "description": "Local Oscillators Distribution Unit - RPG",
+                        "qty": 12
+                    },
+                    {
+                        "item_id": "104100002579",
+                        "description": "STC Unit - RPG",
+                        "qty": 12
+                    },
+                    {
+                        "item_id": "104100002580",
+                        "description": "Digital Receiver Card",
+                        "qty": 10
+                    }
+                ]
+            },
+            "synthesis_control_group": {
+                "items": [
+                    {
+                        "item_id": "104100002587",
+                        "description": "Synchronism and Interface Control Unit",
+                        "qty": 6
+                    },
+                    {
+                        "item_id": "104100002588",
+                        "description": "Equipment Control and BITE Unit",
+                        "qty": 6
+                    },
+                    {
+                        "item_id": "104100002589",
+                        "description": "Intermediate Frequency Adaptation Unit",
+                        "qty": 12
+                    },
+                    {
+                        "item_id": "104100002590",
+                        "description": "Frequency Up-Conversion Unit",
+                        "qty": 12
+                    },
+                    {
+                        "item_id": "104100002591",
+                        "description": "Radio Frequency Output Unit",
+                        "qty": 12
+                    },
+                    {
+                        "item_id": "104100002592",
+                        "description": "Local Oscillator Unit",
+                        "qty": 12
+                    },
+                    {
+                        "item_id": "104100002598",
+                        "description": "Digital Synthesizer Card",
+                        "qty": 7
+                    },
+                    {
+                        "item_id": "104100002593",
+                        "description": "Frequency Synthesizer Unit",
+                        "qty": 6
+                    },
+                    {
+                        "item_id": "104100002584",
+                        "description": "Turning Signal Unit",
+                        "qty": 12
+                    },
+                    {
+                        "item_id": "104100002595",
+                        "description": "ECMR Process Communication Control Module",
+                        "qty": 12
+                    }
+                ]
+            },
+            "central_processor": {
+                "items": [
+                    {
+                        "item_id": "104100002602",
+                        "description": "Switch / Router",
+                        "qty": 7
+                    },
+                    {
+                        "item_id": "104100002601",
+                        "description": "Central Processor Rack",
+                        "qty": 8
+                    },
+                    {
+                        "item_id": "104100002606",
+                        "description": "Display & Keyboard Assembly",
+                        "qty": 8
+                    },
+                    {
+                        "item_id": "104100002604",
+                        "description": "Uninterrupted Power Supply – 1KVA",
+                        "qty": 9
+                    },
+                    {
+                        "item_id": "104100002605",
+                        "description": "Processing Unit",
+                        "qty": 14
+                    }
+                ]
+            },
+            "engineering_console": {
+                "items": [
+                    {
+                        "item_id": "458800001099",
+                        "description": "24\" Rugged Monitor",
+                        "qty": 6
+                    },
+                    {
+                        "item_id": "458800001100",
+                        "description": "MFC PC Assembly",
+                        "qty": 6
+                    },
+                    {
+                        "item_id": "458800001098",
+                        "description": "Digital to Analog Video Convertor",
+                        "qty": 6
+                    },
+                    {
+                        "item_id": "470000000438",
+                        "description": "MFC Power ON/OFF Toggle Switch",
+                        "qty": 20
+                    },
+                    {
+                        "item_id": "104100003851",
+                        "description": "Keyboard and Trackball",
+                        "qty": 10
+                    },
+                    {
+                        "item_id": "458800001101",
+                        "description": "NIU PC Assembly",
+                        "qty": 6
+                    },
+                    {
+                        "item_id": "446000001549",
+                        "description": "8 Channel Serial Interface Card",
+                        "qty": 6
+                    },
+                    {
+                        "item_id": "458800001104",
+                        "description": "Analog Signal Distribution Board",
+                        "qty": 6
+                    },
+                    {
+                        "item_id": "458700000276",
+                        "description": "16 Port Ethernet Switch",
+                        "qty": 6
+                    }
+                ]
+            },
+            "power_units": {
+                "items": [
+                    {
+                        "item_id": "458800001029",
+                        "description": "Power Adaptation Unit (PAU)",
+                        "qty": 8
+                    },
+                    {
+                        "item_id": "470000000440",
+                        "description": "PAU Rotary Switch",
+                        "qty": 8
+                    },
+                    {
+                        "item_id": "456600000208",
+                        "description": "PAU Circuit Breaker",
+                        "qty": 8
+                    },
+                    {
+                        "item_id": "458800001112",
+                        "description": "7KVA UPS Assembly",
+                        "qty": 6
+                    },
+                    {
+                        "item_id": "104100003848",
+                        "description": "7KVA UPS Power Board PCB",
+                        "qty": 16
+                    },
+                    {
+                        "item_id": "104100003849",
+                        "description": "7KVA UPS Control Board PCB",
+                        "qty": 16
+                    },
+                    {
+                        "item_id": "495000000677",
+                        "description": "Isolation Transformer",
+                        "qty": 12
+                    },
+                    {
+                        "item_id": "470000000437",
+                        "description": "UPS Safety Switch",
+                        "qty": 8
+                    },
+                    {
+                        "item_id": "457500000208",
+                        "description": "Battery for UPS (12V/26AH)",
+                        "qty": 6
+                    }
+                ]
+            },
+            "sensors_switches": {
+                "items": [
+                    {
+                        "item_id": "457600000598",
+                        "description": "Level Sensor",
+                        "qty": 6
+                    },
+                    {
+                        "item_id": "102200000432",
+                        "description": "Proximity Switches",
+                        "qty": 14
+                    },
+                    {
+                        "item_id": "102200000433",
+                        "description": "Mini Compact Limit Switches IP67",
+                        "qty": 14
+                    },
+                    {
+                        "item_id": "102200000434",
+                        "description": "Diffused Lamp",
+                        "qty": 14
+                    },
+                    {
+                        "item_id": "104100003854",
+                        "description": "Hooter",
+                        "qty": 6
+                    }
+                ]
+            },
+            "miscellaneous": {
+                "items": [
+                    {
+                        "item_id": "104100003850",
+                        "description": "Power Distribution System 24VDC, 150W",
+                        "qty": 6
+                    },
+                    {
+                        "item_id": "104100003852",
+                        "description": "SMPS for NIU-PC",
+                        "qty": 6
+                    },
+                    {
+                        "item_id": "451500000173",
+                        "description": "EMI EMC Filter",
+                        "qty": 6
+                    },
+                    {
+                        "item_id": "474000000497",
+                        "description": "Fan for EC",
+                        "qty": 6
+                    },
+                    {
+                        "item_id": "104100002611",
+                        "description": "PMC Starlink Communication Board",
+                        "qty": 6
+                    },
+                    {
+                        "item_id": "104100003844",
+                        "description": "PMC LAN Switch Board",
+                        "qty": 7
+                    }
+                ]
+            }
+        }
+    }
+}

@@ -1,0 +1,298 @@
+{
+    "document_title": "3D ASR System Specifications",
+    "source": "3D ASR User Handbook - Chapter I",
+    "document_number": "INBR 4715 (II)",
+    "system_overview": {
+        "name": "3D Air Surveillance Radar (3D ASR)",
+        "type": "Modular, Pulsed, Solid-State, Medium and Long-Range Radar",
+        "band": "C/D Band (L-band)",
+        "technology": "Solid-state with latest ECCM technology",
+        "primary_function": "Air/Surface surveillance for Indian Naval surface platforms",
+        "secondary_radar": "Supports IFF Mk XII(S) co-mounted antenna"
+    },
+    "technical_specifications": {
+        "frequency": {
+            "band": "C/D Band",
+            "description": "L-band operation with frequency agility"
+        },
+        "power_supply": {
+            "input_options": [
+                "380 VAC ± 10%, 3-Phase, 50 Hz ± 5%",
+                "415 VAC ± 10%, 3-Phase, 50 Hz ± 5%",
+                "440 VAC ± 10%, 3-Phase, 60 Hz ± 5%"
+            ],
+            "internal_generation": "Power Adaptation Units (PAUs), UPS, Energy Distribution Rack (EDR)"
+        },
+        "antenna": {
+            "type": "Phased Array",
+            "steering": "Electronic steering in elevation, Mechanical rotation in azimuth",
+            "stabilization": "Electronic compensation for roll and pitch",
+            "iff_support": "Mk XII(S) co-mounted"
+        },
+        "ship_motion_compensation": {
+            "max_roll": "± 22.5°",
+            "max_pitch": "± 10°"
+        },
+        "transmission": {
+            "method": "Coaxial cables from above deck equipment and antenna"
+        },
+        "cooling": {
+            "method": "Forced air-cooling"
+        },
+        "target_capacity": {
+            "air": {
+                "plots_per_scan": 1000,
+                "tracks_per_scan": 400
+            },
+            "surface": {
+                "plots_per_scan": 500,
+                "tracks_per_scan": 200
+            }
+        },
+        "target_speeds": {
+            "air_tracks": "Up to 2000 knots (~Mach 3)",
+            "surface_tracks": "Up to 100 knots"
+        },
+        "target_acceleration": {
+            "air": "Max 6 g",
+            "surface": "Max 0.5 g"
+        }
+    },
+    "subsystems": [
+        {
+            "subsystem": "AAG",
+            "full_name": "Active Antenna Group",
+            "dimensions": {
+                "width_mm": 5490,
+                "depth_mm": 5490,
+                "height_mm": 5066,
+                "swing_circle_diameter_mm": 5995
+            },
+            "weight_kg": 3800,
+            "notes": "Including SLB and IFF antennas"
+        },
+        {
+            "subsystem": "TCU",
+            "full_name": "Turning Control Unit",
+            "dimensions_with_antidrip": {
+                "width_mm": 711.3,
+                "depth_mm": 1025.5,
+                "height_mm": 2105.9
+            },
+            "dimensions_without_antidrip": {
+                "width_mm": 628,
+                "depth_mm": 930,
+                "height_mm": 1841.2
+            },
+            "weight_kg": 242
+        },
+        {
+            "subsystem": "PCR",
+            "full_name": "Process & Control Rack",
+            "dimensions_with_antidrip": {
+                "width_mm": 711.3,
+                "depth_mm": 1025.5,
+                "height_mm": 2105.9
+            },
+            "dimensions_without_antidrip": {
+                "width_mm": 628,
+                "depth_mm": 930,
+                "height_mm": 1841.2
+            },
+            "weight_kg": 279.5
+        },
+        {
+            "subsystem": "CPR",
+            "full_name": "Central Processor Rack",
+            "dimensions_with_antidrip": {
+                "width_mm": 711.3,
+                "depth_mm": 1025.5,
+                "height_mm": 2105.9
+            },
+            "dimensions_without_antidrip": {
+                "width_mm": 628,
+                "depth_mm": 930,
+                "height_mm": 1841.2
+            },
+            "weight_kg": 260
+        },
+        {
+            "subsystem": "EDR",
+            "full_name": "Energy Distribution Rack",
+            "dimensions_with_canopy": {
+                "width_mm": 780,
+                "depth_mm": 775.5,
+                "height_mm": 1582
+            },
+            "dimensions_without_canopy": {
+                "width_mm": 665,
+                "depth_mm": 732,
+                "height_mm": 1389
+            },
+            "weight_kg": 175
+        },
+        {
+            "subsystem": "PAU-I",
+            "full_name": "Power Adaptation Unit Type-I",
+            "input": "380/415/440 VAC, 3-Phase, 50/60 Hz",
+            "output": "400 VAC, 3-Phase, 50 Hz, 40 kVA",
+            "dimensions_with_canopy": {
+                "width_mm": 960,
+                "depth_mm": 810,
+                "height_mm": 1248
+            },
+            "weight_kg": 305
+        },
+        {
+            "subsystem": "PAU-II",
+            "full_name": "Power Adaptation Unit Type-II",
+            "input": "380/415/440 VAC, 3-Phase, 50/60 Hz",
+            "output": "440 VAC, 3-Phase, 50 Hz, 20 kVA",
+            "dimensions_with_canopy": {
+                "width_mm": 860,
+                "depth_mm": 660,
+                "height_mm": 1273
+            },
+            "weight_kg": 220
+        },
+        {
+            "subsystem": "UPS",
+            "full_name": "Uninterrupted Power Supply",
+            "input": "2-Phase, 380/415 VAC, 50 Hz",
+            "output": "1-Phase, 230 VAC, 50 Hz, 7 kVA",
+            "backup_time_minutes": 10,
+            "dimensions": {
+                "width_mm": 600,
+                "depth_mm": 900,
+                "height_mm": 1437
+            },
+            "weight_kg": 419
+        },
+        {
+            "subsystem": "EC",
+            "full_name": "Engineering Console",
+            "display": "24\" Full HD",
+            "processor": "Latest generation Intel",
+            "dimensions": {
+                "width_mm": 650,
+                "depth_mm": 1240,
+                "height_mm": 1340
+            },
+            "weight_kg": 166
+        },
+        {
+            "subsystem": "DAVC",
+            "full_name": "Digital to Analog Video Converter",
+            "function": "Converts digital Asterix CAT-240 video to analog",
+            "output_signals": [
+                "Video (0-4 VDC)",
+                "ACP/ARP (Differential)",
+                "Trigger (0-4 VDC)"
+            ],
+            "dimensions": {
+                "width_mm": 260,
+                "depth_mm": 170,
+                "height_mm": 70
+            },
+            "weight_kg": 1.5
+        },
+        {
+            "subsystem": "EMCU",
+            "full_name": "Environment Monitoring & Control Unit",
+            "function": "Monitor temperature/humidity, automatic disconnect under adverse conditions",
+            "sensors": 3,
+            "dimensions": {
+                "width_mm": 400,
+                "depth_mm": 339,
+                "height_mm": 660
+            },
+            "weight_kg": 25
+        },
+        {
+            "subsystem": "ADPU",
+            "full_name": "Air Drying and Pressurization Unit",
+            "function": "Provide dry air pressurization (2-6 mbar) to spine",
+            "units": 2,
+            "flow_rate_min": "100 l/min",
+            "max_pressure_mbar": 400,
+            "max_humidity_percent": 7,
+            "dimensions": {
+                "width_mm": 348,
+                "depth_mm": 231,
+                "height_mm": 910
+            },
+            "weight_kg": 40
+        }
+    ],
+    "operational_modes": {
+        "rotation_speeds": {
+            "min_rpm": 5,
+            "max_rpm": 20,
+            "variable": "Based on operational mode"
+        },
+        "radar_modes": [
+            {
+                "name": "Standard (Peace Mode)",
+                "description": "Uses a limited set of discrete frequencies to avoid exposing the full frequency agility suite to ELINT. Ideal for training and everyday operations."
+            },
+            {
+                "name": "Restricted (War Mode)",
+                "description": "Full access to frequency agility and hopping capabilities with no restrictions. Password protected."
+            },
+            {
+                "name": "Least Jammed Frequency (LJF)",
+                "description": "Automatic selection of the least jammed portion of the spectrum."
+            },
+            "Manual Frequency Selection"
+        ]
+    },
+    "environmental_limits": {
+        "operating_temperature": {
+            "equipment_room": "22°C to 25°C",
+            "humidity": "60-70%"
+        },
+        "storage_temperature": "Max 50°C with humidity control (silica gel)"
+    },
+    "installation_requirements": {
+        "above_deck": {
+            "obstacle_free_elevation": "30° below horizontal",
+            "obstacle_free_radius": "> 15 m",
+            "maintenance_clearance": "> 1800 mm (rear), > 900 mm (sides)",
+            "pedestal_leveling": "± 0.05° wrt Master Reference Plane",
+            "flatness": "0.2 mm"
+        },
+        "below_deck": {
+            "minimum_room_height": "2.5 m",
+            "clearance_above_racks": "> 400 mm",
+            "floor_load_capacity": "1000 kg/m²",
+            "earthing_resistance": "≤ 2 Ω",
+            "earthing_cable_length": "< 1 m"
+        }
+    },
+    "diagnostic_tools": {
+        "RPET": {
+            "full_name": "Radar Performance Evaluation Tool",
+            "description": "Comprehensive software suite for real-time radar control, data recording, and off-line performance analysis.",
+            "subsystems_involved": [
+                "CPR",
+                "PCR",
+                "AAG"
+            ]
+        },
+        "injections": {
+            "types": [
+                "Analog IF",
+                "Analog RF",
+                "Digital (RES)"
+            ],
+            "purpose": "Verify signal path integrity from generation to detection."
+        },
+        "maintenance_access": {
+            "login_locations": [
+                "Engineering Console (EC)",
+                "Central Processor Rack (CPR)"
+            ],
+            "security": "Password protected maintenance login required for advanced configuration and calibration."
+        }
+    }
+}

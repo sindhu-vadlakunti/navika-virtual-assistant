@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quest Cast</title>
+  <script>
+    // Same light/dark theme as the NAVIKA site (shared "navika-theme" setting,
+    // else the computer's). The Screen Cast page also sets it directly when
+    // its switch is used. Styles: dark-theme.css (generated).
+    function navikaTheme() { try { return localStorage.getItem("navika-theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); } catch (e) { return "light"; } }
+    document.documentElement.setAttribute("data-theme", navikaTheme());
+    addEventListener("storage", function (e) { if (e.key === "navika-theme") document.documentElement.setAttribute("data-theme", navikaTheme()); });
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    /* NAVIKA Cast panel (inside the Screen Cast page). Every class is cast-
+       prefixed. Wide: the cast card and the info column sit side by side and
+       fill the frame. Narrow (frame under 932px, i.e. a 1180px window with the
+       sidebar): the cards stack and the frame grows to its content. */
+    :root {
+      --cast-blue:#0f62d8;--cast-blue-2:#2a8bff;--cast-blue-deep:#0a56cf;--cast-ink:#0d2a5c;--cast-muted:#5b7094;
+      --cast-label:#6b7fa3;--cast-line:#dbe7f7;--cast-soft:#f6faff;--cast-soft-line:#e4eefb;--cast-bg:#f2f7ff;
+      --cast-green:#15935f;--cast-green-bg:#e4f6ed;--cast-amber:#b86a00;--cast-amber-bg:#fff0d4;
+      --cast-red:#e5342d;--cast-red-text:#d02a22;--cast-grey:#7b8fb0;--cast-grey-bg:#eaf0f9;
+      --cast-stage:#0b1d3f;--cast-font:Manrope,"Segoe UI",system-ui,sans-serif;
+    }
+    * { box-sizing:border-box;margin:0; }
+    html,body { height:100%;overflow:hidden;background:var(--cast-bg);color:var(--cast-ink);font-family:var(--cast-font); }
+    button { font-family:inherit; }
+    :focus-visible { outline:2px solid var(--cast-blue-2);outline-offset:2px; }
+    [hidden] { display:none !important; }
+
+    .cast-page { height:100%;display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:18px;padding:22px 36px 26px; }
+    .cast-card { min-width:0;background:#fff;border:1px solid var(--cast-line);border-radius:22px;box-shadow:0 24px 44px -32px rgba(15,98,216,.5); }
+
+    /* ---------- Cast card ---------- */
+    .cast-main { display:flex;flex-direction:column;min-height:0;overflow:hidden; }
+    .cast-head { display:flex;align-items:center;gap:14px;padding:16px 20px;border-bottom:1px solid var(--cast-line); }
+    .cast-head h2 { font-size:17px;font-weight:800; }
+    .cast-head small { display:block;margin-top:3px;font-size:12.5px;color:var(--cast-muted); }
+    .cast-head-copy { flex:1;min-width:0; }
+    .cast-badge { display:inline-flex;flex:none;align-items:center;gap:8px;padding:6px 13px;border-radius:999px;font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase; }
+    .cast-badge i { width:8px;height:8px;border-radius:50%;background:currentColor; }
+    .cast-badge--off { background:var(--cast-grey-bg);color:var(--cast-muted); }
+    .cast-badge--wait { background:var(--cast-amber-bg);color:var(--cast-amber); }
+    .cast-badge--live { background:var(--cast-green-bg);color:var(--cast-green); }
+    .cast-badge--live i { animation:cast-live 1.4s infinite; }
+
+    .cast-btn { display:inline-flex;align-items:center;justify-content:center;gap:8px;height:42px;padding:0 18px;border:1.5px solid var(--cast-line);border-radius:12px;background:#fff;color:var(--cast-ink);font:700 13px var(--cast-font);white-space:nowrap;cursor:pointer;transition:border-color .18s,color .18s,background .18s,transform .18s; }
+    .cast-btn:hover:not(:disabled) { border-color:var(--cast-blue-2);color:var(--cast-blue);background:#f4f9ff; }
+    .cast-btn:disabled { opacity:.45;cursor:not-allowed; }
+    .cast-btn svg { flex:none;width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round; }
+    .cast-btn--primary { border-color:var(--cast-blue-deep);background:linear-gradient(135deg,var(--cast-blue-2),var(--cast-blue-deep));color:#fff;box-shadow:0 12px 22px -12px rgba(11,91,211,.85); }
+    .cast-btn--primary:hover:not(:disabled) { color:#fff;background:linear-gradient(135deg,#3a96ff,var(--cast-blue-deep));transform:translateY(-1px); }
+    .cast-btn--stop { border-color:var(--cast-red);background:#fff;color:var(--cast-red-text); }
+    .cast-btn--stop:hover:not(:disabled) { border-color:var(--cast-red);background:var(--cast-red);color:#fff; }
+    .cast-btn--recording,.cast-btn--recording:hover:not(:disabled) { border-color:var(--cast-red);background:var(--cast-red);color:#fff;animation:cast-rec-pulse 1.6s infinite; }
+    .cast-btn[aria-busy="true"]::before { content:"";width:14px;height:14px;border-radius:50%;border:2px solid rgba(255,255,255,.4);border-top-color:#fff;animation:cast-spin .8s linear infinite; }
+    .cast-rec-dot { fill:currentColor !important;stroke:none !important; }
+
+    /* The stage is exactly 16:9 and as large as the space allows. The picture
+       inside is contain-fit: never cropped, never stretched. */
+    .cast-viewport { flex:1;min-height:0;display:grid;place-items:center;padding:18px;container-type:size;background:linear-gradient(180deg,#f6faff,#eaf2fd); }
+    .cast-stage { position:relative;width:min(100cqw,100cqh * 16 / 9);aspect-ratio:16/9;overflow:hidden;border-radius:20px;background:var(--cast-stage);box-shadow:0 30px 60px -30px rgba(8,30,70,.7),0 0 0 1px rgba(8,30,70,.2); }
+    .cast-stage canvas { position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain; }
+    /* Until the first picture is drawn the decoder's canvas is blank. */
+    .cast-stage:not(.cast-stage--live) canvas { visibility:hidden; }
+    .cast-stage:fullscreen,.cast-stage.cast-pseudo-fullscreen { width:100vw;height:100vh;aspect-ratio:auto;border-radius:0;background:#000; }
+    .cast-stage.cast-pseudo-fullscreen { position:fixed;inset:0;z-index:9999; }
+    .cast-exit-fs { position:absolute;top:14px;right:14px;z-index:6;display:none;height:36px;padding:0 14px;border:0;border-radius:10px;background:rgba(5,20,50,.6);color:#fff;font:700 12px var(--cast-font);cursor:pointer;opacity:.55; }
+    .cast-exit-fs:hover,.cast-exit-fs:focus-visible { opacity:1; }
+    .cast-stage:fullscreen .cast-exit-fs,.cast-stage.cast-pseudo-fullscreen .cast-exit-fs { display:block; }
+
+    .cast-empty { position:absolute;inset:0;z-index:2;display:grid;place-items:center;padding:20px;text-align:center;color:#fff;background:radial-gradient(60% 60% at 50% 45%,#1d4a96,var(--cast-stage) 75%); }
+    .cast-empty--error { background:radial-gradient(60% 60% at 50% 45%,#5a2a46,var(--cast-stage) 75%); }
+    .cast-ring { width:84px;height:84px;margin:0 auto 18px;display:grid;place-items:center;border-radius:50%;background:rgba(255,255,255,.1);border:1.5px solid rgba(255,255,255,.25); }
+    .cast-ring svg { width:38px;height:38px;fill:none;stroke:#fff;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round; }
+    .cast-empty h3 { font-size:clamp(18px,2.6cqw,30px);font-weight:800;letter-spacing:-.02em; }
+    .cast-empty p { max-width:460px;margin:10px auto 0;font-size:clamp(12.5px,1.4cqw,15.5px);line-height:1.6;color:rgba(255,255,255,.78); }
+    .cast-steps { display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:20px;padding:0;list-style:none; }
+    .cast-steps li { display:flex;align-items:center;gap:9px;padding:8px 13px;border-radius:12px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);font-size:12.5px;font-weight:700; }
+    .cast-steps b { width:22px;height:22px;display:grid;place-items:center;border-radius:50%;background:#fff;color:var(--cast-blue);font-size:11.5px; }
+
+    .cast-connecting { position:absolute;inset:0;z-index:3;display:grid;place-items:center;padding:20px;background:radial-gradient(60% 60% at 50% 45%,#16386f,#071631 75%);color:#fff;text-align:center; }
+    .cast-connecting b { display:block;font-size:15px;font-weight:700; }
+    .cast-connecting small { display:block;max-width:440px;margin:8px auto 0;font-size:12.5px;line-height:1.55;color:rgba(255,255,255,.75); }
+    .cast-spinner { width:44px;height:44px;margin:0 auto 14px;border-radius:50%;border:4px solid rgba(255,255,255,.25);border-top-color:#fff;animation:cast-spin .8s linear infinite; }
+
+    .cast-hud { position:absolute;top:14px;left:14px;z-index:4;display:flex;gap:8px; }
+    .cast-hud > span { display:flex;align-items:center;gap:7px;padding:6px 11px;border-radius:9px;background:rgba(5,20,50,.6);backdrop-filter:blur(6px);color:#fff;font-size:11.5px;font-weight:700;font-variant-numeric:tabular-nums; }
+    .cast-hud .cast-hud-rec { background:rgba(229,52,45,.9); }
+    .cast-hud-rec i { width:8px;height:8px;border-radius:50%;background:#fff;animation:cast-blink 1s infinite; }
+    .cast-flash { position:absolute;inset:0;z-index:5;background:#fff;opacity:0;pointer-events:none; }
+    .cast-flash.cast-flash--go { animation:cast-flash .4s; }
+
+    .cast-dock { display:flex;align-items:center;flex-wrap:wrap;gap:12px;padding:14px 20px;border-top:1px solid var(--cast-line);background:#fff; }
+    .cast-dock .cast-btn { height:48px;padding:0 20px;font-size:13.5px; }
+    .cast-dock #castToggle { min-width:170px; }
+    .cast-spacer { flex:1; }
+    .cast-stats { display:flex;flex-wrap:wrap;gap:14px;font-size:12px;font-weight:600;color:var(--cast-muted); }
+    .cast-stats b { margin-left:5px;font-size:13.5px;color:var(--cast-ink);font-variant-numeric:tabular-nums; }
+    .cast-note { padding:0 20px 14px;font-size:12.5px;line-height:1.5;color:var(--cast-muted); }
+    .cast-note:empty { display:none; }
+    .cast-note--error { color:var(--cast-red-text); }
+    .cast-note a { color:var(--cast-blue);font-weight:700; }
+
+    /* ---------- Information column ---------- */
+    .cast-rail { display:grid;align-content:start;gap:16px;min-height:0;overflow-y:auto; }
+    .cast-info { padding:18px; }
+    .cast-info h3 { font-size:11.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--cast-blue); }
+    .cast-rows { display:grid;gap:10px;margin-top:14px; }
+    .cast-row { display:flex;align-items:center;gap:12px;padding:11px 12px;border-radius:14px;background:var(--cast-soft);border:1px solid var(--cast-soft-line); }
+    .cast-row-icon { width:36px;height:36px;flex:none;display:grid;place-items:center;border-radius:11px;background:#e4f0ff;color:var(--cast-blue); }
+    .cast-row-icon svg { width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round; }
+    .cast-row-copy { min-width:0; }
+    .cast-row b { display:block;font-size:13px; }
+    .cast-row small { display:block;margin-top:2px;font-size:12px;color:var(--cast-muted);overflow-wrap:anywhere; }
+    .cast-state { margin-left:auto;flex:none;display:flex;align-items:center;gap:7px;font-size:12px;font-weight:800;white-space:nowrap; }
+    .cast-state i { width:8px;height:8px;border-radius:50%;background:currentColor; }
+    .cast-state--good { color:var(--cast-green); }
+    .cast-state--off { color:var(--cast-grey); }
+    .cast-state--wait { color:var(--cast-amber); }
+    .cast-state--bad { color:var(--cast-red-text); }
+    .cast-health { display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px; }
+    .cast-health div { padding:12px 8px;border-radius:14px;background:var(--cast-soft);border:1px solid var(--cast-soft-line);text-align:center; }
+    .cast-health b { display:block;font-size:19px;font-weight:800;font-variant-numeric:tabular-nums; }
+    .cast-health #castRes2 { padding:2px 0;font-size:15px; }
+    .cast-health small { display:block;margin-top:4px;font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--cast-muted); }
+    .cast-tip { margin-top:12px;font-size:12px;line-height:1.55;color:var(--cast-muted); }
+    .cast-modes { display:grid;gap:10px;margin-top:14px; }
+    .cast-mode { display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;padding:13px 14px;border:1.5px solid var(--cast-line);border-radius:14px;background:#fff;color:var(--cast-ink);font:700 13.5px var(--cast-font);text-align:left;cursor:default; }
+    .cast-mode small { display:block;margin-top:3px;font-size:11.5px;font-weight:600;color:var(--cast-muted); }
+    .cast-mode-tag { flex:none;padding:3px 9px;border-radius:8px;font-size:10.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:var(--cast-blue);color:#fff; }
+    .cast-mode[aria-checked="true"] { background:#eaf3ff;border-color:var(--cast-blue-2);box-shadow:0 0 0 4px rgba(42,139,255,.12); }
+    .cast-mode[aria-disabled="true"] { opacity:.55;background:#f6f9fd;cursor:not-allowed; }
+    .cast-mode[aria-disabled="true"] .cast-mode-tag { background:#e1e9f5;color:var(--cast-label); }
+
+    @keyframes cast-live { 50% { box-shadow:0 0 0 5px rgba(21,147,95,.2); } }
+    @keyframes cast-rec-pulse { 50% { box-shadow:0 0 0 6px rgba(229,52,45,.18); } }
+    @keyframes cast-blink { 50% { opacity:.2; } }
+    @keyframes cast-spin { to { transform:rotate(360deg); } }
+    @keyframes cast-flash { 0% { opacity:.85; } 100% { opacity:0; } }
+
+    /* Narrow: the info cards move below the cast card. */
+    @media (max-width:931px) {
+      html,body { height:auto; }
+      .cast-page { height:auto;grid-template-columns:minmax(0,1fr); }
+      .cast-viewport { flex:none;container-type:inline-size; }
+      .cast-stage { width:100%; }
+      .cast-rail { grid-template-columns:repeat(auto-fit,minmax(280px,1fr));overflow:visible; }
+    }
+    @media (max-width:700px) {
+      .cast-page { padding:16px; }
+      .cast-head { flex-wrap:wrap; }
+      .cast-head-copy { flex-basis:100%; }
+      .cast-viewport { padding:10px; }
+      .cast-stage { border-radius:14px; }
+      .cast-dock { padding:12px 14px; }
+      .cast-dock .cast-btn { flex:1 1 auto; }
+      .cast-spacer { display:none; }
+      .cast-stats { flex-basis:100%;justify-content:space-between; }
+      .cast-steps li { padding:6px 10px;font-size:11.5px; }
+      .cast-ring { width:60px;height:60px;margin-bottom:10px; }
+      .cast-ring svg { width:28px;height:28px; }
+    }
+    @media (max-width:440px) {
+      .cast-steps { display:none; }
+      .cast-empty p { margin-top:6px; }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      *,*::before,*::after { animation:none !important;transition:none !important; }
+    }
+  </style>
+  <link rel="stylesheet" href="dark-theme.css?v=1">
+</head>
+<body>
+  <div class="cast-page">
+    <section class="cast-card cast-main" aria-label="Quest cast view">
+      <header class="cast-head">
+        <div class="cast-head-copy">
+          <h2>Headset view</h2>
+          <small>Live view from the Quest &middot; 16:9 &middot; passthrough and mixed reality</small>
+        </div>
+        <span class="cast-badge cast-badge--off" id="castBadge" role="status" aria-live="polite" aria-atomic="true"><i aria-hidden="true"></i><span id="castBadgeText">Stopped</span></span>
+        <button class="cast-btn" id="castFullscreen" type="button" title="Show only the cast picture, full screen">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>Full screen
+        </button>
+      </header>
+
+      <div class="cast-viewport">
+        <div class="cast-stage" id="castStage">
+          <div class="cast-empty" id="castEmpty">
+            <div>
+              <div class="cast-ring" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 9a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3h-2.5l-1.5-2h-4l-1.5 2H6a3 3 0 0 1-3-3z"/><circle cx="8.5" cy="12" r="1"/><circle cx="15.5" cy="12" r="1"/></svg></div>
+              <h3 id="castEmptyTitle">Quest cast is off</h3>
+              <p id="castEmptyText">Press Start cast below. The wearer approves screen sharing once in the headset.</p>
+              <ol class="cast-steps" id="castSteps" aria-label="How to start">
+                <li><b>1</b>Connect the USB cable</li>
+                <li><b>2</b>Press Start cast</li>
+                <li><b>3</b>Wearer approves</li>
+              </ol>
+            </div>
+          </div>
+          <div class="cast-connecting" id="castConnecting" hidden>
+            <div><div class="cast-spinner" aria-hidden="true"></div><b id="castConnectingTitle">Connecting to the headset...</b><small id="castConnectingText"></small></div>
+          </div>
+          <div class="cast-hud"><span class="cast-hud-rec" id="castHudRec" hidden><i aria-hidden="true"></i><span id="castHudRecTime">REC 00:00</span></span></div>
+          <div class="cast-flash" id="castFlash" aria-hidden="true"></div>
+          <button class="cast-exit-fs" id="castExitFs" type="button">Exit full screen</button>
+        </div>
+      </div>
+
+      <div class="cast-dock">
+        <button class="cast-btn cast-btn--primary" id="castToggle" type="button">Start cast</button>
+        <button class="cast-btn" id="castRecToggle" type="button" disabled title="Start the cast first">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle class="cast-rec-dot" cx="12" cy="12" r="6"/></svg><span id="castRecLabel">Start recording</span>
+        </button>
+        <button class="cast-btn" id="castShot" type="button" disabled title="Start the cast first">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="3"/><circle cx="12" cy="12.5" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg>Screenshot
+        </button>
+        <span class="cast-spacer"></span>
+        <div class="cast-stats" aria-label="Stream statistics">
+          <span>FPS<b id="castFps">--</b></span><span>Resolution<b id="castRes">--</b></span><span>Dropped<b id="castDropped">--</b></span>
+        </div>
+      </div>
+      <p class="cast-note" id="castNote" role="status" aria-live="polite"></p>
+    </section>
+
+    <aside class="cast-rail" aria-label="Cast details">
+      <section class="cast-card cast-info" aria-labelledby="castConnectionTitle">
+        <h3 id="castConnectionTitle">Connection</h3>
+        <div class="cast-rows">
+          <div class="cast-row">
+            <span class="cast-row-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 9a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3h-2.5l-1.5-2h-4l-1.5 2H6a3 3 0 0 1-3-3z"/></svg></span>
+            <div class="cast-row-copy"><b>Headset</b><small id="castHeadsetNote">Checking</small></div>
+            <span class="cast-state cast-state--off" id="castHeadsetState"><i></i>Checking</span>
+          </div>
+          <div class="cast-row">
+            <span class="cast-row-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v14M8 7l4-4 4 4M7 21h10M9 17h6v4H9z"/></svg></span>
+            <div class="cast-row-copy"><b>USB cable</b><small id="castUsbNote">No Wi-Fi or internet needed</small></div>
+            <span class="cast-state cast-state--off" id="castUsbState"><i></i>Checking</span>
+          </div>
+          <div class="cast-row">
+            <span class="cast-row-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span>
+            <div class="cast-row-copy"><b>Screen sharing</b><small id="castShareNote">Waiting to start</small></div>
+            <span class="cast-state cast-state--off" id="castShareState"><i></i>Stopped</span>
+          </div>
+          <div class="cast-row">
+            <span class="cast-row-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3" style="fill:currentColor"/></svg></span>
+            <div class="cast-row-copy"><b>Recording</b><small id="castRecNote">Headset's own video</small></div>
+            <span class="cast-state cast-state--off" id="castRecState"><i></i>Not recording</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="cast-card cast-info" aria-labelledby="castHealthTitle">
+        <h3 id="castHealthTitle">Stream health</h3>
+        <div class="cast-health">
+          <div><b id="castFps2">--</b><small>FPS</small></div>
+          <div><b id="castRes2">--</b><small>Size</small></div>
+          <div><b id="castDropped2">--</b><small>Dropped</small></div>
+        </div>
+        <p class="cast-tip" id="castTargetTip">Numbers appear while the cast is running.</p>
+      </section>
+
+      <section class="cast-card cast-info" aria-labelledby="castViewTitle">
+        <h3 id="castViewTitle">View</h3>
+        <div class="cast-modes" role="radiogroup" aria-labelledby="castViewTitle">
+          <button class="cast-mode" type="button" role="radio" aria-checked="true"><span>Widescreen 16:9<small>The headset's own composited view</small></span><span class="cast-mode-tag">Active</span></button>
+          <button class="cast-mode" id="castCinematic" type="button" role="radio" aria-checked="false" aria-disabled="true"
+            title="Cinematic 16:9 is a Meta system casting feature and is not exposed through the supported third-party MediaProjection API."><span>Cinematic 16:9<small>Not available on this headset</small></span><span class="cast-mode-tag">Unavailable</span></button>
+        </div>
+        <p class="cast-tip">Widescreen shows the full headset view. It is not a crop.</p>
+      </section>
+    </aside>
+  </div>
+  <script type="module" src="./app/main.js?v=navika-cast-2"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+# Copy this file for the approved radar image dataset.
+# Each image needs a matching YOLO-format .txt label file.
+path: C:/replace/with/navika_radar_dataset
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: circuit_breaker
+  1: circuit_breaker_off
+  2: circuit_breaker_on
+  3: radar_connector
+  4: radar_connector_connected
+  5: radar_connector_disconnected
+  6: indicator_light
+  7: indicator_light_on
+  8: indicator_light_off
+  9: radar_module
+  10: radar_module_correctly_seated
+  11: radar_module_unseated

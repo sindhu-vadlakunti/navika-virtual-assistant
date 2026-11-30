@@ -1,0 +1,20 @@
+// NAVIKA Cast: Quest MediaProjection capture app.
+// Builds fully offline from the Gradle cache using Unity's bundled JDK/SDK (see build.ps1).
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.name = "navika-cast-android"
+include ":app"

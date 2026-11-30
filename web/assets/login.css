@@ -1,0 +1,145 @@
+/* NAVIKA sign-in screen (#auth-screen) only. Navy radar scene with a
+   frosted-glass card. Everything is scoped to #auth-screen and resets the
+   app-wide button/input styles, so no other page is affected.
+
+   Background: assets/Login_Background.mp4 (see index.html). */
+#auth-screen .login-go[hidden] { display:none !important; }
+#auth-screen {
+  --login-blue:#0f62d8;
+  --login-blue-2:#2a8bff;
+  --login-navy:#0a3a8f;
+  --login-ink:#0d2a5c;
+  --login-deep:#082e75;
+  --login-muted:#5b7094;
+  --login-line:#dbe7f7;
+  --login-font:Manrope,"Segoe UI",system-ui,sans-serif;
+  position:fixed;inset:0;z-index:90;
+  /* Hidden until showScreen() sets display:flex (the stage centres the card).
+     Without this it rendered under the start-up screen from page load. */
+  display:none;
+  flex-direction:column;
+  overflow-x:hidden;overflow-y:auto;
+  background:#020b22;color:#fff;
+  font-family:var(--login-font);
+}
+#auth-screen *,#auth-screen *::before,#auth-screen *::after { box-sizing:border-box; }
+#auth-screen :focus-visible { outline:2px solid #8cc8ff;outline-offset:2px; }
+
+/* ---------- Scene ---------- */
+#auth-screen .login-scene { position:fixed;inset:0;overflow:hidden;background:radial-gradient(90% 70% at 30% 35%,#0d3a8c 0%,#08265f 42%,#031238 75%,#020b22 100%); }
+/* Background video: fades in over the navy scene once it is actually playing,
+   shown at full strength (no colour wash over it). */
+#auth-screen .login-video { position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;pointer-events:none;transition:opacity .8s ease; }
+#auth-screen .login-scene.is-playing .login-video { opacity:1; }
+/* Being prepared under the start-up screen (boot() in script.js): the card waits
+   to rise until it is revealed, and the video appears at once, not with a fade. */
+#auth-screen.is-preparing .login-card { animation-play-state:paused; }
+#auth-screen.is-preparing .login-video { transition:none; }
+/* Light neutral shade at the top and bottom edges only, so the corner labels
+   stay readable; the middle of the video is left untouched. */
+#auth-screen .login-scene::after { content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(180deg,rgba(0,0,0,.32),transparent 22%,transparent 72%,rgba(0,0,0,.42)); }
+@keyframes login-spin { to { transform:rotate(360deg); } }
+#auth-screen .login-tag { position:absolute;z-index:1;left:clamp(20px,5vw,84px);color:#fff; }
+#auth-screen .login-tag small { display:block;font-size:10.5px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.78); }
+#auth-screen .login-tag b { display:block;margin-top:8px;font-weight:800;letter-spacing:.22em; }
+#auth-screen .login-tag--top { top:clamp(20px,6vh,72px); }
+#auth-screen .login-tag--top { display:flex;align-items:center;gap:16px; }
+#auth-screen .login-tag--top b { font-size:22px; }
+/* Indian tricolour, same flag as the start-up screen, sized to pair with the Navy emblem below */
+#auth-screen .login-flag { display:block;flex:none;width:60px;height:40px;border-radius:5px;overflow:hidden;box-shadow:0 0 0 1px rgba(255,255,255,.55),0 10px 20px rgba(0,0,0,.45); }
+#auth-screen .login-flag svg { display:block;width:100%;height:100%; }
+#auth-screen .login-tag--bottom { bottom:clamp(20px,6vh,72px); }
+#auth-screen .login-tag--bottom { display:flex;align-items:center;gap:16px; }
+#auth-screen .login-tag--bottom img { width:72px;height:auto;flex:none;filter:drop-shadow(0 8px 16px rgba(0,0,0,.5)); }
+#auth-screen .login-tag--bottom b { margin:6px 0 0;font-size:26px; }
+
+/* ---------- Card: blue frosted glass, pill controls ---------- */
+#auth-screen .login-stage { position:relative;z-index:2;flex:1 0 auto;display:grid;place-items:center;width:100%;min-height:100%;padding:28px 16px; }
+/* Soft shadow behind the card only, so its small text stays crisp when the
+   video turns bright (deck lights, sunset). Fades to nothing well before the edges. */
+#auth-screen .login-stage::before { content:"";position:absolute;left:50%;top:50%;width:min(900px,100%);height:min(1000px,100%);transform:translate(-50%,-50%);
+  background:radial-gradient(closest-side,rgba(0,0,0,.24),rgba(0,0,0,.12) 55%,transparent);pointer-events:none; }
+#auth-screen .login-card { position:relative;width:min(410px,100%);margin:0;padding:30px 32px 22px;border-radius:26px;color:#fff;
+  background:linear-gradient(160deg,rgba(255,255,255,.2),rgba(20,40,130,.38));border:1px solid rgba(255,255,255,.38);
+  -webkit-backdrop-filter:blur(18px) saturate(1.2);backdrop-filter:blur(18px) saturate(1.2);
+  box-shadow:0 40px 80px -30px rgba(2,10,50,.75),inset 0 1px 0 rgba(255,255,255,.35);
+  animation:login-rise .6s cubic-bezier(.2,.8,.2,1) both; }
+@keyframes login-rise { from { opacity:0;transform:translateY(14px); } }
+#auth-screen .login-card :focus-visible { outline:2px solid #fff;outline-offset:2px; }
+#auth-screen .login-brand { text-align:center; }
+#auth-screen .login-logo { display:grid;place-items:center;width:64px;height:64px;margin:0 auto;border-radius:19px;background:#fff;box-shadow:0 14px 28px -12px rgba(2,10,50,.7); }
+#auth-screen .login-logo img { display:block;width:48px;height:48px;object-fit:contain; }
+#auth-screen .login-brand h1 { margin:14px 0 0;color:#fff;font:800 30px/1.1 var(--login-font);letter-spacing:.28em;text-indent:.28em;text-shadow:0 2px 14px rgba(2,10,50,.4); }
+#auth-screen .login-brand p { margin:5px 0 0;color:rgba(255,255,255,.82);font-size:12.5px;font-weight:700;letter-spacing:0;text-transform:none; }
+
+/* User / Admin */
+#auth-screen .login-seg { display:grid;grid-template-columns:1fr 1fr;gap:3px;margin-top:20px;padding:4px;border-radius:999px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.2); }
+#auth-screen .login-seg button { display:flex;align-items:center;justify-content:center;gap:8px;height:40px;min-height:0;margin:0;padding:0 8px;border:0;border-radius:999px;background:none;box-shadow:none;transform:none;
+  color:rgba(255,255,255,.88);font:700 13px/1 var(--login-font);letter-spacing:0;text-transform:none;cursor:pointer;transition:background .15s,color .15s,box-shadow .15s; }
+#auth-screen .login-seg button svg { width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round; }
+#auth-screen .login-seg button:hover { color:#fff;background:rgba(255,255,255,.1);box-shadow:none;transform:none; }
+#auth-screen .login-seg button[aria-selected="true"] { background:#fff;color:#0a3a8f;box-shadow:0 8px 16px -8px rgba(2,10,50,.6); }
+#auth-screen .login-hint { min-height:18px;margin:10px 0 0;text-align:center;color:rgba(255,255,255,.82);font-size:12.5px;font-weight:600; }
+
+/* Fields: pill inputs, the label is read by screen readers */
+#auth-screen .login-form { display:block;margin:0; }
+#auth-screen .login-field { margin-top:14px; }
+#auth-screen .login-field + .login-field { margin-top:2px; }
+#auth-screen .login-input { display:flex;align-items:center;gap:10px;height:50px;padding:0 8px 0 18px;border-radius:999px;background:rgba(255,255,255,.17);border:1px solid rgba(255,255,255,.3);transition:border-color .15s,background .15s,box-shadow .15s; }
+#auth-screen .login-input:focus-within { border-color:#fff;background:rgba(255,255,255,.24);box-shadow:0 0 0 4px rgba(255,255,255,.18); }
+#auth-screen .login-input.is-bad { border-color:#ffb4ae;box-shadow:0 0 0 3px rgba(255,180,174,.2); }
+#auth-screen .login-input > svg { flex:none;width:18px;height:18px;fill:none;stroke:rgba(255,255,255,.9);stroke-width:2;stroke-linecap:round;stroke-linejoin:round; }
+#auth-screen .login-input input { flex:1;min-width:0;width:auto;height:auto !important;min-height:0 !important;margin:0;padding:0 !important;border:0 !important;outline:0;background:none !important;box-shadow:none !important;
+  color:#fff;font:600 14.5px var(--login-font);letter-spacing:0; }
+/* The whole pill shows focus; the text box inside draws no second outline. */
+#auth-screen .login-input input:focus,#auth-screen .login-input input:focus-visible { outline:0 !important; }
+#auth-screen .login-input input::placeholder { color:rgba(255,255,255,.78);font-weight:500; }
+#auth-screen .login-input input:-webkit-autofill { -webkit-text-fill-color:#fff;caret-color:#fff;transition:background-color 9999s; }
+#auth-screen .login-eye { display:grid;place-items:center;flex:none;width:38px;height:38px;min-height:0;margin:0;padding:0;border:0;border-radius:50%;background:none;box-shadow:none;transform:none;color:#fff;cursor:pointer; }
+#auth-screen .login-eye:hover { background:rgba(255,255,255,.16);color:#fff;box-shadow:none;transform:none; }
+#auth-screen .login-eye svg { width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round; }
+#auth-screen .login-eye .login-eye-hide,#auth-screen .login-eye[aria-pressed="true"] .login-eye-show { display:none; }
+#auth-screen .login-eye[aria-pressed="true"] .login-eye-hide { display:block; }
+#auth-screen .login-field-msg { min-height:16px;margin:5px 0 0 18px;color:#ffb4ae;font-size:12px;font-weight:700; }
+#auth-screen .login-field-msg.is-warn { color:#ffe08a; }
+
+/* Server messages (wrong password, connection, session expired) */
+#auth-screen .login-msg { display:flex;align-items:flex-start;gap:10px;margin:14px 0 0;padding:10px 14px;border-radius:14px;font-size:12.5px;font-weight:700;line-height:1.45;
+  background:rgba(229,52,45,.24);border:1px solid rgba(255,180,174,.55);color:#fff; }
+#auth-screen .login-msg:empty { display:none; }
+#auth-screen .login-msg::before { content:"";flex:none;width:16px;height:16px;margin-top:1px;background:currentColor;
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 7.5v5.5M12 16.5h.01'/%3E%3C/svg%3E") center/contain no-repeat;
+  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 7.5v5.5M12 16.5h.01'/%3E%3C/svg%3E") center/contain no-repeat; }
+#auth-screen .login-msg.is-shaking { animation:login-shake .35s; }
+@keyframes login-shake { 25% { transform:translateX(-5px); } 75% { transform:translateX(5px); } }
+
+/* Login button */
+#auth-screen .login-go { display:flex;align-items:center;justify-content:center;gap:10px;width:100%;height:50px;min-height:0;margin:16px 0 0;padding:0 16px;border:0;border-radius:999px;
+  background:linear-gradient(135deg,var(--login-blue-2),#0a56cf);box-shadow:0 16px 28px -14px rgba(5,40,140,.95),inset 0 1px 0 rgba(255,255,255,.35);
+  color:#fff;font:800 15px/1 var(--login-font);letter-spacing:0;text-transform:none;cursor:pointer;opacity:1;transition:transform .18s; }
+#auth-screen .login-go:hover { color:#fff;background:linear-gradient(135deg,var(--login-blue-2),#0a56cf);box-shadow:0 16px 28px -14px rgba(5,40,140,.95),inset 0 1px 0 rgba(255,255,255,.35);transform:translateY(-1px); }
+#auth-screen .login-go:disabled { opacity:.85;cursor:wait;transform:none; }
+#auth-screen .login-spinner { display:none;width:17px;height:17px;border:2.5px solid rgba(255,255,255,.4);border-top-color:#fff;border-radius:50%;animation:login-spin .7s linear infinite; }
+#auth-screen .login-go:disabled .login-spinner { display:inline-block; }
+#auth-screen .login-need { margin:14px 0 0;text-align:center;color:rgba(255,255,255,.88);font-size:13px;font-weight:600; }
+
+/* Notice and clock */
+#auth-screen .login-foot { margin-top:16px;padding-top:14px;border-top:1px solid rgba(255,255,255,.28);text-align:center; }
+#auth-screen .login-foot p { margin:0; }
+#auth-screen .login-restricted { display:flex;align-items:flex-start;justify-content:center;gap:8px;color:rgba(255,255,255,.88);font-size:12px;font-weight:600;line-height:1.5; }
+#auth-screen .login-restricted svg { flex:none;width:15px;height:15px;margin-top:2px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round; }
+#auth-screen .login-time { display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-top:8px !important;color:rgba(255,255,255,.78);font-size:12px;font-weight:600; }
+#auth-screen .login-clock { color:#fff;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:.03em; }
+
+@media (max-width:640px) {
+  #auth-screen .login-tag { display:none; }
+  #auth-screen .login-card { padding:26px 20px 20px; }
+  #auth-screen .login-input input { font-size:16px; } /* 16px keeps phones from zooming in */
+}
+@media (prefers-reduced-motion:reduce) {
+  #auth-screen .login-card,#auth-screen .login-msg.is-shaking,#auth-screen .login-spinner { animation:none !important; }
+  /* The video stays paused on its first frame, as a still background. */
+  #auth-screen .login-video { opacity:1; }
+  #auth-screen * { transition:none !important; }
+}

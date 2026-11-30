@@ -1,0 +1,454 @@
+{
+    "document_title": "Maintenance Tools and Accessories Reference",
+    "source": "3D ASR Technical Manual Part II - Maintenance (Table 1-23)",
+    "document_number": "INBR 4715 (VI)",
+    "tools": [
+        {
+            "id": "TOOL-001",
+            "category": "Crimping & Removal",
+            "name": "Crimping and Removal Tool - Signal Contacts",
+            "specification": "AWG 28 - 18",
+            "quantity": "1 Set",
+            "usage": "Signal Contacts and Crimp/Crimp Version of Co-Axial Contacts (Inner Ferrule)"
+        },
+        {
+            "id": "TOOL-002",
+            "category": "Crimping & Removal",
+            "name": "Crimping and Removal Tool - Power Contacts",
+            "specification": "AWG 20 - 8",
+            "quantity": "1",
+            "usage": "Power Contacts"
+        },
+        {
+            "id": "TOOL-003",
+            "category": "Crimping & Removal",
+            "name": "Crimping and Removal Tool - Co-Axial Contacts",
+            "specification": "Solder/Crimp and Crimp/Crimp version",
+            "quantity": "1 Set",
+            "usage": "Co-Axial Contacts (Outer ferrule)"
+        },
+        {
+            "id": "TOOL-004",
+            "category": "Insertion & Extraction",
+            "name": "Insertion/Extraction Tool - Signal Contacts",
+            "specification": "",
+            "quantity": "1",
+            "usage": "Signal Contacts"
+        },
+        {
+            "id": "TOOL-005",
+            "category": "Insertion & Extraction",
+            "name": "Insertion/Extraction Tool - Power/HV/Co-Axial",
+            "specification": "",
+            "quantity": "1",
+            "usage": "Co-Axial, Power and High Voltage Contacts"
+        },
+        {
+            "id": "TOOL-006",
+            "category": "Measurement",
+            "name": "Digital Multimeter",
+            "specification": "FLUKE 179",
+            "quantity": "1",
+            "usage": "Voltage, current, resistance measurements"
+        },
+        {
+            "id": "TOOL-007",
+            "category": "Measurement",
+            "name": "Digital Clamp Meter",
+            "specification": "",
+            "quantity": "1",
+            "usage": "Current measurement without circuit disruption"
+        },
+        {
+            "id": "TOOL-008",
+            "category": "Measurement",
+            "name": "Digital Insulation Tester",
+            "specification": "",
+            "quantity": "1",
+            "usage": "Insulation resistance testing"
+        },
+        {
+            "id": "TOOL-009",
+            "category": "Storage",
+            "name": "5 Drawer Tool Box",
+            "specification": "",
+            "quantity": "1",
+            "usage": "Tool organization and storage"
+        },
+        {
+            "id": "TOOL-010",
+            "category": "Power",
+            "name": "6 Socket Spike Guard",
+            "specification": "",
+            "quantity": "1",
+            "usage": "Power distribution with surge protection"
+        },
+        {
+            "id": "TOOL-011",
+            "category": "Chemicals",
+            "name": "Corrosion Protector",
+            "specification": "WD-40",
+            "quantity": "1 Set",
+            "usage": "Corrosion prevention and removal"
+        },
+        {
+            "id": "TOOL-012",
+            "category": "Torque Tools",
+            "name": "32 mm Special Adapter Torque Wrench",
+            "specification": "",
+            "quantity": "1",
+            "usage": "Specialized torque applications"
+        },
+        {
+            "id": "TOOL-013",
+            "category": "Safety Equipment",
+            "name": "Safety Harness",
+            "specification": "",
+            "quantity": "1 Set",
+            "usage": "Fall protection for elevated work"
+        },
+        {
+            "id": "TOOL-014",
+            "category": "Cleaning",
+            "name": "Dry Vacuum Cleaner",
+            "specification": "EUREKA FORBES",
+            "quantity": "1",
+            "usage": "Dust and debris removal"
+        },
+        {
+            "id": "TOOL-015",
+            "category": "Lubrication",
+            "name": "Grease Hand Pump",
+            "specification": "",
+            "quantity": "1",
+            "usage": "Grease application"
+        },
+        {
+            "id": "TOOL-016",
+            "category": "Safety Equipment",
+            "name": "Industry Safety Helmet",
+            "specification": "",
+            "quantity": "As Required",
+            "usage": "Head protection"
+        },
+        {
+            "id": "TOOL-017",
+            "category": "Cleaning",
+            "name": "Cleaning Brush",
+            "specification": "SAFRAN",
+            "quantity": "10",
+            "usage": "General cleaning and dust removal"
+        },
+        {
+            "id": "TOOL-018",
+            "category": "Cleaning",
+            "name": "Air Compressor",
+            "specification": "UNICA Fenix MC Serie 100 / UNICA 1/4 HP 9 Bar 45L/Min",
+            "quantity": "1",
+            "usage": "Compressed air for cleaning"
+        },
+        {
+            "id": "TOOL-019",
+            "category": "Chemicals",
+            "name": "Silica Gel",
+            "specification": "",
+            "quantity": "1 Kg",
+            "usage": "Moisture absorption"
+        },
+        {
+            "id": "TOOL-020",
+            "category": "Chemicals",
+            "name": "Trichloroethylene",
+            "specification": "500ml",
+            "quantity": "1",
+            "usage": "Cleaning solvent"
+        },
+        {
+            "id": "TOOL-021",
+            "category": "Hand Tools",
+            "name": "SS Handle Putty Knife",
+            "specification": "",
+            "quantity": "1",
+            "usage": "Scraping and application"
+        },
+        {
+            "id": "TOOL-022",
+            "category": "Safety Equipment",
+            "name": "Security Glasses",
+            "specification": "",
+            "quantity": "As Required",
+            "usage": "Eye protection"
+        },
+        {
+            "id": "TOOL-023",
+            "category": "Lubrication",
+            "name": "Lithium Grease",
+            "specification": "",
+            "quantity": "20 Kg",
+            "usage": "General purpose lubrication"
+        },
+        {
+            "id": "TOOL-024",
+            "category": "Lubrication",
+            "name": "Aeroshell Grease",
+            "specification": "MIL-G-23827",
+            "quantity": "As Required",
+            "usage": "High-performance aviation grease"
+        },
+        {
+            "id": "TOOL-025",
+            "category": "Safety Equipment",
+            "name": "Protection Gloves",
+            "specification": "Nitrile Gloves",
+            "quantity": "As Required",
+            "usage": "Hand protection"
+        },
+        {
+            "id": "TOOL-026",
+            "category": "Hand Tools",
+            "name": "Standard Tool Set",
+            "specification": "FACOM CM.EL33",
+            "quantity": "1 Set",
+            "usage": "General maintenance tools (wrenches, screwdrivers, etc.)"
+        },
+        {
+            "id": "TOOL-027",
+            "category": "Hand Tools",
+            "name": "Allen Key Set",
+            "specification": "",
+            "quantity": "1 Set",
+            "usage": "Hexagonal socket screws"
+        },
+        {
+            "id": "TOOL-028",
+            "category": "Testing",
+            "name": "Maintenance Kit for Smoke Alarm",
+            "specification": "",
+            "quantity": "1",
+            "usage": "Smoke detector testing"
+        },
+        {
+            "id": "TOOL-029",
+            "category": "Replacement Parts",
+            "name": "Fluorescent Tube",
+            "specification": "",
+            "quantity": "1",
+            "usage": "Lighting replacement"
+        },
+        {
+            "id": "TOOL-030",
+            "category": "Torque Tools",
+            "name": "Torque Wrench SMA 1 Nm",
+            "specification": "HUBER SUHNER 74Z-0-0-21",
+            "quantity": "1",
+            "usage": "SMA connector torquing (1 Nm)"
+        },
+        {
+            "id": "TOOL-031",
+            "category": "Torque Tools",
+            "name": "Torque Wrench 2-20 Nm",
+            "specification": "PALMERA 02000200",
+            "quantity": "1 Set",
+            "usage": "Low to medium torque applications"
+        },
+        {
+            "id": "TOOL-032",
+            "category": "Torque Tools",
+            "name": "Torque Wrench 8-60 Nm",
+            "specification": "",
+            "quantity": "1 Set",
+            "usage": "Medium torque applications"
+        },
+        {
+            "id": "TOOL-033",
+            "category": "Torque Tools",
+            "name": "Torque Wrench 20-200 Nm",
+            "specification": "",
+            "quantity": "1 Set",
+            "usage": "High torque applications"
+        },
+        {
+            "id": "TOOL-034",
+            "category": "Torque Tools",
+            "name": "Torque Wrench 60-340 Nm",
+            "specification": "",
+            "quantity": "1 Set",
+            "usage": "Very high torque applications"
+        },
+        {
+            "id": "TOOL-035",
+            "category": "Safety Equipment",
+            "name": "Disposable Mask FFP2",
+            "specification": "",
+            "quantity": "As Required",
+            "usage": "Respiratory protection"
+        },
+        {
+            "id": "TOOL-036",
+            "category": "Cleaning",
+            "name": "Soft Low Linting Cloth",
+            "specification": "KIMBERLY CLARK",
+            "quantity": "1 Pack",
+            "usage": "Delicate surface cleaning"
+        },
+        {
+            "id": "TOOL-037",
+            "category": "Cleaning",
+            "name": "Kitchen Paper Towels",
+            "specification": "",
+            "quantity": "As Required",
+            "usage": "General wiping and cleaning"
+        },
+        {
+            "id": "TOOL-038",
+            "category": "Consumables",
+            "name": "Sand Paper",
+            "specification": "",
+            "quantity": "10",
+            "usage": "Surface preparation and smoothing"
+        },
+        {
+            "id": "TOOL-039",
+            "category": "Adhesives",
+            "name": "Adhesive Multibond",
+            "specification": "",
+            "quantity": "1 Set",
+            "usage": "General bonding applications"
+        },
+        {
+            "id": "TOOL-040",
+            "category": "Painting",
+            "name": "12 mm Brush",
+            "specification": "",
+            "quantity": "1",
+            "usage": "Paint and coating application"
+        },
+        {
+            "id": "TOOL-041",
+            "category": "Storage",
+            "name": "Steel Drip Can",
+            "specification": "",
+            "quantity": "1",
+            "usage": "Fluid collection"
+        },
+        {
+            "id": "TOOL-042",
+            "category": "Storage",
+            "name": "Grease Container",
+            "specification": "",
+            "quantity": "1",
+            "usage": "Grease storage"
+        },
+        {
+            "id": "TOOL-043",
+            "category": "Adhesives",
+            "name": "Adhesive Sealant 221",
+            "specification": "",
+            "quantity": "1",
+            "usage": "Sealing applications (type 221)"
+        },
+        {
+            "id": "TOOL-044",
+            "category": "Adhesives",
+            "name": "Adhesive Sealant 222",
+            "specification": "",
+            "quantity": "1",
+            "usage": "Sealing applications (type 222)"
+        },
+        {
+            "id": "TOOL-045",
+            "category": "Safety Equipment",
+            "name": "ESD Kit",
+            "specification": "",
+            "quantity": "1",
+            "usage": "Electrostatic discharge protection"
+        },
+        {
+            "id": "TOOL-046",
+            "category": "Chemicals",
+            "name": "Isopropyl Alcohol",
+            "specification": "CERO 250mg",
+            "quantity": "1 Liter",
+            "usage": "Electronic component cleaning"
+        },
+        {
+            "id": "TOOL-047",
+            "category": "Electronics Tools",
+            "name": "Soldering Station",
+            "specification": "",
+            "quantity": "1 Set",
+            "usage": "Electronic component soldering"
+        },
+        {
+            "id": "TOOL-048",
+            "category": "Electronics Tools",
+            "name": "Desoldering Pump",
+            "specification": "",
+            "quantity": "1",
+            "usage": "Solder removal"
+        },
+        {
+            "id": "TOOL-049",
+            "category": "Consumables",
+            "name": "22 Gauge Solder Wire 60/40 (Tin/Lead)",
+            "specification": "",
+            "quantity": "1 Roll",
+            "usage": "Electronic soldering"
+        },
+        {
+            "id": "TOOL-050",
+            "category": "Electronics Tools",
+            "name": "Soldering Iron 25W",
+            "specification": "230 VAC",
+            "quantity": "1",
+            "usage": "Electronic component soldering"
+        },
+        {
+            "id": "TOOL-051",
+            "category": "Access Equipment",
+            "name": "Ladder",
+            "specification": "",
+            "quantity": "1",
+            "usage": "Access to elevated areas (Spine platform, etc.)"
+        },
+        {
+            "id": "TOOL-052",
+            "category": "Access Equipment",
+            "name": "Four-Step Stair",
+            "specification": "",
+            "quantity": "1",
+            "usage": "Access to rack tops and air filters"
+        },
+        {
+            "id": "TOOL-053",
+            "category": "Chemicals",
+            "name": "Detergent",
+            "specification": "",
+            "quantity": "As Required",
+            "usage": "General cleaning with water"
+        },
+        {
+            "id": "TOOL-054",
+            "category": "Cleaning",
+            "name": "Blow Gun",
+            "specification": "For use with compressor",
+            "quantity": "1",
+            "usage": "Directed air cleaning"
+        },
+        {
+            "id": "TOOL-055",
+            "category": "Painting",
+            "name": "Paint (Matte polyurethane)",
+            "specification": "",
+            "quantity": "As Required",
+            "usage": "Corrosion protection and touchup"
+        }
+    ],
+    "notes": [
+        "All tools should be procured by the Indian Navy for day-to-day maintenance of 3D ASR onboard.",
+        "Quantities marked 'As Required' should be determined based on crew size and maintenance frequency.",
+        "Tool specifications (especially part numbers) must match exactly for compatibility.",
+        "Safety equipment must meet relevant standards and regulations.",
+        "Store tools in dry, secure locations to prevent corrosion and loss."
+    ]
+}

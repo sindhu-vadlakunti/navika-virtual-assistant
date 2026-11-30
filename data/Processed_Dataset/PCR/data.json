@@ -1,0 +1,301 @@
+{
+    "subsystem": "PCR",
+    "full_name": "Process and Control Rack",
+    "description": "The Process and Control Rack (PCR) is responsible for signal generation, reception, and initial signal processing. It houses the Signal Generation Unit (SCG) and the Radar Processing Group (RPG). Key functions include generating RF pulses, local oscillator signals, and performing digital down-conversion. Maintenance involves cleaning the RPG/SCG modules, checking EMI gaskets, and replacing faulty boards like GPB, RCU, and RXU.",
+    "specifications": {
+        "rack_type": "Standard 19-inch Cabinet",
+        "dimensions_with_antidrip": {
+            "width_mm": 711.3,
+            "depth_mm": 1025.5,
+            "height_mm": 2105.9
+        },
+        "dimensions_without_antidrip": {
+            "width_mm": 628,
+            "depth_mm": 930,
+            "height_mm": 1841.2
+        },
+        "weight_kg": 279.5,
+        "major_units": [
+            "SCG (Signal Generation Unit)",
+            "RPG (Radar Processing Group)",
+            "GPB (Generic Processor Boards)",
+            "RCU (Receiver Control Unit)",
+            "RXU (Receiver Unit)",
+            "SICU (Synchronism and Interface Control Unit)",
+            "RSGSA (Radar Signal Generation Power Supply Unit)",
+            "RFOU (Radio Frequency Output Unit)",
+            "DSU (Digital Synthesis Unit)"
+        ],
+        "rf_path_details": {
+            "path": "DSU -> RFOU -> SDR (AAG) -> Antenna",
+            "monitoring": "Test signals can be routed to Test Front-End (Antenna) or RPG for calibration."
+        }
+    },
+    "faults": [
+        {
+            "fault_name": "Cleaning / Checking of PCR Rack, Blowers, and Air Filters",
+            "tools_required": [
+                "Soft Low Linting Cloth (KIMBERLY CLARK)",
+                "Isopropyl Alcohol (CERO)",
+                "Cleaning Brush (SAFRAN)",
+                "Dry Vaccum Cleaner (EUREKA FORBES)",
+                "Compressor (UNICA)",
+                "Standard Tool Set (FACOM CM.EL33)"
+            ],
+            "safety_warnings": [
+                "Stop the Antenna Rotation",
+                "Remove Turning Interlock Key",
+                "Set Circuit Breakers to OFF",
+                "Disconnect Power"
+            ],
+            "remedy": "Step 1: Go to the Operator Room and find the Console. \nStep 2: Stop the Antenna Rotation before opening the PCR Rack. \nStep 3: Go to the Equipment Room and find the TCU. \nStep 4: Remove and keep the Turning Interlock Key from the TCU. \nStep 5: Set all the Circuit Breakers of the PCR to \"OFF” position. \nStep 6: Disconnect the power supply for the PCR from the PDP. \nStep 7: Find the RPG at the PCR and Loosen the 4 captive screws that attach the RPG to the Rack. \nStep 8: Hold the handles and pull out the RPG from the Rack through the guides. \nStep 9: Loosen and remove the 20 screws that attach the upper cap to the RPG. \nStep 10: Remove the upper cap from the RPG and Inspect and verify the EMI gasket condition. \nStep 11: Clean the external structural parts of the PCR-EMA. \nStep 12: Clean the surface of the electronic equipment (GPB, RCU, RXU, etc) with Isopropyl Alcohol. \nStep 13: Dry the surface and remove foreign elements. \nStep 14: Clean receptacles/air intakes. \nStep 15: Clean RPG blowers. \nStep 16: Clean SCG blowers. \nStep 17: Get access to air filters, remove 10 screws. \nStep 18: Clean air filters. \nStep 19: Clean dust from fans. \nStep 20: Install air filter/screws. \nStep 21: Install/tighten upper cap screws. \nStep 22: Install RPG in Rack. \nStep 23: Tighten 4 screws. \nStep 24: Connect Power. \nStep 25: Set Breakers ON. \nStep 26: Check LEDs. \nStep 27: Check no Red LEDs blink. \nStep 28: Install Interlock Key. \nStep 29: Start Rotation."
+        },
+        {
+            "fault_name": "Generic Processor Board (GPB) Replacement",
+            "tools_required": [
+                "Standard Tool Set (FACOM CM.EL33)"
+            ],
+            "safety_warnings": [
+                "Stop Transmission/Rotation",
+                "Remove Interlock Key",
+                "Set Breakers to OFF",
+                "Disconnect Power"
+            ],
+            "remedy": "Step 1: Stop transmission/rotation, Remove Interlock Key. \nStep 2: Set PCR Breakers OFF. \nStep 3: Disconnect Power. \nStep 4: Remove RPG from Rack (4 screws). \nStep 5: Remove upper cap (20 screws). \nStep 6: Inspect EMI gasket. \nStep 7: Find defective GPB. \nStep 8: Loosen 2 screws on GPB. \nStep 9: Remove GPB. \nStep 10: Remove PMC/DRC cards from GPB. \nStep 11: Install PMC/DRC on new GPB. \nStep 12: Install new GPB in RPG. \nStep 13: Tighten screws. \nStep 14: Reassemble RPG. \nStep 15: Power ON. \nStep 16: Check LEDs. \nStep 17: Start Rotation."
+        },
+        {
+            "fault_name": "Receiver Control Unit (RCU) Replacement",
+            "tools_required": [
+                "Standard Tool Set (FACOM CM.EL33)",
+                "Torque Wrench SMA 1 Nm (HUBER SUHNER 74Z-0-0-21)"
+            ],
+            "safety_warnings": [
+                "Stop Antenna",
+                "Remove Key",
+                "Set Breakers OFF"
+            ],
+            "remedy": "Step 1: Stop Antenna, Remove Key. \nStep 2: Set Breakers OFF. \nStep 3: Disconnect Power. \nStep 4: Remove RPG from Rack. \nStep 5: Remove upper cap. \nStep 6: Inspect EMI gasket. \nStep 7: Find defective RCU. \nStep 8: Loosen SMA connectors. \nStep 9: Loosen 2 screws. \nStep 10: Remove RCU. \nStep 11: Install new RCU. \nStep 12: Tighten screws. \nStep 13: Restore Power. \nStep 14: Tighten SMA connectors (1NM). \nStep 15: Reassemble RPG. \nStep 16: Power ON. \nStep 17: Start Rotation. \nStep 18: Check ACT/PWR LEDs Green, VBI Orange."
+        },
+        {
+            "fault_name": "Receiver Unit (RXU) Replacement",
+            "tools_required": [
+                "Standard Tool Set (FACOM CM.EL33)",
+                "Torque Wrench SMA 1 Nm (HUBER SUHNER 74Z-0-0-21)"
+            ],
+            "safety_warnings": [
+                "Stop Antenna",
+                "Remove Key",
+                "Set Breakers OFF"
+            ],
+            "remedy": "Step 1: Stop Antenna, Remove Key. \nStep 2: Breakers OFF. \nStep 3: Disconnect Power. \nStep 4: Remove RPG. \nStep 5: Remove upper cap. \nStep 6: Inspect EMI gasket. \nStep 7: Perform SDD (Diagnostic). \nStep 8: Disconnect SMA connectors (J1, J3, J11, J12, J13, J7, J8). \nStep 9: Loosen 2 screws. \nStep 10: Remove RXU. \nStep 11: Install new RXU. \nStep 12: Tighten screws. \nStep 13: Reconnect SMA connectors (1NM). \nStep 14: Reassemble RPG. \nStep 15: Power ON. \nStep 16: Start Rotation. \nStep 17: Check failure display."
+        },
+        {
+            "fault_name": "Synchronism and Interface Control Unit (SICU) Replacement",
+            "tools_required": [
+                "Standard Tool Set (FACOM CM.EL33)"
+            ],
+            "safety_warnings": [
+                "Stop Antenna",
+                "Remove Key",
+                "Set Breakers OFF"
+            ],
+            "remedy": "Step 1: Stop Antenna, Remove Key. \nStep 2: Breakers OFF. \nStep 3: Disconnect Power. \nStep 4: Find SCG. \nStep 5: Remove SCG from Rack (4 screws). \nStep 6: Remove upper cap. \nStep 7: Inspect EMI gasket. \nStep 8: Find defective SICU. \nStep 9: Loosen 2 screws. \nStep 10: Remove SICU. \nStep 11: Install new SICU. \nStep 12: Tighten screws. \nStep 13: Reassemble SCG. \nStep 14: Power ON. \nStep 15: Check ACT/SI2 Green LEDs. \nStep 16: Start Rotation."
+        },
+        {
+            "fault_name": "ECMR RFDU Presence Failure (BITE Critical)",
+            "tools_required": [
+                "Soft Low Linting Cloth (KIMBERLY CLARK)"
+            ],
+            "remedy": "Potential Reason: RFDU or ECMCB Failure. \nAction 1: Check SCG/PCR cabinet. Remove, clean, re-insert RFDU and ECMCB. \nAction 2: Replace cards if faulty."
+        },
+        {
+            "fault_name": "ECMR ECMPA Presence Failure (BITE Critical)",
+            "tools_required": [
+                "Soft Low Linting Cloth (KIMBERLY CLARK)"
+            ],
+            "remedy": "Potential Reason: ECMPA or ECMCB Failure. \nAction 1: Check SCG/PCR cabinet. Remove, clean, re-insert ECMPA and ECMCB. \nAction 2: Replace cards if faulty."
+        },
+        {
+            "fault_name": "ECMR NFS Access Failure (BITE Critical)",
+            "tools_required": [
+                "Soft Low Linting Cloth (KIMBERLY CLARK)"
+            ],
+            "remedy": "Potential Reason: Switch Router or ECMCB Failure. \nAction 1: Clean and re-insert Switch Router. \nAction 2: Clean and re-insert ECMCB. \nAction 3: Replace Switch Router/ECMCB."
+        },
+        {
+            "fault_name": "SCG DSC FIFO Failure (BITE Critical)",
+            "tools_required": [
+                "Soft Low Linting Cloth (KIMBERLY CLARK)"
+            ],
+            "remedy": "Potential Reason: DSC or GPB Failure. \nAction 1: Clean and re-insert GPB and DSC. \nAction 2: Replace cards if faulty."
+        },
+        {
+            "fault_name": "SCG LOSU Presence Failure (BITE Critical)",
+            "tools_required": [
+                "Soft Low Linting Cloth (KIMBERLY CLARK)"
+            ],
+            "remedy": "Potential Reason: LOSU Failure. \nAction 1: Clean and re-insert LOSU (Local Oscillator Unit). \nAction 2: Replace LOSU."
+        },
+        {
+            "fault_name": "SCG IFAU Power Supply Failure (BITE Critical)",
+            "tools_required": [
+                "Soft Low Linting Cloth (KIMBERLY CLARK)"
+            ],
+            "remedy": "Potential Reason: IFAU or RSGSA Failure. \nAction 1: Clean and re-insert IFAU and RSGSA. \nAction 2: Replace cards if faulty."
+        },
+        {
+            "fault_name": "SCG FUCU Power Supply Failure (BITE Critical)",
+            "tools_required": [
+                "Soft Low Linting Cloth (KIMBERLY CLARK)"
+            ],
+            "remedy": "Potential Reason: FUCU or RSGSA Failure. \nAction 1: Clean and re-insert FUCU and RSGSA. \nAction 2: Replace cards if faulty."
+        },
+        {
+            "fault_name": "SCG RFOU Power Supply Failure (BITE Critical)",
+            "tools_required": [
+                "Soft Low Linting Cloth (KIMBERLY CLARK)"
+            ],
+            "remedy": "Potential Reason: RFOU or RSGSA Failure. \nAction 1: Clean and re-insert RFOU and RSGSA. \nAction 2: Replace cards if faulty."
+        },
+        {
+            "fault_name": "SCG LOSU Power Supply Failure (BITE Critical)",
+            "tools_required": [
+                "Soft Low Linting Cloth (KIMBERLY CLARK)"
+            ],
+            "remedy": "Potential Reason: LOSU or RSGSA Failure. \nAction 1: Clean and re-insert LOSU and RSGSA. \nAction 2: Replace cards if faulty."
+        },
+        {
+            "fault_name": "SCG Power Supply Failure (BITE Critical)",
+            "tools_required": [
+                "Soft Low Linting Cloth (KIMBERLY CLARK)"
+            ],
+            "remedy": "Potential Reason: ECBU or RSGSA Failure. \nAction 1: Clean and re-insert ECBU and RSGSA. \nAction 2: Replace cards if faulty."
+        },
+        {
+            "fault_name": "RPG Power Supply Failure (BITE Critical)",
+            "tools_required": [
+                "Soft Low Linting Cloth (KIMBERLY CLARK)"
+            ],
+            "remedy": "Potential Reason: RSGSA, RCU, or GPB Failure. \nAction 1: Clean and re-insert RCU, RSGSA, and GPB. \nAction 2: Replace cards if faulty."
+        },
+        {
+            "fault_name": "SCG IFAU Comm Failure (BITE Critical)",
+            "tools_required": [
+                "Soft Low Linting Cloth (KIMBERLY CLARK)"
+            ],
+            "remedy": "Potential Reason: IFAU, ECBU, or GPB Failure. \nAction 1: Clean and re-insert ECBU, IFAU, GPB. \nAction 2: Replace cards if faulty."
+        },
+        {
+            "fault_name": "SCG FUCU Comm Failure (BITE Critical)",
+            "tools_required": [
+                "Soft Low Linting Cloth (KIMBERLY CLARK)"
+            ],
+            "remedy": "Potential Reason: FUCU, ECBU, or GPB Failure. \nAction 1: Clean and re-insert ECBU, FUCU, GPB. \nAction 2: Replace cards if faulty."
+        },
+        {
+            "fault_name": "SCG RFOU Comm Failure (BITE Critical)",
+            "tools_required": [
+                "Soft Low Linting Cloth (KIMBERLY CLARK)"
+            ],
+            "remedy": "Potential Reason: RFOU, ECBU, or GPB Failure. \nAction 1: Clean and re-insert ECBU, RFOU, GPB. \nAction 2: Replace cards if faulty."
+        },
+        {
+            "fault_name": "SCG LOSU Comm Failure (BITE Critical)",
+            "tools_required": [
+                "Soft Low Linting Cloth (KIMBERLY CLARK)"
+            ],
+            "remedy": "Potential Reason: LOSU, ECBU, or GPB Failure. \nAction 1: Clean and re-insert ECBU, LOSU, GPB. \nAction 2: Replace cards if faulty."
+        },
+        {
+            "fault_name": "SCG ECBU RPG Serial Comm Failure (BITE Critical)",
+            "tools_required": [
+                "Soft Low Linting Cloth (KIMBERLY CLARK)"
+            ],
+            "remedy": "Potential Reason: ECBU or GPB Failure. \nAction 1: Clean and re-insert ECBU and GPB. \nAction 2: Replace cards if faulty."
+        },
+        {
+            "fault_name": "SCG LJF Reception Failure (BITE Critical)",
+            "tools_required": [
+                "Soft Low Linting Cloth (KIMBERLY CLARK)"
+            ],
+            "remedy": "Potential Reason: RFDU, ECMPA, or ECBU Failure. \nAction 1: Clean and re-insert ECBU, RFDU, ECMPA. \nAction 2: Replace cards if faulty."
+        },
+        {
+            "fault_name": "Antenna Receiver Channel Validation",
+            "description": "Used to verify and evaluate the RF reception path from Spine to PCR.",
+            "tools_required": [
+                "Signal Generator",
+                "RPET"
+            ],
+            "safety_warnings": [
+                "Key K1 must be removed from TCU"
+            ],
+            "remedy": "Step 1: Switch ON CPR, PCR, and TCU racks.\nStep 2: Select AAG_1 operating mode and simulated synchronisms.\nStep 3: Remove key K1 from TCU.\nStep 4: Use tool to select frequency codes 1, 67, 134.\nStep 5: Configure signal generator to -30dBm.\nStep 6: Launch monitoring in RPET.\nStep 7: Verify signal level > 62dBm for injected tone in corresponding channel (Add F1/F2, Diff Elev/Az)."
+        }
+    ],
+    "maintenance_tasks": {
+        "daily": [],
+        "weekly": [],
+        "monthly": [],
+        "quarterly": [],
+        "half_yearly": [
+            {
+                "task_id": "HALFYEARLY-015",
+                "task_name": "Cleaning and Checking Racks, Blowers and Air Filters",
+                "description": "Clean air filters and check blower operation for signal processing modules",
+                "tools_required": [
+                    "Replacement air filters",
+                    "Vacuum cleaner",
+                    "Compressed air"
+                ],
+                "duration_minutes": 45
+            }
+        ],
+        "annual": []
+    },
+    "test_procedures": [
+        {
+            "test_id": "PCR-001",
+            "test_name": "Antenna Receiver Channel Validation",
+            "purpose": "Verify RF reception path from Spine to PCR",
+            "procedure": [
+                "Switch ON CPR, PCR, and TCU racks",
+                "Select AAG_1 operating mode (other than maintenance)",
+                "Select frequency codes (e.g., 1, 67, 134)",
+                "Configure signal generator to -30dBm",
+                "Verify signal levels in RPET"
+            ],
+            "acceptance": "Signal level > 62dBm for injected tone in all channels"
+        },
+        {
+            "test_id": "PCR-002",
+            "test_name": "Tx Pulse Fidelity Test",
+            "purpose": "Verify spectral purity and pulse shape",
+            "procedure": [
+                "Monitor RFOU output at test port with spectrum analyzer",
+                "Measure rise time, fall time, and pulse width",
+                "Check side-lobe suppression"
+            ],
+            "acceptance": "Rise time < 100ns, Fall time < 100ns, spurious suppression > 60dB"
+        }
+    ],
+    "startup_procedure": {
+        "sequence": 9,
+        "estimated_time_minutes": 2,
+        "steps": [
+            {
+                "step": 1,
+                "action": "Switch ON CB1 from PCR-EMA for extending power supply to SCG",
+                "verification": "SCG powered, status LEDs ON"
+            },
+            {
+                "step": 2,
+                "action": "Switch ON CB2 from PCR-EMA for extending power supply to RPG",
+                "verification": "RPG powered, status LEDs ON"
+            }
+        ],
+        "safety_warnings": [
+            "SCG and RPG require initialization time before radar operation"
+        ]
+    }
+}

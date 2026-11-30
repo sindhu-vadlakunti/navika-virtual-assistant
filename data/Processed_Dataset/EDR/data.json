@@ -1,0 +1,321 @@
+{
+    "subsystem": "EDR",
+    "full_name": "Energy Distribution Rack",
+    "description": "The Energy Distribution Rack (EDR) is the central power management and distribution unit for the 3D-ASR system. It consists of safety switch gears (circuit breakers, contactors, filters, indicators, etc.) and control logic. It distributes Power to the Radar subsystems: 3 Phase AC supply from PAUs, 1 Phase AC supply from UPS Rack and 1 Phase AC supply from the ship ACH will feed the Radar electronics (AAG, CPR, PCR, and TCU), Engineering console and other accessories after conditioning through EDR. It features digital panel meters, status indicators, and critical safety interlocks.",
+    "specifications": {
+        "part_number": "104100002607",
+        "input_sources": [
+            "PAU-I: 400 VAC, 3-Phase",
+            "PAU-II: 440 VAC, 3-Phase",
+            "UPS: 230 VAC, 1-Phase",
+            "Ship ACH: 230 VAC, 1-Phase"
+        ],
+        "monitoring": "Digital Panel Meters (DPM) for Voltage, Current, Frequency",
+        "dimensions_with_canopy": {
+            "width_mm": 780,
+            "depth_mm": 775.5,
+            "height_mm": 1582
+        },
+        "dimensions_without_canopy": {
+            "width_mm": 665,
+            "depth_mm": 732,
+            "height_mm": 1389
+        },
+        "weight_kg": 175,
+        "safeties": [
+            "Emergency Power OFF",
+            "Remote Power OFF (PCR)",
+            "Pedestal Inhibit Interlock",
+            "Spine Fire Alarm Trip"
+        ]
+    },
+    "faults": [
+        {
+            "fault_name": "Outer Cleaning of EDR",
+            "tools_required": [
+                "Insulated gloves",
+                "Insulated shoes",
+                "Soft Low Linting Cloth (KIMBERLY CLARK)",
+                "Cleaning Brush (SAFRAN)",
+                "Compressor (UNICA)"
+            ],
+            "safety_warnings": [
+                "Wear insulated gloves and shoes"
+            ],
+            "remedy": "Step 1: Wear insulated gloves and shoes before outer cleaning. \nStep 2: Use a dry a lint-free cloth for mopping/dusting the outer body of EDR. \nStep 3: Clean the cable connectors and EDR connectors with a dry brush and use dry air blower to remove dust. \nStep 4: Clean the front panel Switches, LEDs, Switchgear and Meters with a dry brush to remove dust. \nStep 5: Check for bending of connector pins/damage to the connector."
+        },
+        {
+            "fault_name": "Internal Cleaning of EDR",
+            "tools_required": [
+                "Insulated gloves",
+                "Insulated shoes",
+                "Hot air blower / Compressor (UNICA)",
+                "Soft Low Linting Cloth (KIMBERLY CLARK)"
+            ],
+            "safety_warnings": [
+                "Switch Off the EDR",
+                "Wear insulated gloves and shoes"
+            ],
+            "remedy": "Step 1: Wear insulated gloves and shoes before inner cleaning. \nStep 2: Switch Off the EDR and open the front door, then open the front cover. \nStep 3: Use a hot air blower for cleaning the dust particles. \nStep 4: Use a lint-free cloth to wipe the internal side of the EDR. \nStep 5: Check for the non-availability of any tool or mop particle in EDR before closing the door and turn ON."
+        },
+        {
+            "fault_name": "Cold check test of EDR",
+            "tools_required": [
+                "Insulated gloves",
+                "Insulated shoes",
+                "Digital Multimeter (FLUKE 179)",
+                "Soft Low Linting Cloth (KIMBERLY CLARK)"
+            ],
+            "safety_warnings": [
+                "Switch OFF the EDR",
+                "Wear insulated gloves and shoes"
+            ],
+            "remedy": "Step 1: Wear insulated gloves and shoes before inner cleaning. \nStep 2: Switch OFF the EDR and open the front door, then open the front cover. \nStep 3: Use a dry a lint-free cloth for mopping/dusting the outer body of EDR. \nStep 4: Perform the cold check test for EDR using DMM, the resistance of more than 1 MΩ (min 200 KΩ) should be observed in input connectors and earth terminal, output connectors and earth terminal, input, and output connectors."
+        },
+        {
+            "fault_name": "Power ON & Load test of EDR",
+            "tools_required": [
+                "Insulated gloves",
+                "Insulated shoes"
+            ],
+            "safety_warnings": [
+                "Switch OFF EDR initially"
+            ],
+            "remedy": "Step 1: Wear insulated gloves/shoes. \nStep 2: Switch OFF EDR, open cover. \nStep 3: Perform cold check (Verification step). \nStep 4: Power ON and Load the Unit and verify its functionality as per the turn ON procedure."
+        },
+        {
+            "fault_name": "Physical check of Electrical & Mechanical parts",
+            "tools_required": [
+                "Insulated gloves",
+                "Insulated shoes",
+                "Digital Multimeter (FLUKE 179)"
+            ],
+            "safety_warnings": [
+                "Switch OFF EDR"
+            ],
+            "remedy": "Step 1: Wear gloves/shoes. \nStep 2: Switch OFF EDR, open cover. \nStep 3: Clean outer body. \nStep 4: Physically check the Electromechanical Switches, Switchgears & Relays for their functionality and replace them if required. \nStep 5: Power ON and Load the Unit. \nStep 6: Physically check the Multifunction meters for their functionality and replace them if required. \nStep 7: Check Indication lamps. \nStep 8: Check screws/nuts for rusting. \nStep 9: Verify EMI glass window. \nStep 10: Check insulation of transformer windings (> 1 MΩ). \nStep 11: Verify shock absorbers."
+        },
+        {
+            "fault_name": "Undervoltage (UV) or Overvoltage (OV) Fault (EDR Contactors Tripped / EDR OFF)",
+            "tools_required": [
+                "Digital Multimeter (FLUKE 179)"
+            ],
+            "safety_warnings": [],
+            "remedy": "Potential Reason: UV/OV from PAU-I/II. \nAction 1: Ensure EDR EMERGENCY switch is not pressed. \nAction 2: Check M1:15 and S2:P1 are SHORT (Tighten wiring if OPEN). \nAction 3: Ensure M1 Relay NC contact (Pin 16-15) is OPEN (Replace M1 if closed). \nAction 4: Check M1:16 and M2:15 SHORT. \nAction 5: Ensure Transformer T1 is providing 24VAC. \nAction 6: Check S3:C1 and S2:A2 SHORT. \nAction 7: Ensure M2 Relay NC contact (Pin 16-15) is OPEN. \nAction 8: Check M2:16 and K10:41 SHORT. \nAction 9: Ensure K10 Relay NC contact (Pin 41-42) is OPEN."
+        },
+        {
+            "fault_name": "Remote Power OFF Interlock from PCR (EDR Turns OFF, EDR OFF Switch Indication)",
+            "tools_required": [
+                "Digital Multimeter (FLUKE 179)"
+            ],
+            "safety_warnings": [],
+            "remedy": "Potential Reason: Fault from PCR. \nAction 1: Ensure EDR EMG switch not pressed. \nAction 2: Ensure T1 providing 24VAC. \nAction 3: Check J17:4 to SPD1:1 (SHORT). \nAction 4: Check SPD1:3 to J5:N (SHORT). \nAction 5: Check SPD1:2 to SPD2:1 (SHORT). \nAction 6: Check SPD1:4 to J5:P (SHORT). \nAction 7: Check SPD2:2 to SPD3:1 (SHORT). \nAction 8: Check SPD2:3 to J5:X (SHORT). \nAction 9: Check SPD3:2 to S2:P1 (SHORT)."
+        },
+        {
+            "fault_name": "Spine Fire at System (Fire Alarm Buzzer)",
+            "tools_required": [
+                "Digital Multimeter (FLUKE 179)"
+            ],
+            "safety_warnings": [
+                "Fire Hazard"
+            ],
+            "remedy": "Potential Reason: Fire in Spine Area. \nAction 1: Ensure EDR EMG switch not pressed. \nAction 2: Check T1 24VAC Output. \nAction 3: Verify SPD8:1 to K6:11 (SHORT). \nAction 4: Verify SPD8:3 to J5:W (SHORT). \nAction 5: Verify SPD8:4 to J5:V (SHORT). \nAction 6: Verify SPD8:2 to K6:A1 (SHORT). \nAction 7: Check K6 Relay status."
+        }
+    ],
+    "maintenance_tasks": {
+        "daily": [
+            {
+                "task_id": "DAILY-001",
+                "task_name": "Outer Cleaning",
+                "description": "Visual inspection and external cleaning of the EDR rack",
+                "tools_required": [
+                    "Soft lint-free cloth",
+                    "Approved cleaning agent"
+                ],
+                "duration_minutes": 15
+            }
+        ],
+        "weekly": [],
+        "monthly": [
+            {
+                "task_id": "MONTHLY-002",
+                "task_name": "Internal Cleaning",
+                "description": "Clean internal components of EDR",
+                "tools_required": [
+                    "Soft cloth",
+                    "Compressed air"
+                ],
+                "duration_minutes": 30
+            },
+            {
+                "task_id": "MONTHLY-003",
+                "task_name": "Cold Check Test",
+                "description": "Insulation resistance measurement before power ON",
+                "tools_required": [
+                    "Insulation resistance tester (Megger)"
+                ],
+                "acceptance": "> 200 kΩ minimum",
+                "duration_minutes": 20
+            },
+            {
+                "task_id": "MONTHLY-004",
+                "task_name": "Power ON and Load Test",
+                "description": "Verify correct voltage distribution under load",
+                "tools_required": [
+                    "Digital multimeter",
+                    "Clamp meter"
+                ],
+                "duration_minutes": 30
+            }
+        ],
+        "quarterly": [
+            {
+                "task_id": "QUARTERLY-008",
+                "task_name": "Mechanical and Electrical Connection Tightness",
+                "description": "Check and tighten all connections",
+                "tools_required": [
+                    "Torque wrench",
+                    "Screwdriver set"
+                ],
+                "duration_minutes": 30
+            }
+        ],
+        "half_yearly": [
+            {
+                "task_id": "HALFYEARLY-017",
+                "task_name": "Physical Check of Electrical & Mechanical Parts",
+                "description": "Detailed inspection of all EDR components",
+                "tools_required": [
+                    "Standard tool set",
+                    "Multimeter"
+                ],
+                "duration_minutes": 60
+            }
+        ],
+        "annual": []
+    },
+    "test_procedures": [
+        {
+            "test_id": "EDR-001",
+            "test_name": "Cold Check Test",
+            "purpose": "Verify insulation before power ON",
+            "procedure": [
+                "Disconnect all power sources",
+                "Measure insulation resistance between input connectors to earth",
+                "Measure insulation resistance between output connectors to earth",
+                "Measure insulation resistance between input to output connectors"
+            ],
+            "acceptance": "> 200 kΩ minimum, > 1 MΩ preferred"
+        },
+        {
+            "test_id": "EDR-002",
+            "test_name": "Input/Output Power Test",
+            "purpose": "Verify correct voltage distribution",
+            "procedure": [
+                "Connect all input power sources",
+                "Verify input voltages at MCBs",
+                "Switch ON all MCBs sequentially",
+                "Measure output voltages at all distribution points",
+                "Verify voltage regulation",
+                "Check phasing and polarity"
+            ],
+            "acceptance": {
+                "input_tolerance": "± 10%",
+                "output_regulation": "± 5%",
+                "correct_phasing": "Required"
+            }
+        },
+        {
+            "test_id": "EDR-003",
+            "test_name": "Metering and Indication Test",
+            "purpose": "Verify meters and LEDs",
+            "procedure": [
+                "Power ON EDR",
+                "Verify all voltage meters show correct values",
+                "Verify all current meters with load",
+                "Check frequency meters",
+                "Verify all indication LEDs",
+                "Test alarm indications"
+            ],
+            "acceptance": "All meters within ± 2%, all LEDs functional"
+        },
+        {
+            "test_id": "EDR-004",
+            "test_name": "Interlock and Protection Test",
+            "purpose": "Verify safety interlocks",
+            "procedure": [
+                "Test remote power OFF from PCR",
+                "Test pedestal power interlock",
+                "Test spine fire alarm interlock",
+                "Test emergency OFF button",
+                "Test battle short functionality"
+            ],
+            "acceptance": "All interlocks trip EDR as designed"
+        }
+    ],
+    "startup_procedure": {
+        "sequence": 5,
+        "estimated_time_minutes": 5,
+        "steps": [
+            {
+                "step": 1,
+                "action": "Turn ON 'UPS POWER IN' CB from EDR",
+                "verification": "UPS input CB ON"
+            },
+            {
+                "step": 2,
+                "action": "Turn ON the display monitor DPM switch from EDR",
+                "verification": "Digital panel meter displays active"
+            },
+            {
+                "step": 3,
+                "action": "Check the power supply 400VAC input availability to EDR on Multifunction Meter 1. Check for lamp indication also",
+                "verification": "Meter shows 400 VAC ± 5%, lamp glowing"
+            },
+            {
+                "step": 4,
+                "action": "Press the EDR ON switch",
+                "verification": "EDR main contactor engaged, status LED ON"
+            },
+            {
+                "step": 5,
+                "action": "Check the power supply 440VAC input availability to EDR on Multifunction Meter 2. Check for lamp indication also",
+                "verification": "Meter shows 440 VAC ± 5%, lamp glowing"
+            },
+            {
+                "step": 6,
+                "action": "Extend Power supply to EMCU by switching ON ENV PWR OUT CB from EDR",
+                "verification": "EMCU power CB ON"
+            },
+            {
+                "step": 7,
+                "action": "Extend Power supply to CPR by switching ON CPR PWR OUT CB from EDR",
+                "verification": "CPR power CB ON"
+            },
+            {
+                "step": 8,
+                "action": "Extend Power supply to PCR by switching ON PCR PWR OUT CB from EDR",
+                "verification": "PCR power CB ON"
+            },
+            {
+                "step": 9,
+                "action": "Extend Power supply to TCU by switching ON TCU PWR 3Φ CB from EDR",
+                "verification": "TCU 3-phase power CB ON"
+            },
+            {
+                "step": 10,
+                "action": "Extend Power supply to TCU by switching ON TCU PWR 1Φ CB from EDR",
+                "verification": "TCU 1-phase power CB ON"
+            },
+            {
+                "step": 11,
+                "action": "Extend Power supply to AAG by switching ON AAG PWR CB from EDR",
+                "verification": "AAG power CB ON"
+            }
+        ],
+        "safety_warnings": [
+            "Verify all voltage levels before extending power to subsystems",
+            "Do not rush - check each meter reading"
+        ]
+    }
+}

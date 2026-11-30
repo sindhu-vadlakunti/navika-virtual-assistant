@@ -1,0 +1,66 @@
+[
+  {
+    "workflow_id": "validation_poc_service_marker_v1",
+    "fault_id": "poc_service_marker_unsecured",
+    "fault_name": "Radar Service Marker Not Secured (POC)",
+    "subsystem": "RADAR SERVICE CONSOLE — TRAINING MODE",
+    "poc": true,
+    "cv_model": {
+      "family": "YOLO-World V2",
+      "weights": "navika-yoloworld-poc-v2.pt",
+      "mode": "open-vocabulary detection plus task-specific state validation",
+      "future_training_target": "fine-tuned radar component and fault-state detector"
+    },
+    "trigger_keywords": [
+      "unsecured maintenance marker",
+      "radar service marker",
+      "service marker is open",
+      "maintenance marker cap",
+      "marker validation procedure",
+      "pen validation"
+    ],
+    "fixed_answer": "The radar service marker is not secured correctly. Start Validation Mode to perform and verify the marker identification, opening, closing and placement procedure.",
+    "steps": [
+      {
+        "step_number": 1,
+        "title": "Identify the maintenance marker",
+        "instruction": "Locate the blue radar maintenance marker and hold it within the validation frame.",
+        "animation_id": "poc_marker_identify",
+        "validation_method": "camera_cv",
+        "camera_guidance": "Keep the complete blue marker visible against a plain, well-lit background.",
+        "minimum_confidence": 0.85,
+        "expected_state": "one blue marker visible"
+      },
+      {
+        "step_number": 2,
+        "title": "Remove the marker cap",
+        "instruction": "Remove the marker cap and hold the blue marker and blue cap separately within the validation frame.",
+        "animation_id": "poc_marker_remove_cap",
+        "validation_method": "camera_cv",
+        "camera_guidance": "Leave a clearly visible gap between the marker body and its cap.",
+        "minimum_confidence": 0.80,
+        "expected_state": "two separated blue components visible"
+      },
+      {
+        "step_number": 3,
+        "title": "Secure the marker cap",
+        "instruction": "Refit the cap completely onto the radar maintenance marker and show the secured marker.",
+        "animation_id": "poc_marker_close_cap",
+        "validation_method": "camera_cv",
+        "camera_guidance": "Show the complete capped marker as one connected object.",
+        "minimum_confidence": 0.85,
+        "expected_state": "one connected blue marker visible"
+      },
+      {
+        "step_number": 4,
+        "title": "Return marker to holder",
+        "instruction": "Place the secured marker inside the designated radar service-console holder.",
+        "animation_id": "poc_marker_place_holder",
+        "validation_method": "camera_cv",
+        "camera_guidance": "Keep the marker fully inside the centre validation guide.",
+        "minimum_confidence": 0.85,
+        "expected_state": "one connected blue marker inside centre holder region"
+      }
+    ]
+  }
+]
